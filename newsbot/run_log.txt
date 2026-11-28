@@ -1,2 +1,45 @@
-Sat Nov 28 13:40:05 UTC 2026
+Sat Nov 28 20:53:38 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 2 fresh
+TechCrunch: 3 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 5 fresh
+Anthropic: 27 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 24 fresh
+new items: 1
+== sources_games.json
+Xbox Wire: 1 fresh
+PlayStation Blog: 1 fresh
+IGN: 20 fresh
+GameSpot: 1 fresh
+PC Gamer: 20 fresh
+Eurogamer: 18 fresh
+VGC: 10 fresh
+Push Square: 12 fresh
+Google News: 30 fresh
+Google News: 24 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 28 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 5
+== sources.json
+translated via clients5
+translated via clients5
+sent card OpenAI is building "Athena" data platform to cut down on AI 
+== sources_games.json
+translated via clients5
+sent photo The New York Times Book of Puzzle Games Drops to a New Low P
