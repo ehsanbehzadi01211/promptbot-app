@@ -1,17 +1,5 @@
 [
  {
-  "title": "The Hot New Pinned iPhone Contact Is an AI Agent",
-  "summary": "The Hot New Pinned iPhone Contact Is an AI Agent Business Insider",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVTJPRG5nZGVTUV8tY3pPZEM2a3RwMVpySjdRSFBuQlJmNms0QThsLU5GV0x0STZseGFwMG9MVTBTeEF6SWZnTzAyVThoWXUyYmVtNWFhT1FhRGlqQXdXdjRGQTcxZlFqOVNkSTZ6eFZETGtibDNGRzAydXlicEU?oc=5",
-  "source": "Business Insider",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-11-28T09:55:00+00:00",
-  "image": "",
-  "id": "dd31c7ac83dc6e8f"
- },
- {
   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
   "summary": "",
   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
@@ -21,5 +9,27 @@
   "time": "2026-11-29T02:00:34.167211+00:00",
   "page": true,
   "id": "16faca12f9641778"
+ },
+ {
+  "title": "Public benefit fund",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/public-benefit-fund",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-11-29T10:16:15.112677+00:00",
+  "page": true,
+  "id": "4c6c987b65345788"
+ },
+ {
+  "title": "AI for Science expands to foundations and research institutions",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-11-29T10:16:15.112677+00:00",
+  "page": true,
+  "id": "ad10900db6cdd66b"
  }
 ]

@@ -1,4 +1,4 @@
-Sun Nov 29 02:00:33 UTC 2026
+Sun Nov 29 10:16:14 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -10,28 +10,28 @@ The Verge: 1 fresh
 TechCrunch: 3 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 4 fresh
+Product Hunt: 5 fresh
 Anthropic: 27 links
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 29 fresh
+Google News: 27 fresh
 Google News: 30 fresh
-Google News: 30 fresh
-Google News: 25 fresh
-new items: 1
+Google News: 27 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
+new items: 2
 == sources_games.json
-Xbox Wire: 1 fresh
-PlayStation Blog: 1 fresh
-IGN: 20 fresh
+Xbox Wire: 0 fresh
+PlayStation Blog: 0 fresh
+IGN: 10 fresh
 GameSpot: 0 fresh
-PC Gamer: 20 fresh
-Eurogamer: 14 fresh
-VGC: 10 fresh
-Push Square: 13 fresh
+PC Gamer: 16 fresh
+Eurogamer: 6 fresh
+VGC: 6 fresh
+Push Square: 8 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 30 fresh
+Google News: 21 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -39,8 +39,8 @@ new items: 2
 == sources.json
 translated via clients5
 translated via clients5
-sent card Save Up to 25% on Meta's AI Glasses With These Black Friday 
+sent card The Hot New Pinned iPhone Contact Is an AI Agent
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Hollow Knight: Silksong - Sea of Sorrow Launch Trailer Final
+sent photo Earn Cashback on PS5 Games in Sony's Black Friday Sale
