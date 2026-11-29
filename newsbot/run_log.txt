@@ -1,2 +1,45 @@
-Sun Nov 29 13:49:33 UTC 2026
+Sun Nov 29 19:12:11 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 1 fresh
+TechCrunch: 4 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 2 fresh
+Anthropic: 27 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 24 fresh
+new items: 1
+== sources_games.json
+Xbox Wire: 0 fresh
+PlayStation Blog: 0 fresh
+IGN: 9 fresh
+GameSpot: 0 fresh
+PC Gamer: 20 fresh
+Eurogamer: 12 fresh
+VGC: 6 fresh
+Push Square: 5 fresh
+Google News: 30 fresh
+Google News: 28 fresh
+Google News: 30 fresh
+Google News: 20 fresh
+Google News: 30 fresh
+Google News: 25 fresh
+Google News: 30 fresh
+new items: 5
+== sources.json
+translated via clients5
+sent photo Expanding our partnership with GSA to bring Claude to all le
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo ArcheAge Chronicles developer XL Games faces major layoffs a

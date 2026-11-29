@@ -1,16 +1,5 @@
 [
  {
-  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-  "summary": "",
-  "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-  "source": "Anthropic",
-  "official": true,
-  "tools": false,
-  "time": "2026-11-29T02:00:34.167211+00:00",
-  "page": true,
-  "id": "16faca12f9641778"
- },
- {
   "title": "Public benefit fund",
   "summary": "",
   "url": "https://www.anthropic.com/news/public-benefit-fund",
@@ -31,5 +20,17 @@
   "time": "2026-11-29T10:16:15.112677+00:00",
   "page": true,
   "id": "ad10900db6cdd66b"
+ },
+ {
+  "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+  "summary": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows The Decoder",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVFpc0xnQUlYMDZ4bVpYMVkwamhTUXVJdkRiSXlEU0k4ck45ZC1fQUppb1NSQWtZZGlUOFJNaENXM29ESjlxZTZGd3FTOXRtNHA5bnBFcU5SU0ctNG1LYmxCTTJGVC0zNjRBQWtOMmVDV1FsUHdKc3lZUXBGbGZSYmYxRFJxblQtdWdaVW5IV1pxcXBfalA2MGV2aTlyWnZWN1J3Vi03MkN1ZnFK?oc=5",
+  "source": "The Decoder",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-11-29T11:12:57+00:00",
+  "image": "",
+  "id": "2468b86dfe8abd46"
  }
 ]
