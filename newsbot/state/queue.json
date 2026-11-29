@@ -1,29 +1,5 @@
 [
  {
-  "title": "Gemini Live is testing a new Activity tab for all your agentic tasks",
-  "summary": "Gemini Live is testing a new Activity tab for all your agentic tasks Android Authority",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNak5JR29nVHl6SkdwSm9iWjBRc2VEUmtYS3hfYzdVczRQZmgwaXliNnBnenBTWjlSb0pUbnRuZGRxYVVtdWprNmhRYWlrNkMwLVFuYUtaR2RFenliOXlPZ21uRW5rRXdwb0x0SDBpd2VzdWlaY3NXejNib1hnRzY5SmhseThpV0lOTTlBeHBKb2s2MjYtRlpLTDg1U0NTbHZneHYw?oc=5",
-  "source": "Android Authority",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-11-27T13:18:00+00:00",
-  "image": "",
-  "id": "b734fd26d7572399"
- },
- {
-  "title": "Save Up to 25% on Meta's AI Glasses With These Black Friday Deals and Listen to Music and More Earbuds-Free",
-  "summary": "Save Up to 25% on Meta's AI Glasses With These Black Friday Deals and Listen to Music and More Earbuds-Free CNET",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wUEUyZ0NGYTg1S1UzV2tpNUpHa2VOcDk3Z0ZUdFJwRThuZTZqMUh0aFlGa0tmSm50Y0NHbUJOc2tkLXpHdnNQbjBqTldUdFA5NE84OXVvS0doTS0zc2FiU0U5WGRKQ09PMkZHc2VHcERMeUhDX25abg?oc=5",
-  "source": "CNET",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-11-27T21:22:28+00:00",
-  "image": "",
-  "id": "c4285d6c0c0784d7"
- },
- {
   "title": "The Hot New Pinned iPhone Contact Is an AI Agent",
   "summary": "The Hot New Pinned iPhone Contact Is an AI Agent Business Insider",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVTJPRG5nZGVTUV8tY3pPZEM2a3RwMVpySjdRSFBuQlJmNms0QThsLU5GV0x0STZseGFwMG9MVTBTeEF6SWZnTzAyVThoWXUyYmVtNWFhT1FhRGlqQXdXdjRGQTcxZlFqOVNkSTZ6eFZETGtibDNGRzAydXlicEU?oc=5",
@@ -34,5 +10,16 @@
   "time": "2026-11-28T09:55:00+00:00",
   "image": "",
   "id": "dd31c7ac83dc6e8f"
+ },
+ {
+  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-11-29T02:00:34.167211+00:00",
+  "page": true,
+  "id": "16faca12f9641778"
  }
 ]
