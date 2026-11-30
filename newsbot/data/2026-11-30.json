@@ -10,5 +10,53 @@
   "time": "2026-11-29T22:00:00+00:00",
   "image": "",
   "id": "8297934dd1fe5532"
+ },
+ {
+  "title": "Edge AI in wonderland",
+  "summary": "",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-11-30T11:16:32+00:00",
+  "image": "",
+  "id": "3032eb2f1af83c2c"
+ },
+ {
+  "title": "From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022",
+  "summary": "From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022 The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnRfVm5MMko3SUFUOFJzUTdaODFrT09pWWlqSkczNWUxWWRmcmMwVjNBcld2SlA3U085bGYzMEw0Y1FUXzYzUExWSVRVUFNQUi1qcDlBR1pjMzNZV2gwNTV4bmhDMFN0SGs5NXFFcTljSWJRQnNPZElqOF9fTHh3TDZpQ3ZMTkk1V0tpVGE1UnVlbHZrZVpHd2ZmUHV2eGJvaTJCWThoeXU2N28?oc=5",
+  "source": "The New York Times",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-11-30T05:00:02+00:00",
+  "image": "",
+  "id": "414b96f57dca703a"
+ },
+ {
+  "title": "Unlock ChatGPT and Claude's hidden potential with these 5 free skills",
+  "summary": "Unlock ChatGPT and Claude's hidden potential with these 5 free skills Tom's Guide",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2htWXJwM2VrME5BdFpCMFZpUHdwMFJjUUtHeXdZYWg3TjZvY2tKVEZHdGRPZW45aDdEWW4yeGo5dkFvaVNqajhYMHhwUTF0QlZWa2VBVFY0LTNWVzRqZG9aSm44aWhpQnM4R2c4T1c2ZW13ZkU3TW9ZNzZjM211SGowREVpTXcxWUNmOHNWaXp0WDduTVVXWUwwUkQyZw?oc=5",
+  "source": "Tom's Guide",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-11-30T07:36:03+00:00",
+  "image": "",
+  "id": "e3e458c9a866c17e"
+ },
+ {
+  "title": "DeepSeek Signals Expansion of AI Agent Development With New Jobs",
+  "summary": "DeepSeek Signals Expansion of AI Agent Development With New Jobs Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWhFai1ZeDlDZE5RSDRuV1kzNlJCV3UxbVh1VGowS0laMklLNG5qRTZXM0taN3pGdmU2ck1JeEdacGNqdUE2Vi1SLUV0UlZ4OE1ObzdLOE1vbVMwaTduWnB2cTVwRlY3T09xcjU2SThTNkM4dG9fVko5NElWc0tiNzZEenRha3A2RjJvS1h1Q1R0dWhhMWYtRWVubUo0RFRZdkc1SkstM2o3Y1RfZV9OeWJ6SFgxUQ?oc=5",
+  "source": "Bloomberg.com",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-11-30T10:57:46+00:00",
+  "image": "",
+  "id": "5bceb4397cb5a581"
  }
 ]
