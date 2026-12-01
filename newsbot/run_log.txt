@@ -1,46 +1,45 @@
-Tue Dec  1 01:52:43 UTC 2026
+Tue Dec  1 19:08:37 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 3 fresh
+OpenAI: 2 fresh
 Google: 2 fresh
 Google DeepMind: 0 fresh
-NVIDIA: 0 fresh
-Hugging Face: 5 fresh
-The Verge: 8 fresh
-TechCrunch: 14 fresh
+NVIDIA: 10 fresh
+Hugging Face: 6 fresh
+The Verge: 10 fresh
+TechCrunch: 19 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 4 fresh
-Product Hunt: 7 fresh
+MIT Technology Review: 8 fresh
+Product Hunt: 12 fresh
 Anthropic: 27 links
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 23 fresh
+Google News: 24 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 10 fresh
+Google News: 30 fresh
 new items: 8
 == sources_games.json
-Xbox Wire: 3 fresh
-PlayStation Blog: 1 fresh
+Xbox Wire: 9 fresh
+PlayStation Blog: 6 fresh
 IGN: 20 fresh
-GameSpot: 13 fresh
-PC Gamer: 25 fresh
-Eurogamer: 19 fresh
+GameSpot: 14 fresh
+PC Gamer: 30 fresh
+Eurogamer: 22 fresh
 VGC: 10 fresh
-Push Square: 22 fresh
+Push Square: 25 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 29 fresh
 Google News: 30 fresh
+Google News: 25 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 new items: 8
 == sources.json
 translated via clients5
-translated via clients5
-sent card How to cut the cost of running AI agents by reserving fronti
+sent photo Edge AI in wonderland
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, 
+sent card GTA 6's Second Post-Launch Update Is Out Now, Although Rocks
