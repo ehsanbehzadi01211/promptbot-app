@@ -1,2 +1,46 @@
-Mon Nov 30 16:14:55 UTC 2026
+Tue Dec  1 01:52:43 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 3 fresh
+Google: 2 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 5 fresh
+The Verge: 8 fresh
+TechCrunch: 14 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 4 fresh
+Product Hunt: 7 fresh
+Anthropic: 27 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 23 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 10 fresh
+new items: 8
+== sources_games.json
+Xbox Wire: 3 fresh
+PlayStation Blog: 1 fresh
+IGN: 20 fresh
+GameSpot: 13 fresh
+PC Gamer: 25 fresh
+Eurogamer: 19 fresh
+VGC: 10 fresh
+Push Square: 22 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 29 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+sent card How to cut the cost of running AI agents by reserving fronti
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, 
