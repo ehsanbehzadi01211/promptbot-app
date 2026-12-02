@@ -1,0 +1,98 @@
+[
+ {
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "summary": "",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-02T15:59:23+00:00",
+  "image": "",
+  "id": "622a06fa28d80911"
+ },
+ {
+  "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+  "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-01T22:23:50+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+  "id": "a61e7c3cf3eac506"
+ },
+ {
+  "title": "Bringing dots to more people in ChatGPT",
+  "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-02T00:00:00+00:00",
+  "image": "",
+  "id": "472e764eb88a464d"
+ },
+ {
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "summary": "",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-01T17:01:46+00:00",
+  "image": "",
+  "id": "5568840391b08b4b"
+ },
+ {
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-01T16:58:29+00:00",
+  "image": "",
+  "id": "64c64f6e043c2a3e"
+ },
+ {
+  "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+  "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-02T01:19:00+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+  "id": "bf6d309d265ab689"
+ },
+ {
+  "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+  "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-01T23:13:57+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
+  "id": "5633b5e86b83d7d9"
+ },
+ {
+  "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+  "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+  "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-01T22:12:59+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
+  "id": "911b0a352e69a237"
+ }
+]
