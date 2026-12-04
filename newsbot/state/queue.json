@@ -1,17 +1,5 @@
 [
  {
-  "title": "Introducing mid-conversation instructions in the Gemini API",
-  "summary": "Mid-conversation instruction and tool changes preview",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-03T18:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
-  "id": "bbcf717f9eec0290"
- },
- {
   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -36,42 +24,6 @@
   "id": "cf4c73d79350a6db"
  },
  {
-  "title": "The demand for frontier intelligence",
-  "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-02T20:00:00+00:00",
-  "image": "",
-  "id": "f2921a4160401be4"
- },
- {
-  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-  "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-  "url": "https://openai.com/business/customer-stories/leave-a-nest",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-02T20:00:00+00:00",
-  "image": "",
-  "id": "94e1925493f4c6d4"
- },
- {
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-02T08:00:00+00:00",
-  "image": "",
-  "id": "97eeb16efc6f3bb5"
- },
- {
   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
   "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
@@ -94,5 +46,101 @@
   "time": "2026-12-02T21:58:18+00:00",
   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg",
   "id": "4f4cd8230eaabfd1"
+ },
+ {
+  "title": "The latest AI news we announced in November 2026",
+  "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "source": "Google",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-03T17:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+  "id": "37e2b0d2c2bfc499"
+ },
+ {
+  "title": "How we measure alignment",
+  "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-03T12:00:00+00:00",
+  "image": "",
+  "id": "ec02305e0a9f653f"
+ },
+ {
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-03T08:00:00+00:00",
+  "image": "",
+  "id": "66a22631f3539625"
+ },
+ {
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "source": "Google",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-03T14:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+  "id": "7269235ed2cd95bd"
+ },
+ {
+  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+  "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-03T23:53:06+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg",
+  "id": "c42ad53669c795f5"
+ },
+ {
+  "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+  "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+  "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-03T23:41:53+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
+  "id": "28e8020381b280af"
+ },
+ {
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "summary": "",
+  "url": "https://huggingface.co/blog/qwen4",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-04T00:00:00+00:00",
+  "image": "",
+  "id": "dbb2285f26a4166a"
+ },
+ {
+  "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+  "summary": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
+  "source": "The New York Times",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-03T12:23:38+00:00",
+  "image": "",
+  "id": "53f2a876a27dc435"
  }
 ]
