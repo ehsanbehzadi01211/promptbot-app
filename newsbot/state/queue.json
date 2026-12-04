@@ -1,17 +1,5 @@
 [
  {
-  "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-  "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
-  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-  "source": "NVIDIA",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-03T16:00:33+00:00",
-  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
-  "id": "2823d63cdd315f6f"
- },
- {
   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
   "url": "https://openai.com/business/customer-stories/intuit",
@@ -34,18 +22,6 @@
   "time": "2026-12-03T17:43:50+00:00",
   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png",
   "id": "965a332eb5effb16"
- },
- {
-  "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-  "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-  "source": "NVIDIA",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-02T21:58:18+00:00",
-  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg",
-  "id": "4f4cd8230eaabfd1"
  },
  {
   "title": "The latest AI news we announced in November 2026",
@@ -142,5 +118,41 @@
   "time": "2026-12-03T12:23:38+00:00",
   "image": "",
   "id": "53f2a876a27dc435"
+ },
+ {
+  "title": "Expanding AI access for California’s public servants",
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-04T16:00:00+00:00",
+  "image": "",
+  "id": "9d20888656615720"
+ },
+ {
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "summary": "",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-04T15:30:06+00:00",
+  "image": "",
+  "id": "294380d1fa5d8b93"
+ },
+ {
+  "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+  "summary": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+  "source": "Bloomberg.com",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-04T17:58:46+00:00",
+  "image": "",
+  "id": "c4aa3ea0d93d32b1"
  }
 ]

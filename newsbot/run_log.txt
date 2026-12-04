@@ -1,33 +1,33 @@
-Fri Dec  4 09:55:46 UTC 2026
+Fri Dec  4 19:00:16 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 3 fresh
+OpenAI: 4 fresh
 Google: 3 fresh
 Google DeepMind: 0 fresh
-NVIDIA: 5 fresh
+NVIDIA: 4 fresh
 Hugging Face: 3 fresh
 The Verge: 10 fresh
-TechCrunch: 12 fresh
+TechCrunch: 13 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 2 fresh
-Product Hunt: 16 fresh
+Product Hunt: 12 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 27 fresh
+Google News: 29 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 28 fresh
-new items: 8
+Google News: 30 fresh
+new items: 3
 == sources_games.json
-Xbox Wire: 3 fresh
-PlayStation Blog: 2 fresh
+Xbox Wire: 7 fresh
+PlayStation Blog: 6 fresh
 IGN: 20 fresh
-GameSpot: 8 fresh
+GameSpot: 11 fresh
 PC Gamer: 30 fresh
-Eurogamer: 12 fresh
+Eurogamer: 22 fresh
 VGC: 10 fresh
-Push Square: 21 fresh
+Push Square: 25 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -39,8 +39,8 @@ new items: 8
 == sources.json
 translated via clients5
 translated via clients5
-sent photo Introducing mid-conversation instructions in the Gemini API
+sent photo NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Rayman Legends Retold Out Now: Building on Artistic Legacy
+sent photo Free Play Days – Diablo IV, Fallout 76, House Flipper 2, Des
