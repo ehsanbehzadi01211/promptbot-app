@@ -1,31 +1,31 @@
-Fri Dec  4 19:00:16 UTC 2026
+Sat Dec  5 01:45:56 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 4 fresh
+OpenAI: 3 fresh
 Google: 3 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 4 fresh
 Hugging Face: 3 fresh
 The Verge: 10 fresh
-TechCrunch: 13 fresh
+TechCrunch: 17 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 2 fresh
-Product Hunt: 12 fresh
+Product Hunt: 10 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 29 fresh
+Google News: 0 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 new items: 3
 == sources_games.json
-Xbox Wire: 7 fresh
-PlayStation Blog: 6 fresh
+Xbox Wire: 9 fresh
+PlayStation Blog: 5 fresh
 IGN: 20 fresh
-GameSpot: 11 fresh
+GameSpot: 13 fresh
 PC Gamer: 30 fresh
-Eurogamer: 22 fresh
+Eurogamer: 19 fresh
 VGC: 10 fresh
 Push Square: 25 fresh
 Google News: 30 fresh
@@ -39,8 +39,8 @@ new items: 8
 == sources.json
 translated via clients5
 translated via clients5
-sent photo NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the
+sent photo Intuit and OpenAI build NightFalcon to secure complex workfl
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Free Play Days – Diablo IV, Fallout 76, House Flipper 2, Des
+sent photo ARC Raiders Drops Into XBOX Game Pass on December 3
