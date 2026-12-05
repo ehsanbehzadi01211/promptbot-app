@@ -1,33 +1,33 @@
-Sat Dec  5 01:45:56 UTC 2026
+Sat Dec  5 10:37:16 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 3 fresh
-Google: 3 fresh
+OpenAI: 2 fresh
+Google: 0 fresh
 Google DeepMind: 0 fresh
-NVIDIA: 4 fresh
-Hugging Face: 3 fresh
-The Verge: 10 fresh
-TechCrunch: 17 fresh
+NVIDIA: 2 fresh
+Hugging Face: 2 fresh
+The Verge: 5 fresh
+TechCrunch: 8 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 2 fresh
-Product Hunt: 10 fresh
+MIT Technology Review: 0 fresh
+Product Hunt: 9 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 0 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 3
+Google News: 30 fresh
+new items: 0
 == sources_games.json
-Xbox Wire: 9 fresh
-PlayStation Blog: 5 fresh
+Xbox Wire: 6 fresh
+PlayStation Blog: 4 fresh
 IGN: 20 fresh
-GameSpot: 13 fresh
-PC Gamer: 30 fresh
-Eurogamer: 19 fresh
+GameSpot: 7 fresh
+PC Gamer: 22 fresh
+Eurogamer: 13 fresh
 VGC: 10 fresh
-Push Square: 25 fresh
+Push Square: 15 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,12 +35,12 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 8
+new items: 2
 == sources.json
 translated via clients5
 translated via clients5
-sent photo Intuit and OpenAI build NightFalcon to secure complex workfl
+sent photo NVIDIA’s Gilad Shainer: The Network Connects Racks of Server
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo ARC Raiders Drops Into XBOX Game Pass on December 3
+sent card Debut Marvel's Iron Man Trailer Sets a 2027 Release Window
