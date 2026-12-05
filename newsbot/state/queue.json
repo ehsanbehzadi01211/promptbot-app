@@ -1,41 +1,5 @@
 [
  {
-  "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-  "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-  "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-  "source": "NVIDIA",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-03T23:41:53+00:00",
-  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
-  "id": "28e8020381b280af"
- },
- {
-  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-  "summary": "",
-  "url": "https://huggingface.co/blog/qwen4",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-04T00:00:00+00:00",
-  "image": "",
-  "id": "dbb2285f26a4166a"
- },
- {
-  "title": "Expanding AI access for California’s public servants",
-  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-  "url": "https://openai.com/index/expanding-ai-access-california-government",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-04T16:00:00+00:00",
-  "image": "",
-  "id": "9d20888656615720"
- },
- {
   "title": "Ash: a leading Physical AI model built for the edge",
   "summary": "",
   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -60,18 +24,6 @@
   "id": "c4aa3ea0d93d32b1"
  },
  {
-  "title": "Sierra completes 3 months of work in 2 days with Codex",
-  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-04T00:00:00+00:00",
-  "image": "",
-  "id": "6c7d117aaa8ba0fc"
- },
- {
   "title": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut",
   "summary": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut Fortune",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU1uaWlwZXdnc3VKcHJNYUczczlNWkVYVUo4RlFqUXdFT0FBdHB6YkFIRnFmeDFoaXdGVkZ3dUh3U2hXYktJOHhDSDhvV0kwQ0x0djJJV0ZwMzVWMWo0a0VveHR2UUJ5Ym1yNkF5ZDBjeEdlSlhvd1h6OGZNOXVOQVRoQQ?oc=5",
@@ -94,5 +46,29 @@
   "time": "2026-12-04T20:47:00+00:00",
   "image": "",
   "id": "60a7455516054570"
+ },
+ {
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-05T09:00:00+00:00",
+  "image": "",
+  "id": "819f28e69b8a52d5"
+ },
+ {
+  "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+  "summary": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast The Decoder",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5",
+  "source": "The Decoder",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-05T13:32:45+00:00",
+  "image": "",
+  "id": "48db82c4fa752dbe"
  }
 ]

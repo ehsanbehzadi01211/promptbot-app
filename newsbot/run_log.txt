@@ -1,2 +1,47 @@
-Sat Dec  5 13:49:11 UTC 2026
+Sat Dec  5 19:14:05 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 2 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 1 fresh
+The Verge: 4 fresh
+TechCrunch: 8 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 1 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 2
+== sources_games.json
+Xbox Wire: 6 fresh
+PlayStation Blog: 4 fresh
+IGN: 20 fresh
+GameSpot: 8 fresh
+PC Gamer: 24 fresh
+Eurogamer: 14 fresh
+VGC: 10 fresh
+Push Square: 16 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+sent photo Expanding AI access for California’s public servants
+== sources_games.json
+translated via clients5
+translated via clients5
+photo url refused HTTP Error 400: Bad Request
+sent card Marvel’s Wolverine December update out today, brings expande
