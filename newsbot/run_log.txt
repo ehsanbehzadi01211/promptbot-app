@@ -1,2 +1,46 @@
-Sun Dec  6 13:59:26 UTC 2026
+Sun Dec  6 19:15:31 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 1 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 5 fresh
+TechCrunch: 4 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 0 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 1
+== sources_games.json
+Xbox Wire: 0 fresh
+PlayStation Blog: 0 fresh
+IGN: 7 fresh
+GameSpot: 1 fresh
+PC Gamer: 20 fresh
+Eurogamer: 3 fresh
+VGC: 0 fresh
+Push Square: 10 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 6
+== sources.json
+translated via clients5
+translated via clients5
+sent card Rival AI labs Anthropic and OpenAI are working together to f
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Fortnite Infinite Kicks Off New Era With Major Gameplay Chan

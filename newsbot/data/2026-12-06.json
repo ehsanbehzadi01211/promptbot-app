@@ -22,5 +22,17 @@
   "time": "2026-12-06T00:28:18+00:00",
   "image": "",
   "id": "0e7fdfe6f6b9f494"
+ },
+ {
+  "title": "Apple could build an App Store for AI agents",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "source": "The Verge",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-06T19:11:59+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "de9e873ad9967df9"
  }
 ]
