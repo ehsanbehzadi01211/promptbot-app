@@ -1,53 +1,5 @@
 [
  {
-  "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-  "summary": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
-  "source": "Bloomberg.com",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-04T17:58:46+00:00",
-  "image": "",
-  "id": "c4aa3ea0d93d32b1"
- },
- {
-  "title": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut",
-  "summary": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut Fortune",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU1uaWlwZXdnc3VKcHJNYUczczlNWkVYVUo4RlFqUXdFT0FBdHB6YkFIRnFmeDFoaXdGVkZ3dUh3U2hXYktJOHhDSDhvV0kwQ0x0djJJV0ZwMzVWMWo0a0VveHR2UUJ5Ym1yNkF5ZDBjeEdlSlhvd1h6OGZNOXVOQVRoQQ?oc=5",
-  "source": "Fortune",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-04T20:04:00+00:00",
-  "image": "",
-  "id": "a9455ad8dc99a4c1"
- },
- {
-  "title": "Grok Bot adding Apple Health integration in latest update",
-  "summary": "Grok Bot adding Apple Health integration in latest update 9to5Mac",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVm96QVJGTi1McUZMOGNwcjBrRUxhTTRWV2NkVXZoV1lsNmFrUmUtMzI5a2VYaFJ0eEY2MXVEcjJYcU1jLU4td1RMdFJFNDE0VTVkY3ZWVGZla3VDLWFNeWpwamNiNHF3SHRHemRNRV9TWWQ4SkhqaVpjVFZ4azFGVjJJLVhTN3hTNk5adVZ3VUIzdEE?oc=5",
-  "source": "9to5Mac",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-04T20:47:00+00:00",
-  "image": "",
-  "id": "60a7455516054570"
- },
- {
-  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-05T09:00:00+00:00",
-  "image": "",
-  "id": "819f28e69b8a52d5"
- },
- {
   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
   "summary": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast The Decoder",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5",
@@ -70,5 +22,17 @@
   "time": "2026-12-05T20:04:56+00:00",
   "image": "",
   "id": "67f6a5fc4080071e"
+ },
+ {
+  "title": "I let an AI agent organise my life and it became weirdly protective of me",
+  "summary": "I let an AI agent organise my life and it became weirdly protective of me BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdWh2RTkzYXhyblp1N21fVnZfQlRaaEswNjFIVUpWRjZLeGFkdGlrZnB4UXpVUDBHbmFodkNOeGR6Mklucy1JdXVYRkZBRGFtUndaVl81aEVRMmM?oc=5",
+  "source": "BBC",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-06T00:28:18+00:00",
+  "image": "",
+  "id": "0e7fdfe6f6b9f494"
  }
 ]
