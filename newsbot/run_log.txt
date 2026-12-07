@@ -1,4 +1,4 @@
-Mon Dec  7 01:51:46 UTC 2026
+Mon Dec  7 11:27:19 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,11 +6,11 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 5 fresh
-TechCrunch: 7 fresh
+The Verge: 2 fresh
+TechCrunch: 4 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 0 fresh
+Product Hunt: 11 fresh
 Anthropic: 29 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -22,12 +22,12 @@ new items: 0
 == sources_games.json
 Xbox Wire: 0 fresh
 PlayStation Blog: 0 fresh
-IGN: 9 fresh
-GameSpot: 1 fresh
-PC Gamer: 22 fresh
-Eurogamer: 1 fresh
-VGC: 8 fresh
-Push Square: 10 fresh
+IGN: 5 fresh
+GameSpot: 0 fresh
+PC Gamer: 13 fresh
+Eurogamer: 5 fresh
+VGC: 10 fresh
+Push Square: 7 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -39,8 +39,8 @@ new items: 2
 == sources.json
 translated via clients5
 translated via clients5
-sent card OpenAI and Anthropic confirm unreleased AI models found weak
+sent card I let an AI agent organise my life and it became weirdly pro
 == sources_games.json
 translated via clients5
 translated via clients5
-sent card The Biggest Game Gets Bigger: 5 Things We Want From GTA 6’s 
+sent photo Fortnite Live Event Breaks Concurrent Player Record, Adds FP
