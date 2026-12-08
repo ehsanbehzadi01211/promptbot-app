@@ -1,2 +1,46 @@
-Mon Dec  7 16:22:56 UTC 2026
+Tue Dec  8 01:53:35 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 1 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 2 fresh
+Hugging Face: 1 fresh
+The Verge: 4 fresh
+TechCrunch: 11 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 2 fresh
+Product Hunt: 8 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources_games.json
+Xbox Wire: 3 fresh
+PlayStation Blog: 2 fresh
+IGN: 14 fresh
+GameSpot: 13 fresh
+PC Gamer: 23 fresh
+Eurogamer: 9 fresh
+VGC: 10 fresh
+Push Square: 21 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+sent photo Apple could build an App Store for AI agents
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mo

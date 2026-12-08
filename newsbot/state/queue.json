@@ -1,14 +1,98 @@
 [
  {
-  "title": "Apple could build an App Store for AI agents",
-  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "summary": "Abstract intersecting boxes",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source": "Google",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-07T18:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+  "id": "be4a6b22ba43fe0b"
+ },
+ {
+  "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+  "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+  "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-07T23:05:46+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg",
+  "id": "9dc88386aad08e78"
+ },
+ {
+  "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+  "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-07T22:09:17+00:00",
+  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+  "id": "f54128ca3bfc8923"
+ },
+ {
+  "title": "Harness Adapters for All, Now!",
+  "summary": "",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-07T00:00:00+00:00",
+  "image": "",
+  "id": "40bcf391c440e771"
+ },
+ {
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
   "source": "The Verge",
   "official": false,
   "tools": false,
   "gnews": false,
-  "time": "2026-12-06T19:11:59+00:00",
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-  "id": "de9e873ad9967df9"
+  "time": "2026-12-07T18:26:12+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "3f1b15fb070afa67"
+ },
+ {
+  "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+  "summary": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+  "source": "Reuters",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-07T18:39:32+00:00",
+  "image": "",
+  "id": "c278dce033626576"
+ },
+ {
+  "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+  "summary": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
+  "source": "Bloomberg.com",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-07T16:30:00+00:00",
+  "image": "",
+  "id": "da87f1dfc9b1ed95"
+ },
+ {
+  "title": "Meta just expanded its Muse AI agent",
+  "summary": "Meta just expanded its Muse AI agent 9to5Mac",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTB3MzRTMm5fZmd0M1l2SXk0cXYyRElYNVZ2d2h6bWZBNm5nLWV4V0trMlE2M040NU01UnVPbUZOVWlfVzRXT1FKVTRBQkg0YUdVZXZpWE9yd0VNSmxmT1BBTGJ1RjdQS0NCTjRFVnZ2T3RuTk1MZDRaUVQyM2M0TXBYdDlRd1poNDZvRFR3NHRKNFllQ2VDTmNzRnE0dEhpLXZPRk40c1A?oc=5",
+  "source": "9to5Mac",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-07T16:14:00+00:00",
+  "image": "",
+  "id": "ef08ce671c3e250c"
  }
 ]
