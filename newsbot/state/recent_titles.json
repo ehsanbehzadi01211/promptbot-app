@@ -1,12 +1,4 @@
 [
- "CodeRabbit scales agentic software development and ships 20x more",
- "Control Room: A central system to track and stop model workloads across our research infrastructure",
- "Kuken Industries searches 70 years of drawings in minutes",
- "Anthropic launches new Claude Fable and Mythos 5.2 models",
- "Anthropic launches Fable 5.2 and Mythos 5.2 with science, coding upgrades",
- "Anthropic releases new Mythos and Fable models amid RSI concerns",
- "Anthropic debuts Claude Fable, Mythos 5.2 models, priced 20% below OpenAI’s GPT-6 Astra",
- "Closing the AI guidance gap in education",
  "Australia to introduce mandatory reporting after OpenAI hack to combat artificial intelligence ‘going rogue’",
  "Mandatory AI safety and security protections announced after OpenAI breach of Medicare – video",
  "Meta AI glasses can get too warm from water and sweat — update right now",
@@ -298,5 +290,13 @@
  "Meta just expanded its Muse AI agent",
  "Post-quantum SSH on the Hub",
  "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
- "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue"
+ "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+ "Scaling a coordinated response to critical vulnerabilities",
+ "Perplexity builds and secures AI search with Codex and Daybreak",
+ "Millennium expands access to OpenAI models and expertise",
+ "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+ "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+ "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+ "SPECTER3: Embeddings for scientific search and patent retrieval",
+ "Nori launches an AI agent to help families manage their everyday lives"
 ]

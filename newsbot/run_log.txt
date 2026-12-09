@@ -1,2 +1,46 @@
-Tue Dec  8 15:59:26 UTC 2026
+Wed Dec  9 00:40:54 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 3 fresh
+Google: 3 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 3 fresh
+Hugging Face: 2 fresh
+The Verge: 9 fresh
+TechCrunch: 20 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 2 fresh
+Product Hunt: 17 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources_games.json
+Xbox Wire: 9 fresh
+PlayStation Blog: 7 fresh
+IGN: 20 fresh
+GameSpot: 15 fresh
+PC Gamer: 30 fresh
+Eurogamer: 10 fresh
+VGC: 10 fresh
+Push Square: 25 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+sent photo American Manufacturing Needs You, NVIDIA’s Suppliers Say
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Blizzard Announces BlizzCon 2028

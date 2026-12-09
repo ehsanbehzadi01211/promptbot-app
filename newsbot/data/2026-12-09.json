@@ -1,0 +1,98 @@
+[
+ {
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T18:00:00+00:00",
+  "image": "",
+  "id": "32a73805d6620782"
+ },
+ {
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T08:00:00+00:00",
+  "image": "",
+  "id": "cc87b25e86111816"
+ },
+ {
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T05:00:00+00:00",
+  "image": "",
+  "id": "9d8294588bf0e28a"
+ },
+ {
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "Google",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T17:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+  "id": "6beea8712156a3d5"
+ },
+ {
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "source": "Google",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T17:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+  "id": "2539737451c2a10a"
+ },
+ {
+  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+  "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations…",
+  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+  "source": "NVIDIA",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T16:12:03+00:00",
+  "image": "",
+  "id": "f86062a39cd2817b"
+ },
+ {
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "summary": "",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T20:06:21+00:00",
+  "image": "",
+  "id": "7f54199f24ceec73"
+ },
+ {
+  "title": "Nori launches an AI agent to help families manage their everyday lives",
+  "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+  "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+  "source": "TechCrunch",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T16:00:00+00:00",
+  "image": "",
+  "id": "330596fd3a77440c"
+ }
+]
