@@ -94,5 +94,65 @@
   "time": "2026-12-08T16:00:00+00:00",
   "image": "",
   "id": "330596fd3a77440c"
+ },
+ {
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "summary": "",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T14:20:38+00:00",
+  "image": "",
+  "id": "00e8920eed20fc3b"
+ },
+ {
+  "title": "Judge releases some conversations between ChatGPT and teen shooter who killed 8",
+  "summary": "Judge releases some conversations between ChatGPT and teen shooter who killed 8 Mashable",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SWS0xTmFjczRpaWxyN3JFYmZjWVZKSllaN3BqWGRtZ04zQ3VBekVwaEJEQUVPbmpkT2ZiQUlnSjRoMVgxNjlKQXJrbHdwRV9sdEJpQ2lKcmN3ZGxyNVpyNEU5VDVJWHlrdmpoY2lzaFY2dlhxUnBnbXdscw?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T05:33:47+00:00",
+  "image": "",
+  "id": "5e0a5fbe5689d14a"
+ },
+ {
+  "title": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices",
+  "summary": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices Fortune",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjNaZEw2TDU2dVgwekFnNjNUVVBPbTdkTkZQd0ZxNlFCWEoyaTlMbm85OERRQTd0T3VqZlctMDgzVTZJeDNPYlUxMGJzQVBjWnE1RVNxM2lzdjNBaGJHQ20xMFU0QnpCVlBPV21oQUFlRGtGRi1jckxRNUIyU3NMNTdJZGVXNE1nZWpQdVNwSUM5d0pqVTdsN0JDS2NzX1BhYkpnQTZlT3NISTAxbXd2VGN6b3l6Um9rR3RNcWJRcnNINWp4M3RhSEJCYTBIMzctc3lkQlgyV1FLMGc?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T01:11:00+00:00",
+  "image": "",
+  "id": "897adc00adcb6ccc"
+ },
+ {
+  "title": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots",
+  "summary": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots Fortune",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T01:00:00+00:00",
+  "image": "",
+  "id": "2b25369820244fec"
+ },
+ {
+  "title": "AI Agents Are Going Mainstream: Here's How to Pick the Right One for You",
+  "summary": "AI Agents Are Going Mainstream: Here's How to Pick the Right One for You Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa0FSdU0ySEJ5TGY2LV9Kc3YtSDQ1cl9GXzJJTW9ia3RKQmltNmhnNjE3SkVLb0dnZmNjYXlKTUFXVWdHU0p4TlFOajF0blJMMk80RXlJNVlzWkpIZzdMS3hZZkRDQTJXMkxjclNyMGVGeWZkeU1tOFRXengxcFQ4eWY0MHgyeXd5SHZKSmZDa2YxalM4T2pEaHo2WEh0RUdXRUhFdTR5OEt1XzZyZDU4em5UMmR4T2NuLU14SzVFZlZ1UQ?oc=5",
+  "source": "Bloomberg.com",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T10:30:03+00:00",
+  "image": "",
+  "id": "dc3f21aec424c796"
  }
 ]

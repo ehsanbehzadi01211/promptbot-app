@@ -1,89 +1,5 @@
 [
  {
-  "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-  "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
-  "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-  "source": "NVIDIA",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-07T22:09:17+00:00",
-  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
-  "id": "f54128ca3bfc8923"
- },
- {
-  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-  "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-  "source": "The Verge",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-07T18:26:12+00:00",
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-  "id": "3f1b15fb070afa67"
- },
- {
-  "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
-  "summary": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
-  "source": "Reuters",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-07T18:39:32+00:00",
-  "image": "",
-  "id": "c278dce033626576"
- },
- {
-  "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-  "summary": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
-  "source": "Bloomberg.com",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-07T16:30:00+00:00",
-  "image": "",
-  "id": "da87f1dfc9b1ed95"
- },
- {
-  "title": "Meta just expanded its Muse AI agent",
-  "summary": "Meta just expanded its Muse AI agent 9to5Mac",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTB3MzRTMm5fZmd0M1l2SXk0cXYyRElYNVZ2d2h6bWZBNm5nLWV4V0trMlE2M040NU01UnVPbUZOVWlfVzRXT1FKVTRBQkg0YUdVZXZpWE9yd0VNSmxmT1BBTGJ1RjdQS0NCTjRFVnZ2T3RuTk1MZDRaUVQyM2M0TXBYdDlRd1poNDZvRFR3NHRKNFllQ2VDTmNzRnE0dEhpLXZPRk40c1A?oc=5",
-  "source": "9to5Mac",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-07T16:14:00+00:00",
-  "image": "",
-  "id": "ef08ce671c3e250c"
- },
- {
-  "title": "Post-quantum SSH on the Hub",
-  "summary": "",
-  "url": "https://huggingface.co/blog/ssh-post-quantum",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-08T00:00:00+00:00",
-  "image": "",
-  "id": "58b934a41ffdc688"
- },
- {
-  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-  "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-  "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-  "source": "TechCrunch",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-08T11:00:00+00:00",
-  "image": "",
-  "id": "d225005933e13ff5"
- },
- {
   "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
   "summary": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue The New York Times",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
@@ -190,5 +106,65 @@
   "time": "2026-12-08T16:00:00+00:00",
   "image": "",
   "id": "330596fd3a77440c"
+ },
+ {
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "summary": "",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-08T14:20:38+00:00",
+  "image": "",
+  "id": "00e8920eed20fc3b"
+ },
+ {
+  "title": "Judge releases some conversations between ChatGPT and teen shooter who killed 8",
+  "summary": "Judge releases some conversations between ChatGPT and teen shooter who killed 8 Mashable",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SWS0xTmFjczRpaWxyN3JFYmZjWVZKSllaN3BqWGRtZ04zQ3VBekVwaEJEQUVPbmpkT2ZiQUlnSjRoMVgxNjlKQXJrbHdwRV9sdEJpQ2lKcmN3ZGxyNVpyNEU5VDVJWHlrdmpoY2lzaFY2dlhxUnBnbXdscw?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T05:33:47+00:00",
+  "image": "",
+  "id": "5e0a5fbe5689d14a"
+ },
+ {
+  "title": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices",
+  "summary": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices Fortune",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjNaZEw2TDU2dVgwekFnNjNUVVBPbTdkTkZQd0ZxNlFCWEoyaTlMbm85OERRQTd0T3VqZlctMDgzVTZJeDNPYlUxMGJzQVBjWnE1RVNxM2lzdjNBaGJHQ20xMFU0QnpCVlBPV21oQUFlRGtGRi1jckxRNUIyU3NMNTdJZGVXNE1nZWpQdVNwSUM5d0pqVTdsN0JDS2NzX1BhYkpnQTZlT3NISTAxbXd2VGN6b3l6Um9rR3RNcWJRcnNINWp4M3RhSEJCYTBIMzctc3lkQlgyV1FLMGc?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T01:11:00+00:00",
+  "image": "",
+  "id": "897adc00adcb6ccc"
+ },
+ {
+  "title": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots",
+  "summary": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots Fortune",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T01:00:00+00:00",
+  "image": "",
+  "id": "2b25369820244fec"
+ },
+ {
+  "title": "AI Agents Are Going Mainstream: Here's How to Pick the Right One for You",
+  "summary": "AI Agents Are Going Mainstream: Here's How to Pick the Right One for You Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa0FSdU0ySEJ5TGY2LV9Kc3YtSDQ1cl9GXzJJTW9ia3RKQmltNmhnNjE3SkVLb0dnZmNjYXlKTUFXVWdHU0p4TlFOajF0blJMMk80RXlJNVlzWkpIZzdMS3hZZkRDQTJXMkxjclNyMGVGeWZkeU1tOFRXengxcFQ4eWY0MHgyeXd5SHZKSmZDa2YxalM4T2pEaHo2WEh0RUdXRUhFdTR5OEt1XzZyZDU4em5UMmR4T2NuLU14SzVFZlZ1UQ?oc=5",
+  "source": "Bloomberg.com",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-09T10:30:03+00:00",
+  "image": "",
+  "id": "dc3f21aec424c796"
  }
 ]
