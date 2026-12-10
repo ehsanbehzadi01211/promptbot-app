@@ -1,0 +1,7 @@
+total 440
+drwxr-xr-x 2 runner runner   4096 Dec 10 15:12 .
+drwxr-xr-x 3 runner runner   4096 Dec 10 15:12 ..
+-rw-r--r-- 1 runner runner      0 Dec 10 15:12 log.txt
+-rw-r--r-- 1 runner runner 208944 Dec 10 15:12 vo_dilara.mp3
+-rw-r--r-- 1 runner runner 225216 Dec 10 15:12 vo_farid.mp3
+-rw-r--r-- 1 runner runner    172 Dec 10 15:12 voices.txt

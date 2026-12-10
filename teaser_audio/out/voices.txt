@@ -1,0 +1,2 @@
+fa-IR-DilaraNeural                Female    General                Friendly, Positive
+fa-IR-FaridNeural                 Male      General                Friendly, Positive
