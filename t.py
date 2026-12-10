@@ -8,10 +8,12 @@ for i,(name,k) in enumerate(keys):
     try:
         c=genai.Client(api_key=k)
         tts=[m.name.split("/")[-1] for m in c.models.list() if "tts" in m.name.lower()]
-        print(name,"models ok; tts:",tts,flush=True)
+        allm=[m.name.split("/")[-1] for m in c.models.list()]
+        print(name,"models ok; count",len(allm),"; audio-ish:",[x for x in allm if "audio" in x or "tts" in x or "native" in x or "live" in x],flush=True)
+        tts=["gemini-2.5-flash-preview-tts","gemini-2.5-pro-preview-tts","gemini-3.1-flash-tts-preview","gemini-2.5-flash-tts"]
     except Exception as e:
         print(name,"LIST FAIL:",str(e)[:200],flush=True); continue
-    for m in tts[:2]:
+    for m in tts:
         try:
             r=c.models.generate_content(model=m,contents="Say in Persian, cheerful: سلام! این یک تست صداست.",
               config=types.GenerateContentConfig(response_modalities=["AUDIO"],speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name="Puck")))))
