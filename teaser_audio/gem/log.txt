@@ -1,0 +1,7 @@
+keys: 3
+WORKS ver=v1beta model=gemini-2.5-flash-preview-tts key#0 speech=True mime=audio/L16;codec=pcm;rate=24000
+voice done Puck
+voice fail Fenrir 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g
+voice fail Orus 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g
+music OK key#0 46.0s
+end
