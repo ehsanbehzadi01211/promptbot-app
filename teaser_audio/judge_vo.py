@@ -11,13 +11,13 @@ Q = ("You are a strict native Persian (Farsi) voice director. Listen to this voi
      "4) Rate 1-10: native-sounding Persian accent, energy/enthusiasm, clarity. Answer as compact JSON with keys "
      "transcript, vabasteh_ok, mistakes, accent, energy, clarity.")
 for voice in ["Orus", "Charon", "Fenrir", "Alnilam"]:
-    for li in (2, 1, 3):
+    for li in (2,):
         data = open(f"{D}/{voice}_{li}.wav", "rb").read()
-        for attempt in range(len(keys) * 2):
+        for attempt in range(len(keys)):
             k = keys[attempt % len(keys)]
             try:
-                c = genai.Client(api_key=k)
-                r = c.models.generate_content(model="gemini-3.5-flash", contents=[
+                c = genai.Client(api_key=k, http_options={"timeout": 60000})
+                r = c.models.generate_content(model="gemini-2.5-flash", contents=[
                     types.Part.from_bytes(data=data, mime_type="audio/wav"), Q])
                 print(voice, li, r.text.replace("\n", " ")[:900], file=out, flush=True); break
             except Exception as e:
