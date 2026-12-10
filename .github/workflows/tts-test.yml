@@ -1,0 +1,35 @@
+name: TTS key test
+on:
+  push:
+    branches: [tts-test]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -U google-genai
+      - name: Test
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY1: ${{ secrets.GEMINI_API_KEY1 }}
+          GEMINI_KEY_1: ${{ secrets.GEMINI_KEY_1 }}
+          GEMINI_KEY_2: ${{ secrets.GEMINI_KEY_2 }}
+          GEMINI_KEY_3: ${{ secrets.GEMINI_KEY_3 }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          GEMINI_GOOGLE: ${{ secrets.GOOGLE_API_KEY }}
+          GEMINI_GOOGLE2: ${{ secrets.GOOGLE_AI_KEY }}
+        run: python t.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name github-actions; git config user.email a@b.c
+          git add out || true; git commit -m "tts test out" || echo none; git push origin HEAD:tts-test
