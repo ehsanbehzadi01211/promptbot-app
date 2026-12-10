@@ -3,7 +3,7 @@ name: Teaser voice-over (Gemini TTS)
 on:
   push:
     branches: [teaser-audio]
-    paths: ["teaser_audio/judge_vo.py"]
+    paths: ["teaser_audio/fix_vo.py"]
 
 permissions:
   contents: write
@@ -39,7 +39,7 @@ jobs:
           GEMINI_API_KEY6: ${{ secrets.GEMINI_API_KEY6 }}
           GEMINI_GOOGLE: ${{ secrets.GOOGLE_API_KEY }}
           GEMINI_GOOGLE2: ${{ secrets.GOOGLE_AI_KEY }}
-        run: python teaser_audio/judge_vo.py
+        run: python teaser_audio/fix_vo.py
       - name: Save result
         if: always()
         run: |
