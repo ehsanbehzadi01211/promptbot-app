@@ -14,13 +14,22 @@ STYLE = ("Read the following Persian (Farsi) text as a professional male TV anno
          "exhibition teaser: deep, confident, warm and energetic, cinematic, clear standard Tehrani Persian pronunciation, "
          "medium pace with short dramatic pauses between sentences:\n\n")
 VOICES = ["Charon", "Alnilam", "Orus"]
-MODELS = ["gemini-2.5-pro-preview-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-tts"]
+MODELS = []
+try:
+    _c = genai.Client(api_key=[v for k, v in sorted(os.environ.items()) if "GEMINI" in k and v][0])
+    _all = list(_c.models.list())
+    MODELS = [m.name.split("/")[-1] for m in _all if "tts" in m.name.lower() or "speech" in m.name.lower() or "audio" in m.name.lower()]
+    ALL_NAMES = [m.name for m in _all]
+except Exception as e:
+    ALL_NAMES = ["list failed: " + str(e)[:200]]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out"
 os.makedirs(OUT, exist_ok=True)
 keys = [v for k, v in sorted(os.environ.items()) if "GEMINI" in k and v]
 keys = list(dict.fromkeys(keys))
 log = open(f"{OUT}/log.txt", "w")
 print("keys:", len(keys), file=log, flush=True)
+print("ALL:", ALL_NAMES, file=log, flush=True)
+print("TRY:", MODELS, file=log, flush=True)
 
 for voice in VOICES:
     done = False
@@ -41,6 +50,8 @@ for voice in VOICES:
                 done = True
                 break
             except Exception as e:
+                if "API_KEY" in str(e) or "quota" in str(e).lower() or "429" in str(e):
+                    pass
                 print(f"fail {voice} {model} key#{i}: {str(e)[:200]}", file=log, flush=True)
                 time.sleep(1)
         if done:
