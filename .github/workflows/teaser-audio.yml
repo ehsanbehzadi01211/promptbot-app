@@ -3,7 +3,7 @@ name: Teaser voice-over (Gemini TTS)
 on:
   push:
     branches: [teaser-audio]
-    paths: ["teaser_audio/make_vo_edge.sh", ".github/workflows/teaser-audio.yml"]
+    paths: ["teaser_audio/make_vo.py", ".github/workflows/teaser-audio.yml"]
 
 permissions:
   contents: write
@@ -33,7 +33,13 @@ jobs:
           GEMINI_API_KEY_ALT1: ${{ secrets.GEMINI_KEY_1 }}
           GEMINI_API_KEY_ALT2: ${{ secrets.GEMINI_KEY_2 }}
           GEMINI_API_KEY_ALT3: ${{ secrets.GEMINI_KEY_3 }}
-        run: bash teaser_audio/make_vo_edge.sh
+          GEMINI_API_KEY_ALT4: ${{ secrets.GEMINI_KEY_4 }}
+          GEMINI_API_KEY_ALT5: ${{ secrets.GEMINI_KEY }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY6: ${{ secrets.GEMINI_API_KEY6 }}
+          GEMINI_GOOGLE: ${{ secrets.GOOGLE_API_KEY }}
+          GEMINI_GOOGLE2: ${{ secrets.GOOGLE_AI_KEY }}
+        run: python teaser_audio/make_vo.py teaser_audio/gem
       - name: Save result
         if: always()
         run: |
