@@ -13,12 +13,13 @@ TEXT = ("زاهدان، میزبان رویدادی بزرگ در صنعت مع�
 STYLE = ("Read the following Persian (Farsi) text as a professional male TV announcer for a big industrial "
          "exhibition teaser: deep, confident, warm and energetic, cinematic, clear standard Tehrani Persian pronunciation, "
          "medium pace with short dramatic pauses between sentences:\n\n")
-VOICES = ["Charon", "Alnilam", "Orus"]
+VOICES = ["Charon", "Alnilam"]
 MODELS = []
 try:
     _c = genai.Client(api_key=[v for k, v in sorted(os.environ.items()) if "GEMINI" in k and v][0])
     _all = list(_c.models.list())
-    MODELS = [m.name.split("/")[-1] for m in _all if "tts" in m.name.lower() or "speech" in m.name.lower() or "audio" in m.name.lower()]
+    MODELS = [m.name.split("/")[-1] for m in _all if "tts" in m.name.lower() or "audio" in m.name.lower()]
+    MODELS += ["gemini-omni-flash-preview", "gemini-3.8-flash", "gemini-4-hydrogen", "gemini-3.5-flash"]
     ALL_NAMES = [m.name for m in _all]
 except Exception as e:
     ALL_NAMES = ["list failed: " + str(e)[:200]]
