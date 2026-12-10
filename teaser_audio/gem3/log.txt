@@ -1,0 +1,40 @@
+tts ok 2
+tts ok 5
+check fail 1 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 1 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 1 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 1 gemini-3.7-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':
+check fail 1 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 1 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check ok 1 gemini-3.6-flash teaser_audio/gem2/Orus_1.wav
+check fail 2 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 2 gemini-3.8-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':
+check fail 2 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 2 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 2 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 2 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check ok 2 gemini-3.6-flash teaser_audio/gem3/Orus_2.wav
+check fail 3 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 3 gemini-3.8-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':
+check fail 3 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 3 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 3 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 3 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 3 gemini-3.6-flash The read operation timed out
+check ok 3 gemini-3.6-flash teaser_audio/gem2/Orus_3.wav
+check fail 4 gemini-3.8-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':
+check fail 4 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 4 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 4 gemini-3.7-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':
+check fail 4 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 4 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 4 gemini-3.6-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check ok 4 gemini-3.6-flash teaser_audio/gem2/Orus_4.wav
+check fail 5 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 5 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 5 gemini-3.8-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 5 gemini-3.7-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':
+check fail 5 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 5 gemini-3.7-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand 
+check fail 5 gemini-3.6-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':
+check ok 5 gemini-3.6-flash teaser_audio/gem3/Orus_5.wav
