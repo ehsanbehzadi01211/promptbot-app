@@ -1,0 +1,8 @@
+keys: 3
+Orus line6 key#0: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For
+voice Orus OK
+voice Charon OK
+Fenrir line3 key#1: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For
+voice Fenrir OK
+voice Alnilam OK
+end
