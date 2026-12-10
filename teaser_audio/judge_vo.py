@@ -17,7 +17,7 @@ for voice in ["Orus", "Charon", "Fenrir", "Alnilam"]:
             k = keys[attempt % len(keys)]
             try:
                 c = genai.Client(api_key=k, http_options={"timeout": 60000})
-                r = c.models.generate_content(model="gemini-2.5-flash", contents=[
+                r = c.models.generate_content(model="gemini-3.8-flash", contents=[
                     types.Part.from_bytes(data=data, mime_type="audio/wav"), Q])
                 print(voice, li, r.text.replace("\n", " ")[:900], file=out, flush=True); break
             except Exception as e:
