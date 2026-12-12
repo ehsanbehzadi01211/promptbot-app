@@ -1,0 +1,98 @@
+[
+ {
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T00:00:00+00:00",
+  "image": "",
+  "id": "e9e709dd7903baff"
+ },
+ {
+  "title": "Easing power grid congestion",
+  "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T14:59:34+00:00",
+  "image": "",
+  "id": "34019ad7991090f0"
+ },
+ {
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "summary": "",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T00:00:00+00:00",
+  "image": "",
+  "id": "51f2b3cffcab07e4"
+ },
+ {
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "summary": "",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T00:00:00+00:00",
+  "image": "",
+  "id": "347d71f1c41d10e8"
+ },
+ {
+  "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+  "summary": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches WSJ",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
+  "source": "WSJ",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-11T23:30:00+00:00",
+  "image": "",
+  "id": "269dbbb6ff8da2a5"
+ },
+ {
+  "title": "AI Agent Instinct Launches First App Ahead of Next Week’s WhatsApp Ban",
+  "summary": "AI Agent Instinct Launches First App Ahead of Next Week’s WhatsApp Ban PCMag",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0N6aTEzTzJRYmFmbGQwNmpIWllXejlaVEV4dE9tMDBNaTFJS2FsWDlHV1Y0bXFwY2tkT2RrRHlmYjJHeHZ4MTRHb1hJVWlRVzM3UXo3T3M0dEI1NDFsRWg0c1Zkd0tRcVR3VTRNWXk5bnNQZlRJaHVzOHJHUmJSTTdqQm1VTTFXN29mNURUcVh0Zng1QS1aVVQ0MXQ?oc=5",
+  "source": "PCMag",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-11T12:34:53+00:00",
+  "image": "",
+  "id": "f2f30b89be1788fa"
+ },
+ {
+  "title": "OpenAI launches new flagship model GPT-6.3 Astra",
+  "summary": "OpenAI launches new flagship model GPT-6.3 Astra Fortune",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-11T19:00:00+00:00",
+  "image": "",
+  "id": "aa95dd3fcdc4f9e9"
+ },
+ {
+  "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+  "summary": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3VuX0Y2Wlptd281N1kwSHJOWnZHVW00aGs4RV8tSzM5eGdUS3VQRDNPbVpEdE1mbUZUS1hyeWNma2dCNkQxeHZmeGpKV29XSGctck02N01UeUF5RkJ3YjRaTE5zRU1ZblVvZlpvRGdXTlhZT0dhZ2ZaN0lBTGxxMEpnYjk1Q1YwS3FwODN3cjJPRFJ1QVd4UFpyRzA0UzRTelAtVnhsTUZ5Q3V3c0VwNThIVFVoWFJIY0FZUmdR?oc=5",
+  "source": "SiliconANGLE",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-12T01:31:00+00:00",
+  "image": "",
+  "id": "94a06a93e9138016"
+ }
+]

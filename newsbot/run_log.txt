@@ -1,2 +1,46 @@
-Fri Dec 11 21:29:38 UTC 2026
+Sat Dec 12 04:08:54 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 2 fresh
+Google: 3 fresh
+Google DeepMind: 2 fresh
+NVIDIA: 1 fresh
+Hugging Face: 3 fresh
+The Verge: 10 fresh
+TechCrunch: 11 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 1 fresh
+Product Hunt: 6 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources_games.json
+Xbox Wire: 10 fresh
+PlayStation Blog: 4 fresh
+IGN: 20 fresh
+GameSpot: 13 fresh
+PC Gamer: 30 fresh
+Eurogamer: 26 fresh
+VGC: 10 fresh
+Push Square: 25 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+sent photo New updates to SynthID Detector
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo KOTOR Remake Resurfaces In Leaked Trailer, Looks Great, And 

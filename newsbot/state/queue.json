@@ -1,17 +1,5 @@
 [
  {
-  "title": "New updates to SynthID Detector",
-  "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T17:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
-  "id": "d6611e3edd57f223"
- },
- {
   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
   "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
@@ -22,30 +10,6 @@
   "time": "2026-12-10T17:00:35+00:00",
   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
   "id": "baf7193e75c14529"
- },
- {
-  "title": "Investing in San Francisco",
-  "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-  "url": "https://openai.com/index/investing-in-san-francisco-housing",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T15:00:00+00:00",
-  "image": "",
-  "id": "6038bf24f14a4bd6"
- },
- {
-  "title": "Honoring human rights defenders",
-  "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-  "url": "https://openai.com/index/honoring-human-rights-defenders",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T14:00:00+00:00",
-  "image": "",
-  "id": "26704865ba4f1c54"
  },
  {
   "title": "Playground is expanding to more countries and languages around the world.",
@@ -72,18 +36,6 @@
   "id": "e3583bb0345f9a3d"
  },
  {
-  "title": "Our work with the Farm Bureau to support U.S. farmers",
-  "summary": "A barn in a grass field",
-  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T16:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
-  "id": "3f30a6934e72246f"
- },
- {
   "title": "Accurate, robust transcription for real-world audio",
   "summary": "",
   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -94,30 +46,6 @@
   "time": "2026-12-10T17:06:40+00:00",
   "image": "",
   "id": "1bfd07aab824218a"
- },
- {
-  "title": "Additional privacy information for Australian users",
-  "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-  "url": "https://openai.com/policies/au-privacy-information",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T12:00:00+00:00",
-  "image": "",
-  "id": "869e6acd58c424da"
- },
- {
-  "title": "Reconstructing molecular structures with AI",
-  "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T08:00:00+00:00",
-  "image": "",
-  "id": "f21ee4ef23ad2b69"
  },
  {
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -189,5 +117,101 @@
   "time": "2026-12-10T22:50:00+00:00",
   "image": "",
   "id": "428894140e9291e5"
+ },
+ {
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T00:00:00+00:00",
+  "image": "",
+  "id": "e9e709dd7903baff"
+ },
+ {
+  "title": "Easing power grid congestion",
+  "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T14:59:34+00:00",
+  "image": "",
+  "id": "34019ad7991090f0"
+ },
+ {
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "summary": "",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T00:00:00+00:00",
+  "image": "",
+  "id": "51f2b3cffcab07e4"
+ },
+ {
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "summary": "",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-11T00:00:00+00:00",
+  "image": "",
+  "id": "347d71f1c41d10e8"
+ },
+ {
+  "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+  "summary": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches WSJ",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
+  "source": "WSJ",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-11T23:30:00+00:00",
+  "image": "",
+  "id": "269dbbb6ff8da2a5"
+ },
+ {
+  "title": "AI Agent Instinct Launches First App Ahead of Next Week’s WhatsApp Ban",
+  "summary": "AI Agent Instinct Launches First App Ahead of Next Week’s WhatsApp Ban PCMag",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0N6aTEzTzJRYmFmbGQwNmpIWllXejlaVEV4dE9tMDBNaTFJS2FsWDlHV1Y0bXFwY2tkT2RrRHlmYjJHeHZ4MTRHb1hJVWlRVzM3UXo3T3M0dEI1NDFsRWg0c1Zkd0tRcVR3VTRNWXk5bnNQZlRJaHVzOHJHUmJSTTdqQm1VTTFXN29mNURUcVh0Zng1QS1aVVQ0MXQ?oc=5",
+  "source": "PCMag",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-11T12:34:53+00:00",
+  "image": "",
+  "id": "f2f30b89be1788fa"
+ },
+ {
+  "title": "OpenAI launches new flagship model GPT-6.3 Astra",
+  "summary": "OpenAI launches new flagship model GPT-6.3 Astra Fortune",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-11T19:00:00+00:00",
+  "image": "",
+  "id": "aa95dd3fcdc4f9e9"
+ },
+ {
+  "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+  "summary": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3VuX0Y2Wlptd281N1kwSHJOWnZHVW00aGs4RV8tSzM5eGdUS3VQRDNPbVpEdE1mbUZUS1hyeWNma2dCNkQxeHZmeGpKV29XSGctck02N01UeUF5RkJ3YjRaTE5zRU1ZblVvZlpvRGdXTlhZT0dhZ2ZaN0lBTGxxMEpnYjk1Q1YwS3FwODN3cjJPRFJ1QVd4UFpyRzA0UzRTelAtVnhsTUZ5Q3V3c0VwNThIVFVoWFJIY0FZUmdR?oc=5",
+  "source": "SiliconANGLE",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-12T01:31:00+00:00",
+  "image": "",
+  "id": "94a06a93e9138016"
  }
 ]
