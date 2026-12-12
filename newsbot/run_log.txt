@@ -1,2 +1,45 @@
-Sat Dec 12 20:10:37 UTC 2026
+Sat Dec 12 20:40:57 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 1 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 9 fresh
+TechCrunch: 7 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 1 fresh
+Product Hunt: 4 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 3
+== sources_games.json
+Xbox Wire: 5 fresh
+PlayStation Blog: 2 fresh
+IGN: 20 fresh
+GameSpot: 12 fresh
+PC Gamer: 30 fresh
+Eurogamer: 11 fresh
+VGC: 3 fresh
+Push Square: 20 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
+new items: 8
+== sources.json
+translated via clients5
+sent photo Updating the alignment and AI R&D risk assessments from our 
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Brave the Flooded Banks of the Tigris in Gallipoli’s new Han

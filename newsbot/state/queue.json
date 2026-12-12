@@ -1,136 +1,5 @@
 [
  {
-  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-  "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-  "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-  "source": "NVIDIA",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T17:00:35+00:00",
-  "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-  "id": "baf7193e75c14529"
- },
- {
-  "title": "Playground is expanding to more countries and languages around the world.",
-  "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T17:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
-  "id": "6f49eb95de113634"
- },
- {
-  "title": "Search Live adds new visual responses for your voice conversations.",
-  "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T17:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
-  "id": "e3583bb0345f9a3d"
- },
- {
-  "title": "Accurate, robust transcription for real-world audio",
-  "summary": "",
-  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-  "source": "Google DeepMind",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T17:06:40+00:00",
-  "image": "",
-  "id": "1bfd07aab824218a"
- },
- {
-  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-  "summary": "",
-  "url": "https://www.anthropic.com/news/risk-report-updates",
-  "source": "Anthropic",
-  "official": true,
-  "tools": false,
-  "time": "2026-12-11T10:09:53.176639+00:00",
-  "page": true,
-  "id": "27d1cb96a513b7d6"
- },
- {
-  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-  "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-  "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-  "source": "TechCrunch",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-11T07:41:20+00:00",
-  "image": "",
-  "id": "63f70c8cec8df998"
- },
- {
-  "title": "Adobe Announces Integration With Meta's Muse AI Agent",
-  "summary": "Adobe Announces Integration With Meta's Muse AI Agent Engadget",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTRtRkpGS3pmNFg2Umd0SEQ4UUdHM29sWm5oTmtzOF8tR2o2VWVNYXFkakRlVjc5NkdLNklsUUhXYzBsRWlFT2NuQlg3bG4tdXpwNVg1RUlrcG5mS3lfRThkNXRycDNLQnBERGlhUzNkWU40emcwTUdiS2lVUUhRTk1pem9scmViWm4wS3g3aw?oc=5",
-  "source": "Engadget",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-10T19:45:22+00:00",
-  "image": "",
-  "id": "0c27a7f135d7c69c"
- },
- {
-  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-  "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-  "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-  "source": "The Verge",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-10T21:59:56+00:00",
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100",
-  "id": "fdcb2aed703afd5c"
- },
- {
-  "title": "How to get free AI support from OpenAI for your small business – in 18 US states",
-  "summary": "How to get free AI support from OpenAI for your small business – in 18 US states ZDNET",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmVkVkdwMWM4czRXdExVN3dYRXZSelYtT1BsWkZUaGJsOGYxS29qZHVpa2dzbmVWUU9kRkgxMTlEMVJDUkpnOFl1SE1kOUppeTNFTnJxRnBMZFZPQnROMzZaaGtFQS1GZXVSbVJyZnVXVkVTaTRNclFxalBrZDNUV1ExZldVejlhWUdFYWx3?oc=5",
-  "source": "ZDNET",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-11T08:19:25+00:00",
-  "image": "",
-  "id": "4db06027d7b0041d"
- },
- {
-  "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
-  "summary": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist SiliconANGLE",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
-  "source": "SiliconANGLE",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-10T22:50:00+00:00",
-  "image": "",
-  "id": "428894140e9291e5"
- },
- {
-  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-  "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-11T00:00:00+00:00",
-  "image": "",
-  "id": "e9e709dd7903baff"
- },
- {
   "title": "Easing power grid congestion",
   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -141,30 +10,6 @@
   "time": "2026-12-11T14:59:34+00:00",
   "image": "",
   "id": "34019ad7991090f0"
- },
- {
-  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-  "summary": "",
-  "url": "https://huggingface.co/blog/training-swarms-part-2",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-11T00:00:00+00:00",
-  "image": "",
-  "id": "51f2b3cffcab07e4"
- },
- {
-  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-  "summary": "",
-  "url": "https://huggingface.co/blog/hf-s3ream",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-11T00:00:00+00:00",
-  "image": "",
-  "id": "347d71f1c41d10e8"
  },
  {
   "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
@@ -213,5 +58,40 @@
   "time": "2026-12-12T01:31:00+00:00",
   "image": "",
   "id": "94a06a93e9138016"
+ },
+ {
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/roadshow-launch",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-12T20:40:58.155960+00:00",
+  "page": true,
+  "id": "85a32fe1244f6425"
+ },
+ {
+  "title": "OpenAI Just Released a Bunch of New Math Solutions",
+  "summary": "OpenAI Just Released a Bunch of New Math Solutions Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5VjdoRDFfSk5DV01pTF9CaDQzSW5iV2JJS1FtZHVMTlNTdGViVHdxRUZ2MEJSSnlZN051am8tMTNNQWdVUi1hNXRrRS1IZkVLdXV1ZmNKT0h4eU90aWVaSG1qTXdhaTFmSUd6b0ZTLUtFOGZp?oc=5",
+  "source": "Business Insider",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-12T20:17:00+00:00",
+  "image": "",
+  "id": "3d02268331d362e4"
+ },
+ {
+  "title": "An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out.",
+  "summary": "An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out. Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUlM5cElDQ2x0NXg5VnowS3dFbW4tc0tHd1Yxb0tuaW9sMk42dG1ibWdaN3czWS1aZk0ybTQ0VHZ2Z3V3UUNHX3RpZjVobC1pazhoZmE0YlBHVld6dW1RRE1PcDdOU2hmelphU3ZLN0tFU0FLVzNNU2lRMVpObWhZTEZ1M1FQanl6SDdVUkwta2UtWjFVRXFnT0VaMzY?oc=5",
+  "source": "Business Insider",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-12T10:43:00+00:00",
+  "image": "",
+  "id": "d7d972117c6fabed"
  }
 ]

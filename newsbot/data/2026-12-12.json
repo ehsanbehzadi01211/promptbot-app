@@ -94,5 +94,40 @@
   "time": "2026-12-12T01:31:00+00:00",
   "image": "",
   "id": "94a06a93e9138016"
+ },
+ {
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/roadshow-launch",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-12T20:40:58.155960+00:00",
+  "page": true,
+  "id": "85a32fe1244f6425"
+ },
+ {
+  "title": "OpenAI Just Released a Bunch of New Math Solutions",
+  "summary": "OpenAI Just Released a Bunch of New Math Solutions Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5VjdoRDFfSk5DV01pTF9CaDQzSW5iV2JJS1FtZHVMTlNTdGViVHdxRUZ2MEJSSnlZN051am8tMTNNQWdVUi1hNXRrRS1IZkVLdXV1ZmNKT0h4eU90aWVaSG1qTXdhaTFmSUd6b0ZTLUtFOGZp?oc=5",
+  "source": "Business Insider",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-12T20:17:00+00:00",
+  "image": "",
+  "id": "3d02268331d362e4"
+ },
+ {
+  "title": "An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out.",
+  "summary": "An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out. Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUlM5cElDQ2x0NXg5VnowS3dFbW4tc0tHd1Yxb0tuaW9sMk42dG1ibWdaN3czWS1aZk0ybTQ0VHZ2Z3V3UUNHX3RpZjVobC1pazhoZmE0YlBHVld6dW1RRE1PcDdOU2hmelphU3ZLN0tFU0FLVzNNU2lRMVpObWhZTEZ1M1FQanl6SDdVUkwta2UtWjFVRXFnT0VaMzY?oc=5",
+  "source": "Business Insider",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-12T10:43:00+00:00",
+  "image": "",
+  "id": "d7d972117c6fabed"
  }
 ]
