@@ -1,16 +1,16 @@
-Sat Dec 12 20:40:57 UTC 2026
+Sun Dec 13 09:05:21 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 1 fresh
+OpenAI: 0 fresh
 Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 9 fresh
-TechCrunch: 7 fresh
+The Verge: 4 fresh
+TechCrunch: 4 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 1 fresh
-Product Hunt: 4 fresh
+MIT Technology Review: 0 fresh
+Product Hunt: 5 fresh
 Anthropic: 29 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,28 +18,30 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 3
+new items: 1
 == sources_games.json
-Xbox Wire: 5 fresh
-PlayStation Blog: 2 fresh
-IGN: 20 fresh
-GameSpot: 12 fresh
-PC Gamer: 30 fresh
-Eurogamer: 11 fresh
-VGC: 3 fresh
-Push Square: 20 fresh
+Xbox Wire: 1 fresh
+PlayStation Blog: 1 fresh
+IGN: 7 fresh
+GameSpot: 0 fresh
+PC Gamer: 19 fresh
+Eurogamer: 6 fresh
+VGC: 0 fresh
+Push Square: 9 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
-new items: 8
+Google News: 30 fresh
+new items: 7
 == sources.json
 translated via clients5
-sent photo Updating the alignment and AI R&D risk assessments from our 
+translated via clients5
+sent card Exclusive | OpenAI Financials Show Just How Much It Has Ridi
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Brave the Flooded Banks of the Tigris in Gallipoli’s new Han
+photo url refused HTTP Error 400: Bad Request
+sent card The music of Until Dawn 2: composer revealed, soundtrack det
