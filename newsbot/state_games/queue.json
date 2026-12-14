@@ -1,29 +1,5 @@
 [
  {
-  "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-  "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on. Read more",
-  "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-  "source": "Eurogamer",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-12T18:59:20+00:00",
-  "image": "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "id": "966807f520cda1b1"
- },
- {
-  "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-  "summary": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey. Read more",
-  "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-  "source": "Eurogamer",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-12T11:44:40+00:00",
-  "image": "",
-  "id": "0214d1bea078d8c9"
- },
- {
   "title": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay",
   "summary": "Teen slasher script seems spot on. Until Dawn 2 has been bubbling under the radar a little bit, but based on this live Alama Drafthouse gameplay demo , it’s going to be an essential PS5 exclusive. The original PS4 game is still widely regarded as the best “choose your own adventure” on the market, but based on this short slice, I think its successor could surpass it. Read the full article on…",
   "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
@@ -58,18 +34,6 @@
   "time": "2026-12-12T17:01:05+00:00",
   "image": "",
   "id": "c16cd25bd7a89711"
- },
- {
-  "title": "Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox",
-  "summary": "Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox Business Insider",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5",
-  "source": "Business Insider",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-11T21:08:00+00:00",
-  "image": "",
-  "id": "a5198f58bdfd7b61"
  },
  {
   "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
@@ -154,5 +118,65 @@
   "time": "2026-12-12T22:31:58+00:00",
   "image": "",
   "id": "8f2b7cb5f360bc43"
+ },
+ {
+  "title": "Will GTA 6 be on Xbox Game Pass at launch? Everything you need to know.",
+  "summary": "Will GTA 6 be on Xbox Game Pass at launch? Everything you need to know. Mashable",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sZlBxQnA0c19nVXFvN3lqTmJ4RWRSR1RlZ2h3M3ZFeDQzR2IzWEJLTFlUbm5HOUhWQVZVOG5WM3I3MEZTclVwdFdENmV4bjhMcV9Ub2RZYVFNd21jZFVSOGlDVjlJRzcxb1FrR3dwTWxhSVRfN1E?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-13T09:00:00+00:00",
+  "image": "",
+  "id": "02323276682b454f"
+ },
+ {
+  "title": "007 First Light Is Officially a Huge Hit, Doja Cat Stars in PS5 DLC Mission",
+  "summary": "5 million copies sold. Crown of Aleph, the first major DLC expansion for 007 First Light , will star rapper Doja Cat as new character Neenee. The new mission – Bond’s first as a 00 agent, after the conclusion of the main campaign – will see the suave spy come to Bawma’s aid once again. Those who’ve already played the game will know the Pirate King is portrayed by Lenny Kravitz. Read the full…",
+  "url": "https://www.pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission",
+  "source": "Push Square",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-13T14:00:00+00:00",
+  "image": "https://images.pushsquare.com/53f93516be2f6/large.jpg",
+  "id": "1acf4b02db88b38c"
+ },
+ {
+  "title": "Is 'The Simpsons Hit & Run' the end of \"day one\" with Xbox Game Pass?",
+  "summary": "Is 'The Simpsons Hit & Run' the end of \"day one\" with Xbox Game Pass? Windows Central",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSTdpaHl5Z2RoUHFiNklPS2ZVd1o1MlFodEFnNDV1VHRyeFg2TjczODBRYmp0dXBJRkZTTEJRX0tnZDZVbUd0Q245R3ZBSWRVR0t6Z1p6MFY5azExVnljcGNNbUhsRnpIOVlZUUdXVVdBUXBxZGY4TEEycFhjMVYzMFBaU0R5eFltRTdmejQ2aUdjLVRzTThVWDMxdmEzZ3BiNzl5Q01Zd2xoNEVUQ2k4QmNNVjVBN1FQaFJoQnlQUEZFR2drVmZfTVJUSlQ2YzNsQkhBZURlcnVCekVk?oc=5",
+  "source": "Windows Central",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-13T12:31:57+00:00",
+  "image": "",
+  "id": "dda28f5821913be0"
+ },
+ {
+  "title": "GameSir Fortnite Controller collection: Specs, price, and in-game rewards",
+  "summary": "GameSir Fortnite Controller collection: Specs, price, and in-game rewards Mashable",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU1VoWjBtY19wcEJzaEhpdndSUk5ydHF2T1ljc203Z01sOHhTMlc5Vi1DMWtIWVBVQm1Wdk04UnRNQV9VbnE2aktIcG02Zk13bm1QTlhROS1seF9IYktFWXQxT1Z5YTh0WGVsUzZRM29pOFF2RGotcWZRbDNZZUlQWU5qMDJfMTdmN3Y3MA?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-13T10:00:00+00:00",
+  "image": "",
+  "id": "f0da550dce58bb51"
+ },
+ {
+  "title": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
+  "summary": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more Gematsu",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmhPOE5sRkQzY0c2TFNiVmJIejJicHZkMUYteHVpWm9YMUYxZHNKekdPVVNNQlBZVEQ1ZzJ2cWFGTDlLVEFZMUk3Yk9wOVYzaUlxTGcwQ3lHT0lCeGNEOWNWYS1hSXpYV0NzSkVPUW5zM2FsbHV3NlY5enBWX1d3T0lpOHJXQ1NyNTlHSFhtQzQtY3ZyTzNDMFhFbFJnZ2lsdV9WU0xqcEtwRWRXZlREZWlfSkVWRGhDM21KV0V1NmE?oc=5",
+  "source": "Gematsu",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-13T18:57:50+00:00",
+  "image": "",
+  "id": "4d7f92e5f15d2675"
  }
 ]
