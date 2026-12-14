@@ -1,4 +1,4 @@
-Mon Dec 14 00:51:03 UTC 2026
+Mon Dec 14 15:34:45 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,29 +6,12 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 2 fresh
-TechCrunch: 7 fresh
+The Verge: 1 fresh
+TechCrunch: 4 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 0 fresh
-Product Hunt: 1 fresh
+MIT Technology Review: 1 fresh
+Product Hunt: 3 fresh
 Anthropic: 29 links
-Google News: 30 fresh
-Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
-Google News: 30 fresh
-Google News: 26 fresh
-Google News: 30 fresh
-new items: 0
-== sources_games.json
-Xbox Wire: 1 fresh
-PlayStation Blog: 0 fresh
-IGN: 8 fresh
-GameSpot: 0 fresh
-PC Gamer: 28 fresh
-Eurogamer: 7 fresh
-VGC: 2 fresh
-Push Square: 8 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -36,10 +19,27 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 new items: 5
+== sources_games.json
+Xbox Wire: 1 fresh
+PlayStation Blog: 3 fresh
+IGN: 7 fresh
+GameSpot: 4 fresh
+PC Gamer: 22 fresh
+Eurogamer: 14 fresh
+VGC: 9 fresh
+Push Square: 7 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
 == sources.json
 translated via clients5
-sent photo Anthropic launches roadshow for proposed initial public offe
+sent photo Security
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Cyberpunk 2077 patch 2.51 writes 18 modders into the game's 
+sent card I spend all my free time playing GTA 6, but I don’t neglect 

@@ -1,1 +1,61 @@
-[]
+[
+ {
+  "title": "Security",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/security",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-14T15:34:45.864633+00:00",
+  "page": true,
+  "id": "35d32d7df63e6ad8"
+ },
+ {
+  "title": "OpenAI releases GPT-6.3 Astra",
+  "summary": "OpenAI releases GPT-6.3 Astra Mashable",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-14T05:29:30+00:00",
+  "image": "",
+  "id": "3045b72256a946be"
+ },
+ {
+  "title": "Anthropic CEO Says None of Its AI Too Risky to Release",
+  "summary": "Anthropic CEO Says None of Its AI Too Risky to Release Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaklacXhDTUJIazBJa0ppSTBZbzFxenZhSE1TTFNweUl1MTRQalRjTml3NGpJalpubUtmMWJNNkJ4SWdXRXphYlF6UDBIQkFQSlB3T1l1RkxyWERtZm9PRUxSUEZzbVpqVWVablVKWnRvcThkUlZSdkthazBuNUh0NVNyWUVqdUhvSWlMOUo4ZTFzR1lWZlpfQVM5bGt0Z242MTRxQ29oeFJ3TUJr?oc=5",
+  "source": "Bloomberg",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-14T14:56:33+00:00",
+  "image": "",
+  "id": "59dfbca126d51928"
+ },
+ {
+  "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+  "summary": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+  "source": "Bloomberg",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-14T13:49:09+00:00",
+  "image": "",
+  "id": "cda259a3692a4e36"
+ },
+ {
+  "title": "South Korea to Offer AI Agent Access via Text, Calls and Apps",
+  "summary": "South Korea to Offer AI Agent Access via Text, Calls and Apps Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdTY0UmlVY2xyN2xqek1MNnZkUW1ERTNaTksyNzVpRGlOeTctWHh5dW5nQkRUNVRzTnhNSUs0S3RLcGRsRE9rZy1DUXplc3F4S0dXV29ZZ1FfTHlVLUd1SzNKMVhleGpXQjJPRXNwTVQ2djNpVnBWbHF3MWkwdFNrU2FXMXhYVFpVenU1R1VQUG9ndEU0T0JQSjd2ZEpVcXp3MkdSOXRTMTJqczFBR2ZSSw?oc=5",
+  "source": "Bloomberg",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-14T09:12:20+00:00",
+  "image": "",
+  "id": "07e33bdd2c1099d1"
+ }
+]
