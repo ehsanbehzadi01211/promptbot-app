@@ -1,2 +1,48 @@
-Wed Dec 16 15:40:29 UTC 2026
+Wed Dec 16 17:55:47 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 6 fresh
+Google: 5 fresh
+Google DeepMind: 4 fresh
+NVIDIA: 0 fresh
+Hugging Face: 5 fresh
+The Verge: 10 fresh
+TechCrunch: 16 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 4 fresh
+Product Hunt: 8 fresh
+Anthropic: 30 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources_games.json
+Xbox Wire: 5 fresh
+PlayStation Blog: 4 fresh
+IGN: 20 fresh
+GameSpot: 15 fresh
+PC Gamer: 30 fresh
+Eurogamer: 15 fresh
+VGC: 10 fresh
+Push Square: 21 fresh
+Google News: 30 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+photo url refused HTTP Error 400: Bad Request
+sent card A more helpful creative agent in Google Flow
+== sources_games.json
+translated via clients5
+translated via clients5
+photo url refused HTTP Error 400: Bad Request
+sent card Astro Bot joins the Game Catalog today as we look back at Pl

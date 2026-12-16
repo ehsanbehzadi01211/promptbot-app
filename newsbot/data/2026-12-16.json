@@ -94,5 +94,100 @@
   "time": "2026-12-15T15:00:00+00:00",
   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
   "id": "a4534d543522bc17"
+ },
+ {
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-16T00:00:00+00:00",
+  "image": "",
+  "id": "bab42aca1526c7eb"
+ },
+ {
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-16T00:00:00+00:00",
+  "image": "",
+  "id": "4c652b4198480763"
+ },
+ {
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "summary": "Gemini Titanium logo on a metallic blue background",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source": "Google",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-16T16:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+  "id": "49d14c1f92e54aec"
+ },
+ {
+  "title": "Hugging Face Memo Series",
+  "summary": "",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-16T12:20:44+00:00",
+  "image": "",
+  "id": "19e31c1d63ba9b9d"
+ },
+ {
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "summary": "",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-16T00:00:00+00:00",
+  "image": "",
+  "id": "f258e33b5eb5e3ad"
+ },
+ {
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-16T17:55:47.752009+00:00",
+  "page": true,
+  "id": "03613f4deef3f163"
+ },
+ {
+  "title": "Adobe launches AI agent to help brands sell via personal shopping agents",
+  "summary": "Adobe launches AI agent to help brands sell via personal shopping agents Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5",
+  "source": "Reuters",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-16T16:05:40+00:00",
+  "image": "",
+  "id": "b6a5d095402bc291"
+ },
+ {
+  "title": "Google Gemini Agent Arrives, iOS 27.3 Update Drops and Meta's Project Vellum to Destroy Books | Tech Today",
+  "summary": "Google Gemini Agent Arrives, iOS 27.3 Update Drops and Meta's Project Vellum to Destroy Books | Tech Today CNET",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdjZKQUR1TXVrcGNvTTZSSTJkakR4Ykl1YlNJTEY0OVpVbndxVlRaQ3RiS3dyMmotbW85YzI0dDU1aDRHSlZzeDdOekFEQmd5NzduS3NyQnFoYnItMnBoM3FDLWl2cW5LTkE4Qmw0SUFHZG80S1ltd3h6SzZxMEhCZF9rT2FFR3dzVWxaclJvSTVyWnhDUnRKX1RUTklqN0J3bE1VUW1OczVObC1KdURwVFJHTzhjcEh0VkkzY2pBSzFkcFBtUHZlRXhSMA?oc=5",
+  "source": "CNET",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-16T13:00:00+00:00",
+  "image": "",
+  "id": "df234e6d27e9432f"
  }
 ]
