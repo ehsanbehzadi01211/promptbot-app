@@ -1,17 +1,5 @@
 [
  {
-  "title": "The judgement bubble",
-  "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-  "url": "https://openai.com/index/the-judgement-bubble",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-15T18:00:00+00:00",
-  "image": "",
-  "id": "3234257a61f6ade9"
- },
- {
   "title": "Dynamic Weird Machine Programming",
   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
   "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -22,30 +10,6 @@
   "time": "2026-12-15T18:00:00+00:00",
   "image": "",
   "id": "4474ad40f1555cd4"
- },
- {
-  "title": "AI use is accelerating. So is the gap between companies.",
-  "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-  "url": "https://openai.com/index/enterprise-ai-in-2027",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-15T06:00:00+00:00",
-  "image": "",
-  "id": "6276ecf02783ca15"
- },
- {
-  "title": "How Meesho lets AI clear low-risk pull requests",
-  "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-15T08:00:00+00:00",
-  "image": "",
-  "id": "b998739adf02806a"
  },
  {
   "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -165,5 +129,29 @@
   "time": "2026-12-16T13:00:00+00:00",
   "image": "",
   "id": "df234e6d27e9432f"
+ },
+ {
+  "title": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety",
+  "summary": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety Mashable",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-16T21:58:51+00:00",
+  "image": "",
+  "id": "eba0a23427e11775"
+ },
+ {
+  "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
+  "summary": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade 9to5Google",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHJiLWJuZ0VvMjg2WG92ZDg2T2lONE5LX0dsYlNwSzZMSG1ORkhfWTlSOFZYR2I1cXJTaHhHR1o2SlUzWV82MDc0SzhpdVF0MERvakJMZlludjVFRWZwdmJmaG5lQkM4NUtEWVh0VDZYeWkxNFg2dzhKNkk2NWc0RTlKcFJBU3lrd1F1MTFUeHMtaU5nYTF1UWRDbUFnb19ETDl1eFdFTHY4U3RnLWNFMEpwOTFQd1czdXc?oc=5",
+  "source": "9to5Google",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-16T19:49:00+00:00",
+  "image": "",
+  "id": "9849ffa990794a89"
  }
 ]
