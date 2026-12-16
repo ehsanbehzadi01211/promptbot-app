@@ -1,2 +1,54 @@
-Wed Dec 16 00:47:35 UTC 2026
+Wed Dec 16 06:31:20 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 5 fresh
+Google: 4 fresh
+Google DeepMind: 3 fresh
+NVIDIA: 0 fresh
+Hugging Face: 5 fresh
+The Verge: 10 fresh
+TechCrunch: 16 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 1 fresh
+Product Hunt: 8 fresh
+Anthropic: 29 links
+feed fail Google News HTTP Error 429: Too Many Requests
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
+new items: 8
+== sources_games.json
+Xbox Wire: 4 fresh
+PlayStation Blog: 4 fresh
+IGN: 20 fresh
+GameSpot: 15 fresh
+PC Gamer: 26 fresh
+Eurogamer: 8 fresh
+VGC: 10 fresh
+Push Square: 16 fresh
+Google News: 30 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translate fail clients5 HTTP Error 429: Too Many Requests
+translate fail gtx HTTP Error 429: Too Many Requests
+translated via mymemory
+translate fail clients5 HTTP Error 429: Too Many Requests
+translate fail gtx HTTP Error 429: Too Many Requests
+translated via mymemory
+sent photo OpenAI and NORAD bring more holiday magic to “NORAD Tracks S
+== sources_games.json
+translate fail clients5 HTTP Error 429: Too Many Requests
+translate fail gtx HTTP Error 429: Too Many Requests
+translated via mymemory
+translate fail clients5 HTTP Error 429: Too Many Requests
+translate fail gtx HTTP Error 429: Too Many Requests
+translated via mymemory
+sent photo Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBO
