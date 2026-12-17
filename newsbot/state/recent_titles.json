@@ -1,8 +1,4 @@
 [
- "Advancing computer-use agents for healthcare teams",
- "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
- "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
- "Broadening access to AI for scientists",
  "Strengthening the fight against online child sexual abuse with new tools and support",
  "Science at the Frontier: How scientists use ChatGPT",
  "Our first phase of embedded assessments",
@@ -298,5 +294,9 @@
  "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
  "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
  "SmolSwarm: learning to collaborate through self-distillation",
- "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch"
+ "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+ "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+ "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+ "Mistral takes aim at China’s open AI dominance with two new models",
+ "Anthropic's AI Agents Generate Hundreds of Biology Theories"
 ]

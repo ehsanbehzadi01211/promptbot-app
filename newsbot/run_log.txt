@@ -1,16 +1,16 @@
-Thu Dec 17 18:22:48 UTC 2026
+Thu Dec 17 22:46:50 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 2 fresh
 Google: 4 fresh
-Google DeepMind: 2 fresh
+Google DeepMind: 0 fresh
 NVIDIA: 1 fresh
-Hugging Face: 4 fresh
+Hugging Face: 5 fresh
 The Verge: 10 fresh
 TechCrunch: 20 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 4 fresh
-Product Hunt: 10 fresh
+Product Hunt: 9 fresh
 Anthropic: 29 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 8
+new items: 4
 == sources_games.json
-Xbox Wire: 8 fresh
+Xbox Wire: 10 fresh
 PlayStation Blog: 3 fresh
 IGN: 20 fresh
 GameSpot: 14 fresh
 PC Gamer: 30 fresh
-Eurogamer: 19 fresh
+Eurogamer: 17 fresh
 VGC: 10 fresh
-Push Square: 19 fresh
+Push Square: 21 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -38,8 +38,8 @@ Google News: 30 fresh
 new items: 8
 == sources.json
 translated via clients5
-sent photo Hugging Face Memo Series
+sent photo Advancing the Model Hardware Standard with Arm
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo How to Build an XBOX Controller With XBOX Design Lab
+sent card DokeV launches in 2028 for PS5, Xbox Series, and PC; gamepla

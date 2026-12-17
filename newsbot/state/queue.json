@@ -1,16 +1,5 @@
 [
  {
-  "title": "Advancing the Model Hardware Standard with Arm",
-  "summary": "",
-  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-  "source": "Anthropic",
-  "official": true,
-  "tools": false,
-  "time": "2026-12-16T17:55:47.752009+00:00",
-  "page": true,
-  "id": "03613f4deef3f163"
- },
- {
   "title": "Adobe launches AI agent to help brands sell via personal shopping agents",
   "summary": "Adobe launches AI agent to help brands sell via personal shopping agents Reuters",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5",
@@ -213,5 +202,53 @@
   "time": "2026-12-17T18:00:01+00:00",
   "image": "",
   "id": "70e840418ec860db"
+ },
+ {
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "summary": "",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-17T19:24:18+00:00",
+  "image": "",
+  "id": "826ff95d406e8277"
+ },
+ {
+  "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+  "summary": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
+  "source": "SiliconANGLE",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-17T22:29:00+00:00",
+  "image": "",
+  "id": "74e640628f450605"
+ },
+ {
+  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "source": "TechCrunch",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-17T18:29:37+00:00",
+  "image": "",
+  "id": "76c0668f7fa6f655"
+ },
+ {
+  "title": "Anthropic's AI Agents Generate Hundreds of Biology Theories",
+  "summary": "Anthropic's AI Agents Generate Hundreds of Biology Theories Gizmodo",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXlqUHVialp1dmZ0Y2ZhNUVzUzNmOTZTbzd0cUlrMGVmZVE5bm9IM0pLN2tIdzBrazM1WldFNzZBTXpxNFdfcjZCMHI5aE5kMU5SYlZyb2xxZ1pCZ0pGRHpkdDJCbkZSQVJFbG5TZzZzckpRcmwxQl9VUjZKYzVzaFhsSkUtRFNuYjVlNE5aeTV0emlxLW9DRU9JanlpaFBjc0JZMDhhUQ?oc=5",
+  "source": "Gizmodo",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-17T21:50:20+00:00",
+  "image": "",
+  "id": "6d850e587f5a946b"
  }
 ]
