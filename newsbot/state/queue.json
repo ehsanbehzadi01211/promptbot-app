@@ -1,41 +1,5 @@
 [
  {
-  "title": "Dynamic Weird Machine Programming",
-  "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-  "url": "https://openai.com/index/dynamic-weird-machine-programming",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-15T18:00:00+00:00",
-  "image": "",
-  "id": "4474ad40f1555cd4"
- },
- {
-  "title": "How Gemini 4 is helping scientists accelerate their research",
-  "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-15T17:30:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-  "id": "4655025a19186470"
- },
- {
-  "title": "How scientists really use AI, according to new data",
-  "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-15T15:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-  "id": "a4534d543522bc17"
- },
- {
   "title": "How Deutsche Telekom turns conversation into connection",
   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -153,5 +117,29 @@
   "time": "2026-12-16T19:49:00+00:00",
   "image": "",
   "id": "9849ffa990794a89"
+ },
+ {
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "summary": "",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-16T20:03:38+00:00",
+  "image": "",
+  "id": "1b0d3f6ab7d7354b"
+ },
+ {
+  "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing",
+  "summary": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing Mashable",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-16T22:33:43+00:00",
+  "image": "",
+  "id": "780cc0646af3f163"
  }
 ]
