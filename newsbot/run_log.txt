@@ -1,2 +1,46 @@
-Thu Dec 17 11:17:15 UTC 2026
+Thu Dec 17 12:53:48 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 1 fresh
+Google: 1 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 1 fresh
+The Verge: 7 fresh
+TechCrunch: 14 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 4 fresh
+Product Hunt: 13 fresh
+Anthropic: 30 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 3
+== sources_games.json
+Xbox Wire: 4 fresh
+PlayStation Blog: 3 fresh
+IGN: 20 fresh
+GameSpot: 9 fresh
+PC Gamer: 30 fresh
+Eurogamer: 14 fresh
+VGC: 10 fresh
+Push Square: 15 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 4
+== sources.json
+translated via clients5
+translated via clients5
+sent photo Advancing frontier cyber defense with Gemini Titanium
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Achievement Unlocked: The Story Behind Fiesta Online on XBOX

@@ -1,41 +1,5 @@
 [
  {
-  "title": "How Deutsche Telekom turns conversation into connection",
-  "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-16T00:00:00+00:00",
-  "image": "",
-  "id": "bab42aca1526c7eb"
- },
- {
-  "title": "How Brex is testing Daybreak to speed up security reviews",
-  "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-16T00:00:00+00:00",
-  "image": "",
-  "id": "4c652b4198480763"
- },
- {
-  "title": "Advancing frontier cyber defense with Gemini Titanium",
-  "summary": "Gemini Titanium logo on a metallic blue background",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-16T16:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-  "id": "49d14c1f92e54aec"
- },
- {
   "title": "Hugging Face Memo Series",
   "summary": "",
   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -46,18 +10,6 @@
   "time": "2026-12-16T12:20:44+00:00",
   "image": "",
   "id": "19e31c1d63ba9b9d"
- },
- {
-  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-  "summary": "",
-  "url": "https://huggingface.co/blog/tokenizers-v1-release",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-16T00:00:00+00:00",
-  "image": "",
-  "id": "f258e33b5eb5e3ad"
  },
  {
   "title": "Advancing the Model Hardware Standard with Arm",
@@ -141,5 +93,41 @@
   "time": "2026-12-16T22:33:43+00:00",
   "image": "",
   "id": "780cc0646af3f163"
+ },
+ {
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-17T00:00:00+00:00",
+  "image": "",
+  "id": "3bf7f4bcfffbb288"
+ },
+ {
+  "title": "Google is rolling out Gemini for Home updates, and one of them lets you talk to Santa",
+  "summary": "Google is rolling out Gemini for Home updates, and one of them lets you talk to Santa Android Central",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNekNER0J1d3BaMWpPUy14Y09FNTFkM2F4ODVySGlqU1EwclVlSk02eS1LUWVIZHBteUNfc3ZHUmtzYmQyQk41TmRjR2htUXAyMFF5NTRBdmJnZngyNXdsUF9tWlJxQ2htR09TWVJiUS1nX2U4RzdLbS1oMmdodlc2cXdPaHVFVnF1VjVpSlhuT20zckNQek4wSmthZzJFeEhmWkVwSE5tYnlxck1aWk5UamxXMlRoWUhVRzlPUlR4NkhOekhEbEtUUkpVU0FLd0JCaDdQSDVJR0hnTGtDLUtRMElGNlN0alEtNjdKWnpwYjhQbG9KUzBfWGdMNkRtV1lsTU1nZXJn?oc=5",
+  "source": "Android Central",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-17T11:23:06+00:00",
+  "image": "",
+  "id": "54765eae86487d94"
+ },
+ {
+  "title": "Google now lets you make its new Gemini agent the default experience",
+  "summary": "Google now lets you make its new Gemini agent the default experience Android Authority",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalRWRlZaWTlIbVk0VTZId0c5SElaQmFBdkpQaWtCdk02bTd2N3hucjc1M1RyZHNRSXM2Z052LXlnTlVsWG5GUko5RVM0a00zVEJXWFlUbEpFRVhyUjU5NWdCXzFURWFzR2xBZFJmLVUwWFIzXzFhbnVlVldLQzU2QWR1M0lIeURMTTBPQVF3?oc=5",
+  "source": "Android Authority",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-17T08:10:00+00:00",
+  "image": "",
+  "id": "8c53d2c552336c5f"
  }
 ]
