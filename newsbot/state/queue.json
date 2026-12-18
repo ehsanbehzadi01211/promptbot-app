@@ -1,29 +1,5 @@
 [
  {
-  "title": "Google now lets you make its new Gemini agent the default experience",
-  "summary": "Google now lets you make its new Gemini agent the default experience Android Authority",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalRWRlZaWTlIbVk0VTZId0c5SElaQmFBdkpQaWtCdk02bTd2N3hucjc1M1RyZHNRSXM2Z052LXlnTlVsWG5GUko5RVM0a00zVEJXWFlUbEpFRVhyUjU5NWdCXzFURWFzR2xBZFJmLVUwWFIzXzFhbnVlVldLQzU2QWR1M0lIeURMTTBPQVF3?oc=5",
-  "source": "Android Authority",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-17T08:10:00+00:00",
-  "image": "",
-  "id": "8c53d2c552336c5f"
- },
- {
-  "title": "Introducing EmbeddingGemma for Biomedicine",
-  "summary": "EmbeddingGemma for Biomedicine",
-  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T17:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-  "id": "68b223ca4c39b4c8"
- },
- {
   "title": "Global post-election report",
   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
   "url": "https://openai.com/index/global-post-election-report",
@@ -262,5 +238,77 @@
   "time": "2026-12-18T10:39:24+00:00",
   "image": "",
   "id": "74a8281dacb3c296"
+ },
+ {
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T11:30:00+00:00",
+  "image": "",
+  "id": "7937d54a3be5daec"
+ },
+ {
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "Google",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T16:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+  "id": "2311d667b1478598"
+ },
+ {
+  "title": "How we built Intelligent UI in ChatGPT",
+  "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T08:00:00+00:00",
+  "image": "",
+  "id": "d7e1ba763c15f50e"
+ },
+ {
+  "title": "Market beyond your means",
+  "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T00:00:00+00:00",
+  "image": "",
+  "id": "73dd2a7b8870ab58"
+ },
+ {
+  "title": "Raycast Agents brings Claude Code and Codex to one Mac app",
+  "summary": "Raycast Agents brings Claude Code and Codex to one Mac app 9to5Mac",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCdG9DVkpkY0JrN1IwOXBDcmVOMXk4TGctWGRjaEVFUnFQd21YUWNVTGFOMjBOR0ZreVBpaDFFZlljcDEwVGpLR2RaWTZmVzloT0tkTGJ5aG53T2RKNHREX1h2dmRBVjNGdmlOYWh6ZnB2RWlxcnFz?oc=5",
+  "source": "9to5Mac",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T19:24:00+00:00",
+  "image": "",
+  "id": "ef567fe6ff24d765"
+ },
+ {
+  "title": "Grok Bot on CarPlay lets you call your AI agent",
+  "summary": "Grok Bot on CarPlay lets you call your AI agent 9to5Mac",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IVkVKZmV5RTh6UDhyY0ZvOTdMcWVuQnV5LWRrazRlNWNadnRGeThqOTdTckh6ZG5RcEJoazFxanZjNWNXRXlCXzYtbWlwLXRZUjFteXF2R0lod2JROW0zbG5yTTk?oc=5",
+  "source": "9to5Mac",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T17:27:00+00:00",
+  "image": "",
+  "id": "23d1e3ffd3bb422f"
  }
 ]
