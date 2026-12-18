@@ -34,5 +34,41 @@
   "time": "2026-12-18T00:09:00+00:00",
   "image": "",
   "id": "e6a158c8c072b059"
+ },
+ {
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "summary": "",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T05:00:13+00:00",
+  "image": "",
+  "id": "e86c773126ef292a"
+ },
+ {
+  "title": "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents",
+  "summary": "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents Engadget",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1GUFpfcDdGcnFaeldQZWNmU0dUNXlHWkIxaWN0RkVnV2N6NFZTTWI1c2xwbF9DX0VGaHVDN0pJblJSOEticE9IajhKZmsyNTN2TkY5aGNocE9fLVFhVkJpVF9NSExDMkQ1ekxzdXFVWkFLcWNZUTNmazFkeHI5Tnl2Q251RGgt?oc=5",
+  "source": "Engadget",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T09:02:13+00:00",
+  "image": "",
+  "id": "82a3d5ff97777dca"
+ },
+ {
+  "title": "OpenAI's Dots are now available on the Apple Watch",
+  "summary": "OpenAI's Dots are now available on the Apple Watch Mashable",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYnRPNWdNUjNBQjIwZm9YWHdvb3ZYYzVjcFlRVXNnNFk3RGZpSkJjX2Y0MGljUFpJblUtRFFNemsyOWlEaENwM3pXQVNIM19YYmpPZEpZWWdQcjBaakE?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T09:13:08+00:00",
+  "image": "",
+  "id": "8438d8ad9ce14d25"
  }
 ]

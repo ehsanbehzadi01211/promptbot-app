@@ -1,7 +1,4 @@
 [
- "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
- "Introducing GPT-6.2 Astra and Sol",
- "Introducing ChatGPT for Sales",
  "Introducing OpenAI for Chile",
  "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
  "Strengthening NATO and allied cyber defenses with AI",
@@ -298,5 +295,8 @@
  "Anthropic's AI Agents Generate Hundreds of Biology Theories",
  "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
  "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
- "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back"
+ "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
+ "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+ "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents",
+ "OpenAI's Dots are now available on the Apple Watch"
 ]

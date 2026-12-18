@@ -1,41 +1,5 @@
 [
  {
-  "title": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety",
-  "summary": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety Mashable",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5",
-  "source": "Mashable",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-16T21:58:51+00:00",
-  "image": "",
-  "id": "eba0a23427e11775"
- },
- {
-  "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
-  "summary": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade 9to5Google",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHJiLWJuZ0VvMjg2WG92ZDg2T2lONE5LX0dsYlNwSzZMSG1ORkhfWTlSOFZYR2I1cXJTaHhHR1o2SlUzWV82MDc0SzhpdVF0MERvakJMZlludjVFRWZwdmJmaG5lQkM4NUtEWVh0VDZYeWkxNFg2dzhKNkk2NWc0RTlKcFJBU3lrd1F1MTFUeHMtaU5nYTF1UWRDbUFnb19ETDl1eFdFTHY4U3RnLWNFMEpwOTFQd1czdXc?oc=5",
-  "source": "9to5Google",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-16T19:49:00+00:00",
-  "image": "",
-  "id": "9849ffa990794a89"
- },
- {
-  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-  "summary": "",
-  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-  "source": "Google DeepMind",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-16T20:03:38+00:00",
-  "image": "",
-  "id": "1b0d3f6ab7d7354b"
- },
- {
   "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing",
   "summary": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing Mashable",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
@@ -262,5 +226,41 @@
   "time": "2026-12-18T00:09:00+00:00",
   "image": "",
   "id": "e6a158c8c072b059"
+ },
+ {
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "summary": "",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T05:00:13+00:00",
+  "image": "",
+  "id": "e86c773126ef292a"
+ },
+ {
+  "title": "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents",
+  "summary": "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents Engadget",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1GUFpfcDdGcnFaeldQZWNmU0dUNXlHWkIxaWN0RkVnV2N6NFZTTWI1c2xwbF9DX0VGaHVDN0pJblJSOEticE9IajhKZmsyNTN2TkY5aGNocE9fLVFhVkJpVF9NSExDMkQ1ekxzdXFVWkFLcWNZUTNmazFkeHI5Tnl2Q251RGgt?oc=5",
+  "source": "Engadget",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T09:02:13+00:00",
+  "image": "",
+  "id": "82a3d5ff97777dca"
+ },
+ {
+  "title": "OpenAI's Dots are now available on the Apple Watch",
+  "summary": "OpenAI's Dots are now available on the Apple Watch Mashable",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYnRPNWdNUjNBQjIwZm9YWHdvb3ZYYzVjcFlRVXNnNFk3RGZpSkJjX2Y0MGljUFpJblUtRFFNemsyOWlEaENwM3pXQVNIM19YYmpPZEpZWWdQcjBaakE?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T09:13:08+00:00",
+  "image": "",
+  "id": "8438d8ad9ce14d25"
  }
 ]
