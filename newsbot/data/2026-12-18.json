@@ -70,5 +70,65 @@
   "time": "2026-12-18T09:13:08+00:00",
   "image": "",
   "id": "8438d8ad9ce14d25"
+ },
+ {
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T08:00:00+00:00",
+  "image": "",
+  "id": "3aeade938fbaf241"
+ },
+ {
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "summary": "",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T00:00:00+00:00",
+  "image": "",
+  "id": "2bce7c1a02278a90"
+ },
+ {
+  "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+  "summary": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch MacRumors",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEMtaTY3aFNlYTRqX29RNHZGZFVkRUxTdlotLTZvM0FPc0Jjc1pvMWtEbkNMZWRaYkszQVN0b085ZzhIVU1jNThMLWM3Q2x2TlJabjN4VzlFWjR2SlczaEw5LUR6d1duUUg3LU5UcTZOLWVkclhHemVlaUpzdGlKWWd6SWVlRGxyMGc2N2FqOA?oc=5",
+  "source": "MacRumors",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T15:46:59+00:00",
+  "image": "",
+  "id": "af413aba42f0e46b"
+ },
+ {
+  "title": "Forget sending AI agents off on errands. The next big shift is working side-by-side",
+  "summary": "Forget sending AI agents off on errands. The next big shift is working side-by-side Axios",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUk1PcDZLVVNZSkpYOURsM3F5VFY3c1R4d1NfdDBJY0h4NmxHWjMzLUMwWnZZdldMY0w4R09BU09IY3JKSktZTDR0bllfV3o3N0FGcFNCd01ROTZsdXFWeHE2TS1wSWoxVllMOFVodmFhSDdXLWJRMVU0UQ?oc=5",
+  "source": "Axios",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T13:59:59+00:00",
+  "image": "",
+  "id": "3fb914e011edb9d8"
+ },
+ {
+  "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+  "summary": "Perplexity wades into the AI coding wars with model-agnostic agents The Decoder",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXd2YjAzUjRVc1BRUkN0OXNjQnNDWWVqY1dOdVpla0VEYWt6LWNDM1c4N2xGRWphTmNUR0Q1enNqWTA2OTM4VmgtdlEzRDRRek5WVW04ZnYtX0dCdmQ0WnkxUElqUmFVQmdqSWh0NjIwNTBCTDlQZjVRNEpCU2YwQnctaHNLNUV5dGgyeEQxTDQ3Zi1JOXhV?oc=5",
+  "source": "The Decoder",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T10:39:24+00:00",
+  "image": "",
+  "id": "74a8281dacb3c296"
  }
 ]

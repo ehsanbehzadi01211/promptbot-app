@@ -1,41 +1,5 @@
 [
  {
-  "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing",
-  "summary": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing Mashable",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
-  "source": "Mashable",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-16T22:33:43+00:00",
-  "image": "",
-  "id": "780cc0646af3f163"
- },
- {
-  "title": "PerfectTed is making AI everyone’s advantage",
-  "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-  "url": "https://openai.com/business/customer-stories/perfectted",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T00:00:00+00:00",
-  "image": "",
-  "id": "3bf7f4bcfffbb288"
- },
- {
-  "title": "Google is rolling out Gemini for Home updates, and one of them lets you talk to Santa",
-  "summary": "Google is rolling out Gemini for Home updates, and one of them lets you talk to Santa Android Central",
-  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNekNER0J1d3BaMWpPUy14Y09FNTFkM2F4ODVySGlqU1EwclVlSk02eS1LUWVIZHBteUNfc3ZHUmtzYmQyQk41TmRjR2htUXAyMFF5NTRBdmJnZngyNXdsUF9tWlJxQ2htR09TWVJiUS1nX2U4RzdLbS1oMmdodlc2cXdPaHVFVnF1VjVpSlhuT20zckNQek4wSmthZzJFeEhmWkVwSE5tYnlxck1aWk5UamxXMlRoWUhVRzlPUlR4NkhOekhEbEtUUkpVU0FLd0JCaDdQSDVJR0hnTGtDLUtRMElGNlN0alEtNjdKWnpwYjhQbG9KUzBfWGdMNkRtV1lsTU1nZXJn?oc=5",
-  "source": "Android Central",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-17T11:23:06+00:00",
-  "image": "",
-  "id": "54765eae86487d94"
- },
- {
   "title": "Google now lets you make its new Gemini agent the default experience",
   "summary": "Google now lets you make its new Gemini agent the default experience Android Authority",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalRWRlZaWTlIbVk0VTZId0c5SElaQmFBdkpQaWtCdk02bTd2N3hucjc1M1RyZHNRSXM2Z052LXlnTlVsWG5GUko5RVM0a00zVEJXWFlUbEpFRVhyUjU5NWdCXzFURWFzR2xBZFJmLVUwWFIzXzFhbnVlVldLQzU2QWR1M0lIeURMTTBPQVF3?oc=5",
@@ -106,30 +70,6 @@
   "time": "2026-12-17T17:52:43+00:00",
   "image": "",
   "id": "f4110be563fa6a85"
- },
- {
-  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-  "summary": "",
-  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T00:00:00+00:00",
-  "image": "",
-  "id": "2521eacaea280db2"
- },
- {
-  "title": "SmolSwarm: learning to collaborate through self-distillation",
-  "summary": "",
-  "url": "https://huggingface.co/blog/smolswarm",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T00:00:00+00:00",
-  "image": "",
-  "id": "824bc9422260b81c"
  },
  {
   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
@@ -262,5 +202,65 @@
   "time": "2026-12-18T09:13:08+00:00",
   "image": "",
   "id": "8438d8ad9ce14d25"
+ },
+ {
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T08:00:00+00:00",
+  "image": "",
+  "id": "3aeade938fbaf241"
+ },
+ {
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "summary": "",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T00:00:00+00:00",
+  "image": "",
+  "id": "2bce7c1a02278a90"
+ },
+ {
+  "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+  "summary": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch MacRumors",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEMtaTY3aFNlYTRqX29RNHZGZFVkRUxTdlotLTZvM0FPc0Jjc1pvMWtEbkNMZWRaYkszQVN0b085ZzhIVU1jNThMLWM3Q2x2TlJabjN4VzlFWjR2SlczaEw5LUR6d1duUUg3LU5UcTZOLWVkclhHemVlaUpzdGlKWWd6SWVlRGxyMGc2N2FqOA?oc=5",
+  "source": "MacRumors",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T15:46:59+00:00",
+  "image": "",
+  "id": "af413aba42f0e46b"
+ },
+ {
+  "title": "Forget sending AI agents off on errands. The next big shift is working side-by-side",
+  "summary": "Forget sending AI agents off on errands. The next big shift is working side-by-side Axios",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUk1PcDZLVVNZSkpYOURsM3F5VFY3c1R4d1NfdDBJY0h4NmxHWjMzLUMwWnZZdldMY0w4R09BU09IY3JKSktZTDR0bllfV3o3N0FGcFNCd01ROTZsdXFWeHE2TS1wSWoxVllMOFVodmFhSDdXLWJRMVU0UQ?oc=5",
+  "source": "Axios",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T13:59:59+00:00",
+  "image": "",
+  "id": "3fb914e011edb9d8"
+ },
+ {
+  "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+  "summary": "Perplexity wades into the AI coding wars with model-agnostic agents The Decoder",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXd2YjAzUjRVc1BRUkN0OXNjQnNDWWVqY1dOdVpla0VEYWt6LWNDM1c4N2xGRWphTmNUR0Q1enNqWTA2OTM4VmgtdlEzRDRRek5WVW04ZnYtX0dCdmQ0WnkxUElqUmFVQmdqSWh0NjIwNTBCTDlQZjVRNEpCU2YwQnctaHNLNUV5dGgyeEQxTDQ3Zi1JOXhV?oc=5",
+  "source": "The Decoder",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T10:39:24+00:00",
+  "image": "",
+  "id": "74a8281dacb3c296"
  }
 ]

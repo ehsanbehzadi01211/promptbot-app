@@ -1,9 +1,4 @@
 [
- "Introducing OpenAI for Chile",
- "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
- "Strengthening NATO and allied cyber defenses with AI",
- "Astra for Law leads in legal intelligence",
- "Put Gemini to work for you",
  "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
  "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
  "Microsoft launches MAI Code 2 models to challenge OpenAI and Anthropic in AI coding",
@@ -298,5 +293,10 @@
  "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
  "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
  "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents",
- "OpenAI's Dots are now available on the Apple Watch"
+ "OpenAI's Dots are now available on the Apple Watch",
+ "Introducing GPT-Live-1.2 with full-duplex video",
+ "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+ "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+ "Forget sending AI agents off on errands. The next big shift is working side-by-side",
+ "Perplexity wades into the AI coding wars with model-agnostic agents"
 ]

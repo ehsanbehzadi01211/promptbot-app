@@ -1,2 +1,47 @@
-Fri Dec 18 10:50:00 UTC 2026
+Fri Dec 18 16:12:44 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 2 fresh
+Google: 3 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 1 fresh
+Hugging Face: 4 fresh
+The Verge: 7 fresh
+TechCrunch: 17 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 1 fresh
+Product Hunt: 17 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 5
+== sources_games.json
+Xbox Wire: 7 fresh
+PlayStation Blog: 5 fresh
+IGN: 20 fresh
+GameSpot: 14 fresh
+PC Gamer: 25 fresh
+Eurogamer: 12 fresh
+VGC: 10 fresh
+Push Square: 16 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+sent card Google is rolling out Gemini for Home updates, and one of th
+== sources_games.json
+translated via clients5
+translated via clients5
+photo url refused HTTP Error 400: Bad Request
+sent card Escape the Backrooms invites you to the Afterparty Update, l
