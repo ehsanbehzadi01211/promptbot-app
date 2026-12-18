@@ -1,4 +1,4 @@
-Thu Dec 17 22:46:50 UTC 2026
+Fri Dec 18 02:13:02 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 2 fresh
@@ -9,8 +9,8 @@ Hugging Face: 5 fresh
 The Verge: 10 fresh
 TechCrunch: 20 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 4 fresh
-Product Hunt: 9 fresh
+MIT Technology Review: 1 fresh
+Product Hunt: 8 fresh
 Anthropic: 29 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 4
+new items: 3
 == sources_games.json
 Xbox Wire: 10 fresh
 PlayStation Blog: 3 fresh
 IGN: 20 fresh
 GameSpot: 14 fresh
 PC Gamer: 30 fresh
-Eurogamer: 17 fresh
-VGC: 10 fresh
-Push Square: 21 fresh
+Eurogamer: 13 fresh
+VGC: 7 fresh
+Push Square: 18 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,11 +35,12 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 8
+new items: 2
 == sources.json
 translated via clients5
-sent photo Advancing the Model Hardware Standard with Arm
+translated via clients5
+sent card Adobe launches AI agent to help brands sell via personal sho
 == sources_games.json
 translated via clients5
 translated via clients5
-sent card DokeV launches in 2028 for PS5, Xbox Series, and PC; gamepla
+sent photo The Star Wars: Knights of the Old Republic Remake Trailer Al

@@ -1,0 +1,38 @@
+[
+ {
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "summary": "",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-17T22:51:03+00:00",
+  "image": "",
+  "id": "59f1bf3e6f68d026"
+ },
+ {
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "source": "TechCrunch",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T01:32:25+00:00",
+  "image": "",
+  "id": "1fd9096066a5613b"
+ },
+ {
+  "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
+  "summary": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDREMi1pOUYxeXZwZHQ4cW9iZU5XYVJnMUJjWGpPWldYUEJsZ3FXbHRMeXpXT3E4SUNOWHlmVWtLWDNRZ2d1NGlxWFdpaGF1RWRrTWJmRmUwRV9ERUhQSUx3VDVDTlQ4TDV0UDJUQUJRTFh0Qnk3WmwxbmwtTWJ0ekxkd3hmU2RQUlZOd1pucEEwSE1TLWVZbEtJcU9TZXM1dF9zOGdtTQ?oc=5",
+  "source": "SiliconANGLE",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T00:09:00+00:00",
+  "image": "",
+  "id": "e6a158c8c072b059"
+ }
+]
