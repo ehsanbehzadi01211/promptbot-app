@@ -1,0 +1,86 @@
+[
+ {
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T00:00:00+00:00",
+  "image": "",
+  "id": "82e2ef08ecd121b5"
+ },
+ {
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T00:00:00+00:00",
+  "image": "",
+  "id": "d0c14dbf5a76a849"
+ },
+ {
+  "title": "From better models to faster inference with Etched",
+  "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T00:00:00+00:00",
+  "image": "",
+  "id": "d89c0cd582d77935"
+ },
+ {
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+  "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "source": "TechCrunch",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-18T22:19:44+00:00",
+  "image": "",
+  "id": "0c9d9d2aa4c8f6c7"
+ },
+ {
+  "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+  "summary": "Foundation Friday: Google, OpenAI and Meta release new AI models SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
+  "source": "SiliconANGLE",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-19T00:17:00+00:00",
+  "image": "",
+  "id": "8500bb8d6dbe13eb"
+ },
+ {
+  "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+  "summary": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week CNET",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTk0VGtVdDJDdElzZEVrYzNjTWxFSktLVlB4Y2NBQll0eFBzWHlYdlk4SnFZOVdRVXFsdUFUNnppZTlOUHRkWGRUQkxORXU2aWxFMnlMbHJQWWduR0pWdVRUVXZqZFNIajJsMDc4UGw2QUdPSUhLaW1IUGxVc2RVU1BZMHNDLWgxcmNUeUQxRllaOXpkMmctazJNVQ?oc=5",
+  "source": "CNET",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T22:13:58+00:00",
+  "image": "",
+  "id": "fcc5bbc7b1d9bbdb"
+ },
+ {
+  "title": "Perplexity's new agent collaborates with a medley of models",
+  "summary": "Perplexity's new agent collaborates with a medley of models The Register",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclllY2RiY3JrdTlKcEZrVVFCaDJqaGRmcFAxUS0xX1F4WWNiNWduajF6SUUtX1dxTVNxV1NmTWN0ekpHTEF3cUZHUWVoaWxGN1JvZlBUOUg2THViN1RtNzY3RVB3aWp2LV9RUllFUnpOc2RoOHh5UEtGZjZiUTZ6UEx0SW94OVZmRTM4aU81UVMtc0NNdk05QXJPVktNUUpHVzJkQ2pGXzlBUzRzRnNaVll2TDkwdw?oc=5",
+  "source": "The Register",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-18T21:24:17+00:00",
+  "image": "",
+  "id": "283513339445a968"
+ }
+]
