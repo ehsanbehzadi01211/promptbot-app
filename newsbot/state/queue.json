@@ -1,77 +1,5 @@
 [
  {
-  "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-  "summary": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants SiliconANGLE",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
-  "source": "SiliconANGLE",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-17T22:29:00+00:00",
-  "image": "",
-  "id": "74e640628f450605"
- },
- {
-  "title": "Mistral takes aim at China’s open AI dominance with two new models",
-  "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-  "source": "TechCrunch",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T18:29:37+00:00",
-  "image": "",
-  "id": "76c0668f7fa6f655"
- },
- {
-  "title": "Anthropic's AI Agents Generate Hundreds of Biology Theories",
-  "summary": "Anthropic's AI Agents Generate Hundreds of Biology Theories Gizmodo",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXlqUHVialp1dmZ0Y2ZhNUVzUzNmOTZTbzd0cUlrMGVmZVE5bm9IM0pLN2tIdzBrazM1WldFNzZBTXpxNFdfcjZCMHI5aE5kMU5SYlZyb2xxZ1pCZ0pGRHpkdDJCbkZSQVJFbG5TZzZzckpRcmwxQl9VUjZKYzVzaFhsSkUtRFNuYjVlNE5aeTV0emlxLW9DRU9JanlpaFBjc0JZMDhhUQ?oc=5",
-  "source": "Gizmodo",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-17T21:50:20+00:00",
-  "image": "",
-  "id": "6d850e587f5a946b"
- },
- {
-  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-  "summary": "",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T22:51:03+00:00",
-  "image": "",
-  "id": "59f1bf3e6f68d026"
- },
- {
-  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-  "source": "TechCrunch",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T01:32:25+00:00",
-  "image": "",
-  "id": "1fd9096066a5613b"
- },
- {
-  "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
-  "summary": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back SiliconANGLE",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDREMi1pOUYxeXZwZHQ4cW9iZU5XYVJnMUJjWGpPWldYUEJsZ3FXbHRMeXpXT3E4SUNOWHlmVWtLWDNRZ2d1NGlxWFdpaGF1RWRrTWJmRmUwRV9ERUhQSUx3VDVDTlQ4TDV0UDJUQUJRTFh0Qnk3WmwxbmwtTWJ0ekxkd3hmU2RQUlZOd1pucEEwSE1TLWVZbEtJcU9TZXM1dF9zOGdtTQ?oc=5",
-  "source": "SiliconANGLE",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-18T00:09:00+00:00",
-  "image": "",
-  "id": "e6a158c8c072b059"
- },
- {
   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
   "summary": "",
   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -118,18 +46,6 @@
   "time": "2026-12-18T08:00:00+00:00",
   "image": "",
   "id": "3aeade938fbaf241"
- },
- {
-  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-  "summary": "",
-  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T00:00:00+00:00",
-  "image": "",
-  "id": "2bce7c1a02278a90"
  },
  {
   "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
@@ -204,18 +120,6 @@
   "id": "d7e1ba763c15f50e"
  },
  {
-  "title": "Market beyond your means",
-  "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-  "url": "https://openai.com/index/market-beyond-your-means",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T00:00:00+00:00",
-  "image": "",
-  "id": "73dd2a7b8870ab58"
- },
- {
   "title": "Raycast Agents brings Claude Code and Codex to one Mac app",
   "summary": "Raycast Agents brings Claude Code and Codex to one Mac app 9to5Mac",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCdG9DVkpkY0JrN1IwOXBDcmVOMXk4TGctWGRjaEVFUnFQd21YUWNVTGFOMjBOR0ZreVBpaDFFZlljcDEwVGpLR2RaWTZmVzloT0tkTGJ5aG53T2RKNHREX1h2dmRBVjNGdmlOYWh6ZnB2RWlxcnFz?oc=5",
@@ -238,42 +142,6 @@
   "time": "2026-12-18T17:27:00+00:00",
   "image": "",
   "id": "23d1e3ffd3bb422f"
- },
- {
-  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T00:00:00+00:00",
-  "image": "",
-  "id": "82e2ef08ecd121b5"
- },
- {
-  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-  "url": "https://openai.com/business/customer-stories/qodo",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T00:00:00+00:00",
-  "image": "",
-  "id": "d0c14dbf5a76a849"
- },
- {
-  "title": "From better models to faster inference with Etched",
-  "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-  "url": "https://openai.com/index/faster-inference-with-etched",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T00:00:00+00:00",
-  "image": "",
-  "id": "d89c0cd582d77935"
  },
  {
   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
