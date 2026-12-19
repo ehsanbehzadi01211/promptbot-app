@@ -82,5 +82,27 @@
   "time": "2026-12-18T21:24:17+00:00",
   "image": "",
   "id": "283513339445a968"
+ },
+ {
+  "title": "Expanding our safeguards on AI research",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-19T06:08:21.085355+00:00",
+  "page": true,
+  "id": "1e81f7a864f175c4"
+ },
+ {
+  "title": "Safeguards",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/safeguards",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-19T06:08:21.085355+00:00",
+  "page": true,
+  "id": "60f1409060999d60"
  }
 ]

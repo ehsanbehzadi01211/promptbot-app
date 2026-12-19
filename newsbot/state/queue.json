@@ -1,65 +1,5 @@
 [
  {
-  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-  "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T17:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-  "id": "839530fbda4853bd"
- },
- {
-  "title": "What artists taught us about creative tools in 2026",
-  "summary": "Scrolling collage of various artistic works",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-  "source": "Google",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T14:00:00+00:00",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-  "id": "9536f9f14d7960b7"
- },
- {
-  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-  "summary": "",
-  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T17:52:43+00:00",
-  "image": "",
-  "id": "f4110be563fa6a85"
- },
- {
-  "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-  "summary": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch CNBC",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
-  "source": "CNBC",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-17T18:00:01+00:00",
-  "image": "",
-  "id": "70e840418ec860db"
- },
- {
-  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-  "summary": "",
-  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-17T19:24:18+00:00",
-  "image": "",
-  "id": "826ff95d406e8277"
- },
- {
   "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
   "summary": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants SiliconANGLE",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
@@ -382,5 +322,27 @@
   "time": "2026-12-18T21:24:17+00:00",
   "image": "",
   "id": "283513339445a968"
+ },
+ {
+  "title": "Expanding our safeguards on AI research",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-19T06:08:21.085355+00:00",
+  "page": true,
+  "id": "1e81f7a864f175c4"
+ },
+ {
+  "title": "Safeguards",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/safeguards",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-19T06:08:21.085355+00:00",
+  "page": true,
+  "id": "60f1409060999d60"
  }
 ]
