@@ -1,41 +1,5 @@
 [
  {
-  "title": "OpenAI's Dots are now available on the Apple Watch",
-  "summary": "OpenAI's Dots are now available on the Apple Watch Mashable",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYnRPNWdNUjNBQjIwZm9YWHdvb3ZYYzVjcFlRVXNnNFk3RGZpSkJjX2Y0MGljUFpJblUtRFFNemsyOWlEaENwM3pXQVNIM19YYmpPZEpZWWdQcjBaakE?oc=5",
-  "source": "Mashable",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-18T09:13:08+00:00",
-  "image": "",
-  "id": "8438d8ad9ce14d25"
- },
- {
-  "title": "Introducing GPT-Live-1.2 with full-duplex video",
-  "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-  "url": "https://openai.com/index/introducing-gpt-live-1-2",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T08:00:00+00:00",
-  "image": "",
-  "id": "3aeade938fbaf241"
- },
- {
-  "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
-  "summary": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch MacRumors",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEMtaTY3aFNlYTRqX29RNHZGZFVkRUxTdlotLTZvM0FPc0Jjc1pvMWtEbkNMZWRaYkszQVN0b085ZzhIVU1jNThMLWM3Q2x2TlJabjN4VzlFWjR2SlczaEw5LUR6d1duUUg3LU5UcTZOLWVkclhHemVlaUpzdGlKWWd6SWVlRGxyMGc2N2FqOA?oc=5",
-  "source": "MacRumors",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-18T15:46:59+00:00",
-  "image": "",
-  "id": "af413aba42f0e46b"
- },
- {
   "title": "Forget sending AI agents off on errands. The next big shift is working side-by-side",
   "summary": "Forget sending AI agents off on errands. The next big shift is working side-by-side Axios",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUk1PcDZLVVNZSkpYOURsM3F5VFY3c1R4d1NfdDBJY0h4NmxHWjMzLUMwWnZZdldMY0w4R09BU09IY3JKSktZTDR0bllfV3o3N0FGcFNCd01ROTZsdXFWeHE2TS1wSWoxVllMOFVodmFhSDdXLWJRMVU0UQ?oc=5",
@@ -82,18 +46,6 @@
   "time": "2026-12-18T16:00:00+00:00",
   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
   "id": "2311d667b1478598"
- },
- {
-  "title": "How we built Intelligent UI in ChatGPT",
-  "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-  "url": "https://openai.com/index/how-we-built-intelligent-ui",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-18T08:00:00+00:00",
-  "image": "",
-  "id": "d7e1ba763c15f50e"
  },
  {
   "title": "Raycast Agents brings Claude Code and Codex to one Mac app",
@@ -224,5 +176,17 @@
   "time": "2026-12-18T19:15:35+00:00",
   "image": "",
   "id": "44d27020efb01679"
+ },
+ {
+  "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+  "summary": "OpenAI's AI agents took on more research decisions while humans lost track The Decoder",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemZ4ZEdqVDFRWEdGZHQ1N01BTlFROFZlVzFIcHZIQjY2SFFUczZtRzZQdXMyYkNHdDRBdFBpbWN5WFdrZWs4SnYtU2plWklQeURCbzZvdjJhaUcyeTNyRzlyUE00R09oRWFzdHFkeDBkaXVxN19SVTZyU1hiT1BuVVFQSFBxc2RxcnhJNVN4Yl9WRkJVczV6TUJQNGN0V2s?oc=5",
+  "source": "The Decoder",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-19T18:46:58+00:00",
+  "image": "",
+  "id": "22549f2ffb341bc4"
  }
 ]

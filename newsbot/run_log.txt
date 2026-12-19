@@ -1,13 +1,13 @@
-Sat Dec 19 18:20:42 UTC 2026
+Sat Dec 19 22:03:40 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 3 fresh
+OpenAI: 1 fresh
 Google: 1 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
 The Verge: 6 fresh
-TechCrunch: 4 fresh
+TechCrunch: 6 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
 Product Hunt: 1 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 3
+new items: 1
 == sources_games.json
 Xbox Wire: 6 fresh
 PlayStation Blog: 5 fresh
-IGN: 19 fresh
+IGN: 20 fresh
 GameSpot: 13 fresh
-PC Gamer: 23 fresh
-Eurogamer: 14 fresh
-VGC: 10 fresh
-Push Square: 10 fresh
+PC Gamer: 25 fresh
+Eurogamer: 13 fresh
+VGC: 9 fresh
+Push Square: 13 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,12 +35,12 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 5
+new items: 2
 == sources.json
 translated via clients5
 translated via clients5
-sent card ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots
+sent card ChatGPT Dots Get Three New Features on iPhone, Mac, and Appl
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Next Week on XBOX: New Games for December 21 to 25
+sent photo Final Fantasy X: 25th Anniversary Interview
