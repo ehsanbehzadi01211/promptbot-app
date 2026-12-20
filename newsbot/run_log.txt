@@ -1,2 +1,45 @@
-Sun Dec 20 10:26:46 UTC 2026
+Sun Dec 20 13:14:12 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 4 fresh
+TechCrunch: 2 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 1 fresh
+Anthropic: 29 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 0
+== sources_games.json
+Xbox Wire: 1 fresh
+PlayStation Blog: 0 fresh
+IGN: 10 fresh
+GameSpot: 1 fresh
+PC Gamer: 16 fresh
+Eurogamer: 8 fresh
+VGC: 0 fresh
+Push Square: 6 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 26 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 2
+== sources.json
+translated via clients5
+sent photo Expanding our safeguards on AI research
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Expanding the Worlds of Halo and Warcraft with Skydance
