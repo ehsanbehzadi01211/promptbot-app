@@ -1,7 +1,7 @@
-Sat Dec 19 22:03:40 UTC 2026
+Sun Dec 20 00:53:46 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 1 fresh
+OpenAI: 0 fresh
 Google: 1 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 1
+new items: 0
 == sources_games.json
 Xbox Wire: 6 fresh
 PlayStation Blog: 5 fresh
 IGN: 20 fresh
-GameSpot: 13 fresh
+GameSpot: 12 fresh
 PC Gamer: 25 fresh
 Eurogamer: 13 fresh
-VGC: 9 fresh
-Push Square: 13 fresh
+VGC: 6 fresh
+Push Square: 12 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -39,8 +39,8 @@ new items: 2
 == sources.json
 translated via clients5
 translated via clients5
-sent card ChatGPT Dots Get Three New Features on iPhone, Mac, and Appl
+sent card Forget sending AI agents off on errands. The next big shift 
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Final Fantasy X: 25th Anniversary Interview
+sent photo PS Blog Game of the Year 2026: The Winners
