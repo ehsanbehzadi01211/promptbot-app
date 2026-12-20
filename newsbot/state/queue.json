@@ -1,28 +1,5 @@
 [
  {
-  "title": "Safeguards",
-  "summary": "",
-  "url": "https://www.anthropic.com/news/safeguards",
-  "source": "Anthropic",
-  "official": true,
-  "tools": false,
-  "time": "2026-12-19T06:08:21.085355+00:00",
-  "page": true,
-  "id": "60f1409060999d60"
- },
- {
-  "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-  "summary": "OpenAI launches Skydive to let ChatGPT control computers via live video The Decoder",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
-  "source": "The Decoder",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-19T14:30:32+00:00",
-  "image": "",
-  "id": "1e8a1caf31b885fd"
- },
- {
   "title": "Grok Build gives AI coding agents their own virtual Macs",
   "summary": "Grok Build gives AI coding agents their own virtual Macs 9to5Mac",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wNnRYbVZJRHRSY1hyYlZRajBUazBRNDI0UTkzR1ZBSW8yVURJVWhkT0FPMU42SWJaNUl4T2JGdTVyTDJoTmdRcmlYaE82WlFCaG54cGs4UjVUSnEyeUF3YVE4MDRvUTlaWTAxWjB6b0VhMnp3?oc=5",
