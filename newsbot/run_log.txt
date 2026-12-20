@@ -1,16 +1,16 @@
-Sun Dec 20 00:53:46 UTC 2026
+Sun Dec 20 06:13:17 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
-Google: 1 fresh
+Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 6 fresh
-TechCrunch: 6 fresh
+The Verge: 5 fresh
+TechCrunch: 5 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 1 fresh
+Product Hunt: 0 fresh
 Anthropic: 29 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -20,14 +20,14 @@ Google News: 30 fresh
 Google News: 30 fresh
 new items: 0
 == sources_games.json
-Xbox Wire: 6 fresh
-PlayStation Blog: 5 fresh
-IGN: 20 fresh
-GameSpot: 12 fresh
-PC Gamer: 25 fresh
-Eurogamer: 13 fresh
-VGC: 6 fresh
-Push Square: 12 fresh
+Xbox Wire: 4 fresh
+PlayStation Blog: 1 fresh
+IGN: 13 fresh
+GameSpot: 2 fresh
+PC Gamer: 17 fresh
+Eurogamer: 8 fresh
+VGC: 0 fresh
+Push Square: 8 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,12 +35,12 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 2
+new items: 0
 == sources.json
 translated via clients5
 translated via clients5
-sent card Forget sending AI agents off on errands. The next big shift 
+sent card Raycast Agents brings Claude Code and Codex to one Mac app
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo PS Blog Game of the Year 2026: The Winners
+sent photo Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, A
