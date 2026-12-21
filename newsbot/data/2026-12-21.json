@@ -81,5 +81,100 @@
   "time": "2026-12-21T08:12:46+00:00",
   "image": "",
   "id": "ea0e813ce085109b"
+ },
+ {
+  "title": "Introducing OpenAI Voyager",
+  "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+  "url": "https://openai.com/index/voyager",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-21T14:00:00+00:00",
+  "image": "",
+  "id": "6c6bf9729b708b2e"
+ },
+ {
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "summary": "",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-21T17:08:49+00:00",
+  "image": "",
+  "id": "d7185ea5b9e127b4"
+ },
+ {
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-21T06:00:00+00:00",
+  "image": "",
+  "id": "161319e6b534ba7a"
+ },
+ {
+  "title": "The next generation of game development",
+  "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-21T05:44:00+00:00",
+  "image": "",
+  "id": "f63c4d8b71c53fa6"
+ },
+ {
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "summary": "",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "Hugging Face",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-21T18:12:39+00:00",
+  "image": "",
+  "id": "a1a890e0b687450f"
+ },
+ {
+  "title": "Updating Claude’s constitution",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-21T18:53:15.763371+00:00",
+  "page": true,
+  "id": "ab58cf1a13168696"
+ },
+ {
+  "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+  "summary": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies CNBC",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
+  "source": "CNBC",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-21T13:45:01+00:00",
+  "image": "",
+  "id": "856a3c752e3dce75"
+ },
+ {
+  "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+  "summary": "More ChatGPT users can try Skydive AI agent for free, with some caveats ZDNET",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmFSakxqZk9IYURuY1U5NGE2VFNGdnJfdjJEcVJ4RWJzMl9wUEw5a2JBU2tUdUpsZlF3M3g4RU0wbUhIcFlCMUlQWnhsTjlHWHBJV1Y2MGNxY1hiUkdMWmRQQ3p3S28zVFZ2Z2VmUUFwWEd6MUd1SU54ZXFNZW1KZkQtZG1aTkFla1ljZHI2VmRXNDQ4emc4UFJ3?oc=5",
+  "source": "ZDNET",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-21T17:04:07+00:00",
+  "image": "",
+  "id": "9bf6695192d680f1"
  }
 ]
