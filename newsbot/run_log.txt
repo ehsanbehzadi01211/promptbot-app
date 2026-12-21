@@ -1,4 +1,4 @@
-Sun Dec 20 22:19:23 UTC 2026
+Mon Dec 21 02:00:36 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,8 +6,8 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 4 fresh
-TechCrunch: 6 fresh
+The Verge: 2 fresh
+TechCrunch: 7 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
 Product Hunt: 1 fresh
@@ -18,29 +18,29 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 0
+new items: 5
 == sources_games.json
 Xbox Wire: 0 fresh
 PlayStation Blog: 0 fresh
-IGN: 9 fresh
-GameSpot: 1 fresh
-PC Gamer: 27 fresh
-Eurogamer: 11 fresh
+IGN: 10 fresh
+GameSpot: 0 fresh
+PC Gamer: 25 fresh
+Eurogamer: 7 fresh
 VGC: 0 fresh
-Push Square: 8 fresh
+Push Square: 7 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 28 fresh
+Google News: 26 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 3
+new items: 0
 == sources.json
 translated via clients5
 translated via clients5
-sent card Grok Build gives AI coding agents their own virtual Macs
+sent card OpenAI's AI agents took on more research decisions while hum
 == sources_games.json
 translated via clients5
 translated via clients5
-sent card Xbox Game Pass In 2027: The Full List Of Everything Announce
+sent photo BioShock remake passes 1 million wishlists less than a week 

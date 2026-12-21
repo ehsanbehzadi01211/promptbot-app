@@ -1,0 +1,61 @@
+[
+ {
+  "title": "Anthropic prices initial public offering",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-21T02:00:37.488526+00:00",
+  "page": true,
+  "id": "909b75797cd1319b"
+ },
+ {
+  "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+  "summary": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding CNBC",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5",
+  "source": "CNBC",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-21T01:20:00+00:00",
+  "image": "",
+  "id": "35f748d6543788c3"
+ },
+ {
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "summary": "OpenAI halts AI experiment after agents begin pursuing own goals Reuters",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+  "source": "Reuters",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-21T00:34:20+00:00",
+  "image": "",
+  "id": "687d0ae3f9f67f71"
+ },
+ {
+  "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+  "summary": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
+  "source": "Bloomberg.com",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-20T23:12:56+00:00",
+  "image": "",
+  "id": "f55e7c14e32b561f"
+ },
+ {
+  "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’",
+  "summary": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
+  "source": "Business Insider",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-21T00:34:00+00:00",
+  "image": "",
+  "id": "161a24c746cc5549"
+ }
+]
