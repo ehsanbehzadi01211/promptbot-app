@@ -1,4 +1,4 @@
-Mon Dec 21 02:00:36 UTC 2026
+Mon Dec 21 08:48:15 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -7,10 +7,10 @@ Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
 The Verge: 2 fresh
-TechCrunch: 7 fresh
+TechCrunch: 5 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 1 fresh
+Product Hunt: 4 fresh
 Anthropic: 29 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,29 +18,28 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 5
+new items: 2
 == sources_games.json
 Xbox Wire: 0 fresh
 PlayStation Blog: 0 fresh
-IGN: 10 fresh
+IGN: 5 fresh
 GameSpot: 0 fresh
-PC Gamer: 25 fresh
-Eurogamer: 7 fresh
+PC Gamer: 18 fresh
+Eurogamer: 5 fresh
 VGC: 0 fresh
-Push Square: 7 fresh
+Push Square: 4 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 26 fresh
+Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 new items: 0
 == sources.json
 translated via clients5
-translated via clients5
-sent card OpenAI's AI agents took on more research decisions while hum
+sent photo Anthropic prices initial public offering
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo BioShock remake passes 1 million wishlists less than a week 
+sent photo The Halo show and Warcraft movie went nowhere, so Xbox annou
