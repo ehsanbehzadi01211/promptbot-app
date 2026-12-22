@@ -1,41 +1,5 @@
 [
  {
-  "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’",
-  "summary": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ Business Insider",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpyMU9uaDk2LTdEdHVTcjNSQ0VSSzEzVGRzNGRkSnhyTHIwYVVXMzFDekNaNWl1MTNQdlVXczVZOXRPbkxxem1hZXIwSEZPcUh1bjA0ckVYT1ktLVkwYXFVcHZPa3BrYmNFdnhmSkFVN3VlM3NaSEJKRURlaUE1XzZxTFVNc0Ff?oc=5",
-  "source": "Business Insider",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-21T00:34:00+00:00",
-  "image": "",
-  "id": "161a24c746cc5549"
- },
- {
-  "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-  "summary": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding Axios",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5",
-  "source": "Axios",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-21T02:35:19+00:00",
-  "image": "",
-  "id": "1400506aa1b86374"
- },
- {
-  "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
-  "summary": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUDh2NkFmVTByWXNPNE52d3BIdGxQRG5ydWZTaWxkX2pRY2dPTFcyQVpUNnBRVEZHaEo4UC1RYzVWWUNFc0hxNUNRc19LNGEyN2ExNXJic25DSWhjN2MtbEpDQWxQNnluU1hzam9qZGI?oc=5",
-  "source": "Financial Times",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-21T08:12:46+00:00",
-  "image": "",
-  "id": "ea0e813ce085109b"
- },
- {
   "title": "Introducing OpenAI Voyager",
   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
   "url": "https://openai.com/index/voyager",
@@ -131,18 +95,6 @@
   "id": "9bf6695192d680f1"
  },
  {
-  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-  "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-21T00:00:00+00:00",
-  "image": "",
-  "id": "996a2b0ffaad8494"
- },
- {
   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
   "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution VentureBeat",
   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
@@ -153,18 +105,6 @@
   "time": "2026-12-21T19:55:50+00:00",
   "image": "",
   "id": "5029f67e4a5813d1"
- },
- {
-  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-  "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-21T00:00:00+00:00",
-  "image": "",
-  "id": "1c9692f315920718"
  },
  {
   "title": "70 of our most helpful tips and prompts of 2026",
@@ -260,5 +200,65 @@
   "time": "2026-12-22T05:31:00+00:00",
   "image": "",
   "id": "0c7bbb9a252e7c44"
+ },
+ {
+  "title": "Bringing real-time security oversight to AI agents",
+  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T14:02:46+00:00",
+  "image": "",
+  "id": "f3e7113f70edab9f"
+ },
+ {
+  "title": "Opening an OpenAI Office in Canada",
+  "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T00:00:00+00:00",
+  "image": "",
+  "id": "28d968d7b7b008c0"
+ },
+ {
+  "title": "Anthropic launches Claude Opus 5.6 with new, stricter safeguards",
+  "summary": "Anthropic launches Claude Opus 5.6 with new, stricter safeguards Mashable",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZlRSQU1TY0tJampoQl9NLUdTTkJ3T2pWZEFrb0U3bG8xM29iWFZyOTVMUGNiblB3aVB4Qy1CdzkyTFFBdWF0eGw5alpIbDB0RXlLLTBpNzY0UFgyNW1rYw?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T10:18:00+00:00",
+  "image": "",
+  "id": "6b26ea677094bd41"
+ },
+ {
+  "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
+  "summary": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek The Information",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
+  "source": "The Information",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T09:19:00+00:00",
+  "image": "",
+  "id": "a6a95a9e0083875d"
+ },
+ {
+  "title": "OpenAI agents veered way off task and got…creative?",
+  "summary": "OpenAI agents veered way off task and got…creative? Fortune",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTFFMNm9faXRFSDZkZ2NQd3ZtS2VXbGVRUXdwNHlUUFZIODZON1BUbkpqZHE1X0dUd0xkMzVSVm5VNnp6WE4zSzE1VWZpS3laNW8wWm42UDFvelIxQmFPMVNMaExMMU5nb1dpN3dYcjhqaExFYkRDQjJCN29INlZLeXY0ajg?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T09:54:00+00:00",
+  "image": "",
+  "id": "15e908ddd2c3b2b4"
  }
 ]

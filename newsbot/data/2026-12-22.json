@@ -129,5 +129,65 @@
   "time": "2026-12-22T05:31:00+00:00",
   "image": "",
   "id": "0c7bbb9a252e7c44"
+ },
+ {
+  "title": "Bringing real-time security oversight to AI agents",
+  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "Google DeepMind",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T14:02:46+00:00",
+  "image": "",
+  "id": "f3e7113f70edab9f"
+ },
+ {
+  "title": "Opening an OpenAI Office in Canada",
+  "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T00:00:00+00:00",
+  "image": "",
+  "id": "28d968d7b7b008c0"
+ },
+ {
+  "title": "Anthropic launches Claude Opus 5.6 with new, stricter safeguards",
+  "summary": "Anthropic launches Claude Opus 5.6 with new, stricter safeguards Mashable",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZlRSQU1TY0tJampoQl9NLUdTTkJ3T2pWZEFrb0U3bG8xM29iWFZyOTVMUGNiblB3aVB4Qy1CdzkyTFFBdWF0eGw5alpIbDB0RXlLLTBpNzY0UFgyNW1rYw?oc=5",
+  "source": "Mashable",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T10:18:00+00:00",
+  "image": "",
+  "id": "6b26ea677094bd41"
+ },
+ {
+  "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
+  "summary": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek The Information",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
+  "source": "The Information",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T09:19:00+00:00",
+  "image": "",
+  "id": "a6a95a9e0083875d"
+ },
+ {
+  "title": "OpenAI agents veered way off task and got…creative?",
+  "summary": "OpenAI agents veered way off task and got…creative? Fortune",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTFFMNm9faXRFSDZkZ2NQd3ZtS2VXbGVRUXdwNHlUUFZIODZON1BUbkpqZHE1X0dUd0xkMzVSVm5VNnp6WE4zSzE1VWZpS3laNW8wWm42UDFvelIxQmFPMVNMaExMMU5nb1dpN3dYcjhqaExFYkRDQjJCN29INlZLeXY0ajg?oc=5",
+  "source": "Fortune",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T09:54:00+00:00",
+  "image": "",
+  "id": "15e908ddd2c3b2b4"
  }
 ]
