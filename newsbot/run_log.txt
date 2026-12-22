@@ -1,17 +1,17 @@
-Mon Dec 21 18:53:15 UTC 2026
+Tue Dec 22 01:21:44 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 3 fresh
-Google: 0 fresh
+OpenAI: 5 fresh
+Google: 1 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 2 fresh
-The Verge: 5 fresh
-TechCrunch: 12 fresh
+The Verge: 6 fresh
+TechCrunch: 16 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 0 fresh
+MIT Technology Review: 1 fresh
 Product Hunt: 3 fresh
-Anthropic: 29 links
+Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -23,24 +23,24 @@ new items: 8
 Xbox Wire: 3 fresh
 PlayStation Blog: 3 fresh
 IGN: 20 fresh
-GameSpot: 9 fresh
-PC Gamer: 29 fresh
+GameSpot: 12 fresh
+PC Gamer: 30 fresh
 Eurogamer: 13 fresh
 VGC: 4 fresh
-Push Square: 7 fresh
+Push Square: 9 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
 Google News: 30 fresh
-Google News: 30 fresh
-new items: 8
+new items: 3
 == sources.json
 translated via clients5
 translated via clients5
-sent card OpenAI shuts down experimental model after agents create an 
+sent card OpenAI halts AI experiment after agents begin pursuing own g
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Megabonk's secretive creator revealed to be YouTuber DaniDev
+sent photo Free PS5 Open World Ananta's Microtransactions Revealed
