@@ -1,4 +1,4 @@
-Tue Dec 22 01:21:44 UTC 2026
+Tue Dec 22 08:47:25 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 5 fresh
@@ -7,10 +7,10 @@ Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 2 fresh
 The Verge: 6 fresh
-TechCrunch: 16 fresh
+TechCrunch: 14 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 1 fresh
-Product Hunt: 3 fresh
+Product Hunt: 10 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,29 +18,29 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 8
+new items: 3
 == sources_games.json
 Xbox Wire: 3 fresh
 PlayStation Blog: 3 fresh
 IGN: 20 fresh
 GameSpot: 12 fresh
-PC Gamer: 30 fresh
-Eurogamer: 13 fresh
+PC Gamer: 22 fresh
+Eurogamer: 10 fresh
 VGC: 4 fresh
-Push Square: 9 fresh
+Push Square: 7 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
 Google News: 30 fresh
-new items: 3
+Google News: 30 fresh
+new items: 0
 == sources.json
 translated via clients5
 translated via clients5
-sent card OpenAI halts AI experiment after agents begin pursuing own g
+sent card OpenAI Halts Experimental AI After Agents Pursue Their Own G
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Free PS5 Open World Ananta's Microtransactions Revealed
+sent photo Four Generations of XBOX, One Game Pass Subscription, and Co
