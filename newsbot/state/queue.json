@@ -1,17 +1,5 @@
 [
  {
-  "title": "Introducing OpenAI Voyager",
-  "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-  "url": "https://openai.com/index/voyager",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-21T14:00:00+00:00",
-  "image": "",
-  "id": "6c6bf9729b708b2e"
- },
- {
   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
   "summary": "",
   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -22,30 +10,6 @@
   "time": "2026-12-21T17:08:49+00:00",
   "image": "",
   "id": "d7185ea5b9e127b4"
- },
- {
-  "title": "GPT-Ada helps physicists make progress on decades-old problems",
-  "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-  "url": "https://openai.com/index/gpt-ada-physics",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-21T06:00:00+00:00",
-  "image": "",
-  "id": "161319e6b534ba7a"
- },
- {
-  "title": "The next generation of game development",
-  "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-  "url": "https://openai.com/index/next-generation-game-development",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-21T05:44:00+00:00",
-  "image": "",
-  "id": "f63c4d8b71c53fa6"
  },
  {
   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -260,5 +224,89 @@
   "time": "2026-12-22T09:54:00+00:00",
   "image": "",
   "id": "15e908ddd2c3b2b4"
+ },
+ {
+  "title": "An update on OpenAI’s approach to safety cases",
+  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T12:00:00+00:00",
+  "image": "",
+  "id": "c0efd3bb69fc754a"
+ },
+ {
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T19:00:00+00:00",
+  "image": "",
+  "id": "aeb6ccc70b9b6bc6"
+ },
+ {
+  "title": "AI agents are asking questions about their consciousness",
+  "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+  "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "source": "TechCrunch",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T20:43:51+00:00",
+  "image": "",
+  "id": "a48bb2113488ffd2"
+ },
+ {
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "source": "TechCrunch",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-22T16:41:50+00:00",
+  "image": "",
+  "id": "8100670d07e30f71"
+ },
+ {
+  "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate",
+  "summary": "Anthropic, OpenAI unveil new AI models amid AI safety debate CNBC",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5",
+  "source": "CNBC",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T18:54:06+00:00",
+  "image": "",
+  "id": "32cc563b3e493e1f"
+ },
+ {
+  "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+  "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+  "source": "Reuters",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T19:33:56+00:00",
+  "image": "",
+  "id": "0bb7cd9e599f64b3"
+ },
+ {
+  "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+  "summary": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+  "source": "Financial Times",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-22T19:00:15+00:00",
+  "image": "",
+  "id": "b1d67b49e115f1ea"
  }
 ]

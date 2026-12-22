@@ -1,16 +1,16 @@
-Tue Dec 22 16:41:25 UTC 2026
+Tue Dec 22 21:55:10 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 4 fresh
 Google: 1 fresh
-Google DeepMind: 1 fresh
+Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 2 fresh
-The Verge: 7 fresh
-TechCrunch: 14 fresh
+The Verge: 8 fresh
+TechCrunch: 17 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 2 fresh
-Product Hunt: 15 fresh
+Product Hunt: 14 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 5
+new items: 7
 == sources_games.json
-Xbox Wire: 3 fresh
+Xbox Wire: 5 fresh
 PlayStation Blog: 4 fresh
 IGN: 20 fresh
 GameSpot: 13 fresh
-PC Gamer: 27 fresh
-Eurogamer: 18 fresh
+PC Gamer: 30 fresh
+Eurogamer: 17 fresh
 VGC: 9 fresh
-Push Square: 15 fresh
+Push Square: 18 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,12 +35,12 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 8
+new items: 7
 == sources.json
 translated via clients5
 translated via clients5
-sent card OpenAI agents pursued their own ‘artistic ambitions’ in late
+sent photo Introducing OpenAI Voyager
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo PlayStation Store’s Holiday Sale promotion starts December 2
+sent photo 2026 XBOX Console Experience Wrap Up | Official XBOX Podcast
