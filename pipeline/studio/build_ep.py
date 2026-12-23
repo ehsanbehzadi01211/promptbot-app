@@ -1,5 +1,5 @@
 import json,sys,re,difflib,os,numpy as np,soundfile as sf
-n=sys.argv[1]; E=json.load(open('lines/e08_10.json'))[n]; RM='/home/claude/rm7'
+n=sys.argv[1]; E={**json.load(open('lines/e08_10.json')),**json.load(open('lines/e11_13.json'))}[n]; RM='/home/claude/rm7'
 a,sr=sf.read(f'{RM}/media/gtts/e{n}_dialog.wav'); a=a.mean(1) if a.ndim>1 else a
 W=json.load(open(f'{RM}/transcripts/gtts/e{n}_dialog.wav.json'))
 def N(s): return re.sub('[^\u0621-\u06cca-z0-9]','',s.lower().replace('ي','ی').replace('ك','ک').replace('آ','ا').replace('\u200c',''))
@@ -39,5 +39,5 @@ for k,(sp,tx,en) in enumerate(E['L']):
     t+=d+.28
     if k==1: ent=[round(t,3),round(t+2.6,3)]; t+=2.75
     if 'مانیتور رو ببینید' in tx: dem=[round(t+.55,3),round(t+.55+D/30,3)]; t=dem[1]+.35
-out=round(t+.1,3); day='۸ ۹ ۱۰'.split()[int(n)-8]
+out=round(t+.1,3); day=n.lstrip('0').translate(str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹'))
 json.dump(dict(guest=E['guest'],guestEn=E['guestEn'],guestRole=E['role'],dayLabel=f'روز {day} از ۲۶',next=E['next'],demoFrames=D,demoDir=f'dm{int(n)}',demoLabel=E['lab'] if 'lab' in E else {'08':'نمایش واقعی · کشیده‌شده با دستور سبک ون‌گوگ huashu-art-motion','09':'نمایش واقعی · ساخته‌شده با ClaudeAnimationBase','10':'نمایش واقعی · ساخته‌شده با اسکیل chart-animation'}[n],lines=L,t=dict(intro=3.4,enter=ent,demo=dem,outro=out,dur=round(out+4.6,3))),open(f'ep{n}.json','w'),ensure_ascii=False); print('T',ent,dem,out+4.6)
