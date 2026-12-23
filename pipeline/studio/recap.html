@@ -83,9 +83,9 @@ const doorLight = new THREE.PointLight('#ffe6a8', 0, 6); doorLight.position.set(
 // spotlights cones (fake)
 // cast
 const host = makeChar(CAST.claude); host.scale.setScalar(1.1); S.add(host);
-const KEYS = ['hyperframes','remotion','htmlvideo','manim','lemo','onetake'], PX = i => (i - 2.5) * 1.12 + .55; const panel = KEYS.map((k, i) => { const c = makeChar(CAST[k]); c.scale.setScalar(.98); c.position.set(PX(i), 0, -.7); c.rotation.y = -.05 * (i - 2.5); S.add(c); return c; });
-const TOOLS = [['HyperFrames'],['Remotion'],['html-video'],['Manim Skill'],['Lemo-Opuscar'],['onetake']];
-const PICK = { p1: 'NEW TO THIS? <b>HyperFrames</b>', p2: 'KNOW REACT? <b>Remotion</b>', p4: 'MATH &amp; SCIENCE? <b>Manim</b>', p5: 'CINEMATIC? <b>Lemo</b>', p6: 'PROMO FILM? <b>onetake</b>' };
+const KEYS = EP.keys || ['hyperframes','remotion','htmlvideo','manim','lemo','onetake'], PX = i => (i - 2.5) * 1.12 + .55; const panel = KEYS.map((k, i) => { const c = makeChar(CAST[k]); c.scale.setScalar(.98); c.position.set(PX(i), 0, -.7); c.rotation.y = -.05 * (i - 2.5); S.add(c); return c; });
+const TOOLS = EP.tools || [['HyperFrames'],['Remotion'],['html-video'],['Manim Skill'],['Lemo-Opuscar'],['onetake']];
+const PICK = EP.pick || { p1: 'NEW TO THIS? <b>HyperFrames</b>', p2: 'KNOW REACT? <b>Remotion</b>', p4: 'MATH &amp; SCIENCE? <b>Manim</b>', p5: 'CINEMATIC? <b>Lemo</b>', p6: 'PROMO FILM? <b>onetake</b>' };
 host.position.set(-3.55, 0, .7); host.rotation.y = .3;
 const GX = 1.15;
 // ----- timeline helpers -----
@@ -110,10 +110,10 @@ function envAt(l, t) { const i = Math.floor((t - l.start) * 30); return (i >= 0 
 const dayEl = document.getElementById('day'), lower = document.getElementById('lower'), lnm = document.getElementById('lnm'), lrl = document.getElementById('lrl'), sub = document.getElementById('sub'), card = document.getElementById('card'), demo = document.getElementById('demo');
 dayEl.textContent = EP.dayLabel; document.getElementById('dlab').textContent = EP.demoLabel || 'نمایش واقعی · ساخته‌شده با HyperFrames';
 if (VERT) { demo.style.backgroundSize = 'contain'; demo.style.backgroundColor = '#06080f'; sub.style.bottom = '300px'; sub.style.fontSize = '50px'; sub.style.left = '5%'; sub.style.right = '5%'; lower.style.bottom = '520px'; lower.style.left = '50px'; }
-const DF = [0, 140, 118, 262, 216, 216, 216], cache = new Map(); async function dimg(n, i) { const u = `d${n}/f_${String(i + 1).padStart(4, '0')}.jpg`; if (cache.has(u)) return cache.get(u); const im = new Image(); im.src = u; await im.decode(); cache.set(u, im); if (cache.size > 8) cache.delete(cache.keys().next().value); return im; }
+const DM = EP.demos || null, DF = DM ? [0, ...DM.map(d => d[2])] : [0, 140, 118, 262, 216, 216, 216], cache = new Map(); async function dimg(n, i) { const u = `${DM ? DM[n - 1][0] : 'd' + n}/f_${String((DM ? DM[n - 1][1] : 0) + i + 1).padStart(4, '0')}.jpg`; if (cache.has(u)) return cache.get(u); const im = new Image(); im.src = u; await im.decode(); cache.set(u, im); if (cache.size > 8) cache.delete(cache.keys().next().value); return im; }
 const dcv = document.createElement('canvas'); dcv.width = W; dcv.height = H; dcv.style.cssText = 'position:absolute;inset:0;width:100%;height:100%'; demo.prepend(dcv); const dx = dcv.getContext('2d');
 const toolEl = document.getElementById('tool'), pickEl = document.getElementById('pick'), licEl = document.getElementById('lic');
-licEl.innerHTML = '<h2>CHECK THE LICENSE</h2>' + [['HyperFrames', 'Apache-2.0'], ['Remotion', 'Free up to 3 employees', 1], ['html-video', 'Apache-2.0'], ['Manim Skill', 'MIT'], ['Lemo-Opuscar', 'Code: MIT'], ['onetake', 'Noncommercial · Pro for business', 1]].map(r => `<div><span>${r[0]}</span><i class="${r[2] ? 'w' : ''}">${r[1]}</i></div>`).join('');
+licEl.innerHTML = '<h2>CHECK THE LICENSE</h2>' + (EP.lic || [['HyperFrames', 'Apache-2.0'], ['Remotion', 'Free up to 3 employees', 1], ['html-video', 'Apache-2.0'], ['Manim Skill', 'MIT'], ['Lemo-Opuscar', 'Code: MIT'], ['onetake', 'Noncommercial · Pro for business', 1]]).map(r => `<div><span>${r[0]}</span><i class="${r[2] ? 'w' : ''}">${r[1]}</i></div>`).join('');
 let subKey = '';
 window.render = async (t) => {
   let sec = null; for (const x of EP.secs) if (t >= x.t - .2) sec = x; const k = sec && sec.k, num = typeof k === 'number' ? k : 0, pk = /^p\d/.test(k || '') ? +k[1] : 0;
@@ -126,9 +126,9 @@ window.render = async (t) => {
       pose(c, t, 0, { phase: i * 1.3, hold: true, y: hop, wave: on || bye || (hello && t > sec.t + i * .14 && t < sec.t + 2.6), look: act && !on ? Math.sign(act - 1 - i) * .55 : 0 }); });
     idleScreen(t); const [p, q] = camAt(t); C.position.copy(p); C.lookAt(q); R.render(S, C);
   }
-  demo.style.opacity = fs; if (fs > 0) dx.drawImage(await dimg(num, Math.min(DF[num] - 1, Math.max(0, Math.floor((t - st) * (num === 3 ? 36 : 30))))), 0, 0, W, H);
-  if (num) { const kk = seg(t, sec.t, sec.t + .3) * (1 - seg(t, sec.e + .1, sec.e + .3)); toolEl.innerHTML = `<div class="d">DAY ${num}</div><div class="n">${TOOLS[num - 1][0]}</div>`; toolEl.style.opacity = kk; toolEl.style.transform = `translateX(${(1 - ease(kk)) * -60}px)`; } else toolEl.style.opacity = 0;
-  sub.style.left = num ? '29%' : '14%'; sub.style.right = num ? '5%' : '14%';
+  demo.style.opacity = fs; if (fs > 0) dx.drawImage(await dimg(num, Math.min(DF[num] - 1, Math.max(0, Math.floor((t - st) * (num === 3 && !DM ? 36 : 30))))), 0, 0, W, H);
+  if (num) { const kk = seg(t, sec.t, sec.t + .3) * (1 - seg(t, sec.e + .1, sec.e + .3)); toolEl.innerHTML = `<div class="d">DAY ${num + (EP.base || 0)}</div><div class="n">${TOOLS[num - 1][0]}</div>`; toolEl.style.opacity = kk; toolEl.style.transform = `translateX(${(1 - ease(kk)) * -60}px)`; } else toolEl.style.opacity = 0;
+  sub.style.left = num ? (EP.keys ? '37%' : '29%') : '14%'; sub.style.right = num ? (EP.keys ? '3%' : '5%') : '14%';
   if (pk) { const kk = seg(t, sec.t - .05, sec.t + .2) * (1 - seg(t, sec.e - .12, sec.e)); pickEl.innerHTML = `<span>${PICK[k]}</span>`; pickEl.style.opacity = kk; pickEl.style.transform = `scale(${.8 + .2 * ease(kk)})`; } else pickEl.style.opacity = 0;
   const lk2 = k === 'lic' ? seg(t, sec.t + .5, sec.t + .8) * (1 - seg(t, sec.e, sec.e + .25)) : 0; licEl.style.opacity = lk2;
   let lk = Math.min(seg(t, 3.9, 4.25), 1 - seg(t, 8.0, 8.4)); lower.style.opacity = lk; lower.style.transform = `scaleX(${.6 + .4 * lk})`; lnm.textContent = 'کلاد'; lrl.textContent = 'مجری · STUDIO AI';
@@ -139,7 +139,7 @@ window.render = async (t) => {
   const beatEl = document.getElementById('beat'); let bt = null; (EP.beats || []).forEach(b => { if (t >= b[0] && t < b[1]) bt = b; });
   if (bt) { const k = Math.min(seg(t, bt[0], bt[0] + .2), 1 - seg(t, bt[1] - .2, bt[1])); beatEl.innerHTML = bt[2]; beatEl.style.opacity = k; beatEl.style.transform = `scale(${.7 + .3 * ease(seg(t, bt[0], bt[0] + .25))})`; } else beatEl.style.opacity = 0;
   // intro / outro cards
-  let ck = 0; if (t < T.intro) { ck = 1 - seg(t, T.intro - .45, T.intro); card.innerHTML = `<div class="big" style="transform:scale(${.85 + .15 * ease(seg(t, 0, .6))})">STUDIO AI</div><div class="s1">۲۶ روز · ۲۶ ابزار ساخت ویدیو</div><div class="s2">${EP.dayLabel} · مرور هفته‌ی اول</div><div class="tiny">برنامه‌ی مستقل <bdi dir=ltr>@ehbehzad</bdi> · وابسته به هیچ شرکتی نیست</div>`; }
+  let ck = 0; if (t < T.intro) { ck = 1 - seg(t, T.intro - .45, T.intro); card.innerHTML = `<div class="big" style="transform:scale(${.85 + .15 * ease(seg(t, 0, .6))})">STUDIO AI</div><div class="s1">۲۶ روز · ۲۶ ابزار ساخت ویدیو</div><div class="s2">${EP.dayLabel} · ${EP.week || 'مرور هفته‌ی اول'}</div><div class="tiny">برنامه‌ی مستقل <bdi dir=ltr>@ehbehzad</bdi> · وابسته به هیچ شرکتی نیست</div>`; }
   else if (EP.teaser && t > T.outro) { ck = seg(t, T.outro, T.outro + .35); card.innerHTML = `<div class="big" style="font-size:${VERT ? 120 : 160}px">STUDIO AI</div><div class="s1">قسمت کامل در یوتیوب ▶</div><div class="s2">youtube.com/@ehbehzad</div><div class="tiny">برنامه‌ی مستقل · وابسته به هیچ شرکتی نیست</div>`; }
   else if (!EP.teaser && t > T.outro + 1.8) { ck = seg(t, T.outro + 1.8, T.outro + 2.2); card.innerHTML = `<div class="s2">به‌زودی در STUDIO AI</div><div class="big" style="font:900 92px Vaz;letter-spacing:0;direction:rtl">${EP.next}</div><div class="s1"><bdi dir=ltr>@ehbehzad</bdi> رو دنبال کن 🔔</div><div class="tiny">برنامه‌ی مستقل · وابسته به هیچ شرکتی نیست</div>`; }
   card.style.opacity = ck;

@@ -1,5 +1,5 @@
 import json,sys,re,difflib,os,numpy as np,soundfile as sf
-n=sys.argv[1]; E={**json.load(open('lines/e08_10.json')),**json.load(open('lines/e11_13.json'))}[n]; RM='/home/claude/rm7'
+n=sys.argv[1]; E={**json.load(open('lines/e08_10.json')),**json.load(open('lines/e11_13.json')),**json.load(open('lines/e14_16.json'))}[n]; RM='/home/claude/rm7'
 a,sr=sf.read(f'{RM}/media/gtts/e{n}_dialog.wav'); a=a.mean(1) if a.ndim>1 else a
 W=json.load(open(f'{RM}/transcripts/gtts/e{n}_dialog.wav.json'))
 def N(s): return re.sub('[^\u0621-\u06cca-z0-9]','',s.lower().replace('ي','ی').replace('ك','ک').replace('آ','ا').replace('\u200c',''))
@@ -29,6 +29,7 @@ for b in bd[1:-1]:
     g=np.interp(b-.5,bi,bt)
     c=min((s for s in sil if s[1]>cuts[-1]+.4),key=lambda s:max(0,s[0]-g,g-s[1])-.25*min(.8,s[1]-s[0])); cuts.append((c[0]+c[1])/2)
     if abs((c[0]+c[1])/2-g)>.7: print('  far cut',len(cuts)-1,round(g,2),c)
+for _k,_v in {'16':{1:7.42,2:12.6},'14':{5:14.3,7:21.55}}.get(n,{}).items(): cuts[_k]=_v
 cuts.append(len(a)/sr)
 os.makedirs(f'cl{n}',exist_ok=True); D=len(os.listdir(f'dm{int(n)}')); t=3.4; L=[]; ent=dem=None
 for k,(sp,tx,en) in enumerate(E['L']):
