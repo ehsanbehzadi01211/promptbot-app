@@ -1,16 +1,16 @@
-Tue Dec 22 21:55:10 UTC 2026
+Wed Dec 23 02:14:54 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 4 fresh
+OpenAI: 3 fresh
 Google: 1 fresh
-Google DeepMind: 0 fresh
+Google DeepMind: 1 fresh
 NVIDIA: 0 fresh
 Hugging Face: 2 fresh
-The Verge: 8 fresh
+The Verge: 7 fresh
 TechCrunch: 17 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 2 fresh
-Product Hunt: 14 fresh
+Product Hunt: 10 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,29 +18,29 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 7
+new items: 2
 == sources_games.json
-Xbox Wire: 5 fresh
+Xbox Wire: 3 fresh
 PlayStation Blog: 4 fresh
 IGN: 20 fresh
-GameSpot: 13 fresh
+GameSpot: 9 fresh
 PC Gamer: 30 fresh
-Eurogamer: 17 fresh
-VGC: 9 fresh
-Push Square: 18 fresh
+Eurogamer: 11 fresh
+VGC: 5 fresh
+Push Square: 15 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
+Google News: 27 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 30 fresh
-new items: 7
+new items: 2
 == sources.json
 translated via clients5
-translated via clients5
-sent photo Introducing OpenAI Voyager
+sent photo From Prompt to Action: Agentic Control of Microduck in Isaac
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo 2026 XBOX Console Experience Wrap Up | Official XBOX Podcast
+photo url refused HTTP Error 400: Bad Request
+sent card Tagah Joins Avatar Legends: The Fighting Game on PS5

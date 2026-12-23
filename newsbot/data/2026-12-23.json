@@ -1,0 +1,24 @@
+[
+ {
+  "title": "Announcements",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/announcements",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-23T02:14:54.853144+00:00",
+  "page": true,
+  "id": "10310c209328b333"
+ },
+ {
+  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of…",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/ipo-close",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-23T02:14:54.853144+00:00",
+  "page": true,
+  "id": "9afed0143cc7325c"
+ }
+]

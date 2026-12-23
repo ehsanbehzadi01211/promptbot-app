@@ -1,17 +1,5 @@
 [
  {
-  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-  "summary": "",
-  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-  "source": "Hugging Face",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-21T17:08:49+00:00",
-  "image": "",
-  "id": "d7185ea5b9e127b4"
- },
- {
   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
   "summary": "",
   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -33,18 +21,6 @@
   "time": "2026-12-21T18:53:15.763371+00:00",
   "page": true,
   "id": "ab58cf1a13168696"
- },
- {
-  "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-  "summary": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies CNBC",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
-  "source": "CNBC",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-21T13:45:01+00:00",
-  "image": "",
-  "id": "856a3c752e3dce75"
  },
  {
   "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
@@ -308,5 +284,27 @@
   "time": "2026-12-22T19:00:15+00:00",
   "image": "",
   "id": "b1d67b49e115f1ea"
+ },
+ {
+  "title": "Announcements",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/announcements",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-23T02:14:54.853144+00:00",
+  "page": true,
+  "id": "10310c209328b333"
+ },
+ {
+  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of…",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/ipo-close",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-23T02:14:54.853144+00:00",
+  "page": true,
+  "id": "9afed0143cc7325c"
  }
 ]
