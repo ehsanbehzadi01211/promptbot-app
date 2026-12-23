@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:VL;src:url(vazirmatn-latin-900-normal.woff2)}html,body{margin:0;overflow:hidden}</style><canvas id=c width=1920 height=1080></canvas><script>
+// iart chart-animation skill: staircase, each step = one more billion, width = years it took. Pure function of t.
+const W=1920,H=1080,c=document.getElementById('c').getContext('2d');const Y=[1804,1927,1960,1974,1987,1999,2011,2022];const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,eo=x=>1-Math.pow(1-x,3),back=x=>{x=cl(x);const s=2.1;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)};
+const X0=150,X1=1810,yB=965,sh=88,xs=y=>X0+(y-1804)/(2022-1804+14)*(X1-X0);
+// time at which each step is reached
+const TT=[.7,3.4,4.7,5.6,6.4,7.1,7.7,8.3];
+window.DUR=11.5;window.render=t=>{c.fillStyle='#f3ead8';c.fillRect(0,0,W,H);c.fillStyle='rgba(60,40,20,.035)';for(let i=0;i<700;i++){const a=Math.sin(i*91.7)*43758.5,b=Math.sin(i*47.3)*23421.6;c.fillRect((a-Math.floor(a))*W,(b-Math.floor(b))*H,3,3)}
+ let i=0;while(i<7&&t>=TT[i+1])i++;const p=i<7?cl((t-TT[i])/(TT[i+1]-TT[i])):1;const yr=t<TT[0]?1804:i<7?Y[i]+(Y[i+1]-Y[i])*eio(p):2022;const n=t<TT[0]?1:i+1;
+ const pop=k=>back((t-TT[k])/.38);
+ for(let k=0;k<=i;k++){const xa=xs(Y[k]),xb=k<i?xs(Y[k+1]):Math.max(xa+4,xs(yr)+(i===7?60:0)),hh=(k+1)*sh*(t<TT[0]?0:cl(pop(k),0,1.2)*1);const base=k*sh,top=base+(hh-base)*1;c.fillStyle=k===7?'#d7352b':k%2?'#2a2522':'#1c1815';c.fillRect(xa,yB-Math.max(0,top),xb-xa-3,Math.max(0,top));
+  if(k<i){const w=xb-xa;c.fillStyle='#f3ead8';c.textAlign='center';c.font=`${w>140?54:w>95?34:28}px VL`;c.globalAlpha=cl((t-TT[k+1])/.3);c.fillText(Y[k+1]-Y[k]+(w>140?' years':''),(xa+xb)/2,yB-24);c.globalAlpha=1}
+  c.fillStyle='#d7352b';c.textAlign='left';c.font='38px VL';c.globalAlpha=cl((t-TT[k])/.25)*(k===7?0:1);c.fillText((k+1)+'B',xa+4,yB-(k+1)*sh-14);c.globalAlpha=1}
+ c.fillStyle='#1c1815';c.fillRect(X0-20,yB,X1-X0+40,6);
+ const q=i>0&&t<TT[i]+.45?1+.10*Math.sin(Math.PI*cl((t-TT[i])/.45)):1;c.save();c.translate(150,205);c.textAlign='left';c.fillStyle='#1c1815';c.font='150px VL';c.fillText(Math.round(yr),0,0+40);c.translate(0,190);c.scale(q,q);c.fillStyle='#d7352b';c.font='118px VL';c.fillText(n+' BILLION',0,0);c.restore();
+ if(t>8.9){const k=eo(cl((t-8.9)/.5));c.globalAlpha=k;c.fillStyle='#1c1815';c.font='58px VL';c.fillText('123 years  →  11 years',150,492+(1-k)*30);c.globalAlpha=1}
+};document.fonts.load('40px VL').then(()=>{render(0);window.READY=true})</script>

@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><style>html,body{margin:0;background:#000;overflow:hidden}</style><canvas id=c width=1920 height=1080></canvas><script>
+// Starry night painted stroke by stroke, following huashu-art-motion's "postimp" recipe: flat underpaint -> direction field strokes with region swatches -> moving highlights.
+const W=1920,H=1080,c=document.getElementById('c').getContext('2d'),u=document.createElement('canvas');u.width=480;u.height=270;const g=u.getContext('2d',{willReadFrequently:true});
+const h=(a,b,s)=>{let x=Math.sin(a*127.1+b*311.7+s*74.7)*43758.5453;return x-Math.floor(x)};
+const hex=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16));const SW=a=>a.map(hex);
+const SKY=SW(['#22339a','#2f4fb8','#5c86dc','#8fb6ee','#1b2a78','#3c6bd0','#6fa6d8']),SWL=SW(['#8fb6ee','#c3dcf6','#5c86dc','#e8efc8','#4f7fd0']),GLOW=SW(['#fff2a0','#f6d84a','#ffe680','#f0c040','#fbeec0']),HILL=SW(['#24407a','#2f5a8a','#1f3468','#3f7a8a','#2a4f6a']),TOWN=SW(['#1a2458','#2a3a78','#3a4a80','#22305f']),CYP=SW(['#12301f','#1f4a2c','#2f5a30','#0f2a24','#3f6a34']),FIELD=SW(['#3f6a4a','#2f5a58','#6a8a4a','#24505a','#8a9a4a']);
+const swirl=[[820,360,210,1],[1130,470,150,-1],[520,250,95,1]],stars=[[170,150,44],[360,430,36],[640,110,34],[930,130,30],[1240,190,42],[1410,390,34],[250,300,24],[1060,250,24],[720,560,26],[1500,130,24]],moon=[1690,190,86];
+const ridge=x=>705+45*Math.sin(x/260+1)+30*Math.sin(x/120)-60*Math.exp(-((x-1500)**2)/90000);
+const cy=(x,y)=>{const k=(1080-y)/960;if(k<0||k>1)return false;const m=300+26*Math.sin(y/70),w=125*Math.pow(1-k,.62)*(1+.16*Math.sin(y/38))+6;return Math.abs(x-m)<w};
+const town=[[980,800,70,60],[1070,815,60,50],[1150,790,80,75],[1250,810,60,55],[1330,795,80,70],[1430,815,70,50],[880,820,64,46],[1530,812,60,52]];
+function region(x,y,t){if(cy(x,y))return 5;const r=ridge(x);if(y>r){for(const[a,b,w,q]of town)if(x>a&&x<a+w&&y>b&&y<b+q)return 4;if(x>1196&&x<1212+((y-640)*.06)&&y>640&&y<830)return 4;return y>870?6:3}
+ if(Math.hypot(x-moon[0],y-moon[1])<moon[2]*1.9)return 2;for(const s of stars)if(Math.hypot(x-s[0],y-s[1])<s[2]*1.7)return 2;for(const s of swirl)if(Math.hypot(x-s[0],y-s[1])<s[2]*1.12)return 1;return 0}
+function ang(x,y,t,rg){if(rg===5)return -Math.PI/2+.35*Math.sin(y/45+x/60+t*1.6);if(rg===4)return h(x>>5,y>>5,1)>.5?0:-Math.PI/2;if(rg===3)return Math.atan2(ridge(x+20)-ridge(x-20),40)+.12*Math.sin(t+x/90);if(rg===6)return .1*Math.sin(x/90+t*.8)-.08;
+ if(rg===2){let b=moon;let bd=Math.hypot(x-b[0],y-b[1])/b[2];for(const s of stars){const d=Math.hypot(x-s[0],y-s[1])/s[2];if(d<bd){bd=d;b=s}}return Math.atan2(y-b[1],x-b[0])+Math.PI/2}
+ let sx=1,sy=.22*Math.sin(x/170+t*.5);for(const s of swirl){const dx=x-s[0],dy=y-s[1],d=Math.hypot(dx,dy)/s[2],w=2.6*Math.exp(-d*d*.9);sx+=(-dy*s[3]/s[2]/(d+.2)-dx/s[2]*.35)*w;sy+=(dx*s[3]/s[2]/(d+.2)-dy/s[2]*.35)*w}return Math.atan2(sy,sx)}
+// strokes ride along the field: each grid seed is advected along a short loop, so the paint flows
+const seeds=[];for(let y=-10;y<H+10;y+=13)for(let x=-20;x<W+20;x+=17){const i=x+20,j=y+10;seeds.push([x+(h(i,j,1)-.5)*16,y+(h(i,j,2)-.5)*13,h(i,j,3),h(i,j,4),h(i,j,5)])}
+seeds.sort((a,b)=>a[2]-b[2]);
+window.DUR=11;window.render=t=>{const k0=Math.min(1,t/2.6);c.fillStyle='#e9dfc4';c.fillRect(0,0,W,H);c.lineCap='round';
+ const boil=Math.floor(t*8);
+ for(let n=0;n<seeds.length;n++){const s=seeds[n];const ord=.12+.88*((s[0]/W*.55+s[1]/H*.45));if(ord>k0*1.15+(s[3]-.5)*.12)continue;let x=s[0],y=s[1];const rg=region(x,y,t);
+  let life=1;if(rg<2){const ph=(t*.55+s[3])%1,d=(ph-.5)*(rg?64:46);const a0=ang(x,y,t,rg);x+=Math.cos(a0)*d;y+=Math.sin(a0)*d;life=Math.min(1,Math.min(ph,1-ph)*5)}
+  const a=ang(x,y,t,rg),P=[SKY,SWL,GLOW,HILL,TOWN,CYP,FIELD][rg];let col=P[Math.floor(s[4]*P.length)];let L=[34,40,24,30,16,34,34][rg]*(.75+s[3]*.5),w=[8.5,8.5,8,8,7,8.5,8][rg];
+  if(rg===2){let b=moon,bd=1e9;for(const q of[moon,...stars]){const d=Math.hypot(x-q[0],y-q[1])/q[2];if(d<bd){bd=d;b=q}}const tw=.85+.25*Math.sin(t*3+b[0]);const f=Math.max(0,1-bd/(1.8*tw));const m=SKY[Math.floor(s[4]*SKY.length)];col=col.map((v,i)=>v*Math.min(1,f*1.7)+m[i]*(1-Math.min(1,f*1.7)));if(bd<.45)col=[255,250,205]}
+  if(rg===4&&h(Math.floor(x/26),Math.floor(y/24),7)>.72)col=[246,206,80];
+  const j=(h(n,rg<2?0:boil%3,9)-.5)*26,dx=Math.cos(a)*L/2,dy=Math.sin(a)*L/2,bend=(s[4]-.5)*7;
+  c.globalAlpha=life;c.strokeStyle='rgba(16,22,64,.55)';c.lineWidth=w+2.6;c.beginPath();c.moveTo(x-dx+1.5,y-dy+2);c.quadraticCurveTo(x-dy/L*bend*2,y+dx/L*bend*2+2,x+dx+1.5,y+dy+2);c.stroke();
+  c.strokeStyle=`rgb(${col.map(v=>Math.max(0,Math.min(255,v+j))|0)})`;c.lineWidth=w;c.beginPath();c.moveTo(x-dx,y-dy);c.quadraticCurveTo(x-dy/L*bend*2,y+dx/L*bend*2,x+dx,y+dy);c.stroke()}
+ c.globalAlpha=1;if(t>2.2){const q=Math.min(1,(t-2.2)/1);c.globalCompositeOperation='lighter';for(const s of[moon,...stars]){const p=1+.12*Math.sin(t*3+s[0]),r=s[2]*2.3*p,G=c.createRadialGradient(s[0],s[1],0,s[0],s[1],r);G.addColorStop(0,`rgba(255,236,150,${.42*q})`);G.addColorStop(1,'rgba(255,220,120,0)');c.fillStyle=G;c.fillRect(s[0]-r,s[1]-r,2*r,2*r)}c.globalCompositeOperation='source-over'}
+};render(0);window.READY=true</script>
