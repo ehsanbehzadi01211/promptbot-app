@@ -1131,5 +1131,321 @@
     "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
    }
   ]
+ },
+ {
+  "name": "e11_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Medad is a cheerful, curious little artist kid, bright and playful. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Medad",
+    "voice": "Zephyr"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز یازدهمه و دفترهای نقاشی رو باز می‌کنیم!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز هر جا کاغذ ببینه، خط‌خطیش می‌کنه. لطفاً تشویق کنید؛ مداد!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Medad",
+    "text": "سلام کلاد! سلام بچه‌ها! می‌شه روی دیوار استودیو نقاشی بکشم؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Claude",
+    "text": "روی دیوار نه! اول خودت رو معرفی کن.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Medad",
+    "text": "باشه! من نماینده‌ی آنی‌دودلم؛ یه اسکیل متن‌باز که هوش مصنوعی باهاش نقاشی و انیمیشن رو کامل با کد می‌کشه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Claude",
+    "text": "توی روز هشتم قلم هم با کد نقاشی می‌کشید. تو چه فرقی داری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Medad",
+    "text": "قلم سراغ تابلوهای معروف می‌ره. من سراغ وسیله‌های نقاشی می‌رم: خودکار، گچ، آبرنگ، مداد رنگی، حتی گلدوزی! سی و دو سبک دارم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یعنی یه موضوع رو می‌شه با هر سبکی کشید؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Medad",
+    "text": "دقیقاً! این گربه رو کلاد با چهار تا از سبک‌های من کشیده. ببین چطور خودش، خودش رو می‌کشه! مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه گربه‌ی نازی! هر بار که اجراش کنیم، عوض می‌شه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Medad",
+    "text": "نه! هر بار دقیقاً همون نقاشی درمیاد، خط به خط. برای همین می‌تونی یه شخصیت بسازی و همه‌جا یک‌شکل نگهش داری.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Claude",
+    "text": "شنیدم آهنگ هم می‌سازی!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Medad",
+    "text": "آره! آهنگ رو هم مثل نقاشی با کد می‌نویسم. بیست و یک سبک موسیقی بلدم، از لوفای تا جَز.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Claude",
+    "text": "هزینه‌ت چقدره و چطور نصبت کنیم؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Medad",
+    "text": "رایگان و متن‌بازم، با لایسنس آپاچی دو. نود جی‌اِس بیست به بالا می‌خوام، و دو تا دستور توی کلاد کد. هر دو توی توضیحات ویدیو هست.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Medad",
+    "text": "حالا می‌شه روی دیوار نقاشی بکشم؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. cheerful, curious little artist kid, bright and playful"
+   },
+   {
+    "speaker": "Claude",
+    "text": "نه مداد جان! دوستان، فردا یه مهمون داریم که چشمتون رو گول می‌زنه! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "e12_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Vibe is a super relaxed cool surfer dude, smooth and slow. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Vibe",
+    "voice": "Umbriel"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز دوازدهمه. به چشم‌هاتون اعتماد نکنید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز خیلی خونسرده و کلی کلک تصویری بلده. لطفاً تشویق کنید؛ وایب!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "سلام رفیق. سلام به همه. چه استودیوی آرومی.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "وایب جان، بگو ببینیم چی کاره‌ای؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "من نماینده‌ی وایب موشنم؛ یه مجموعه اسکیل که هر کدومشون یه افکت ویدیویی آماده‌ست.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مثلاً چه افکت‌هایی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "هفده تا. کره‌ی زمین سه‌بعدی، صفحه‌ی گرامافون، نمودار شمعی بازار، ساخت انیمیشن از لوگو، و عکس سیاه و سفیدی که رنگی می‌شه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "پس فرقت با ریتم اینه که اون اصول یاد می‌ده، تو افکت آماده داری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "آفرین، دقیقاً. اسم افکت رو می‌گی، متن و رنگش رو عوض می‌کنی، تمام.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "اون کلکی که قرار بود چشممون رو گول بزنه کو؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "این خیابون رو ببین. اولش یه نقاشی صافه. بعد دوربین میاد جلو و لنز باز می‌شه. مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "وای! از اول سه‌بعدی بود و ما نفهمیدیم!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "بهش می‌گن دالی زوم. فیلم‌سازها سال‌هاست ازش استفاده می‌کنن.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "هزینه‌ت چقدره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "استفاده‌ام پولی نیست و روی گیت‌هابم. فقط لایسنس کلی ندارم، پس قبل از کار تجاری از سازنده‌ها اجازه بگیر.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "خوب شد گفتی! نصبت چطوریه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Vibe",
+    "text": "یه خط دستور. بعد با کلید فاصله، افکت‌هایی رو که می‌خوای انتخاب کن.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. super relaxed cool surfer dude, smooth and slow"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی وایب! دوستان، فردا یه مربی داریم که ویدیوهای معمولی رو می‌بره باشگاه! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "e13_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Max is a loud motivating gym coach, funny and intense. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Max",
+    "voice": "Algieba"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز سیزدهمه و کفش ورزشی یادتون نره!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز مربی بدن‌سازی ویدیوهاست. لطفاً تشویق کنید؛ مکس!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "سلام قهرمان‌ها! کی آماده‌ست عرق بریزه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مکس جان، ویدیو رو چطور می‌بری باشگاه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "من نماینده‌ی موشن مکسینگم. ویدیوهای معمولی هوش مصنوعی رو می‌گیرم و کاری می‌کنم انگار یه طراح حرفه‌ای ساخته.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "از کجا بفهمیم یه ویدیو معمولیه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "مثل اسلایده! تیتر سمت چپ، یه کارت سمت راست، شماره‌ی صفحه گوشه‌ی تصویر، و همه‌چی آروم محو می‌شه. خسته‌کننده!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "خب، برنامه‌ی تمرینیت چیه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "اندازه‌گیری! پنجاه و سه لحظه از کارهای حرفه‌ای فریم به فریم بررسی شده و دوازده مدل حرکت ازش درومده. حرکت حرفه‌ای معمولاً فقط ده فریم طول می‌کشه!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "قبل و بعدش رو نشونمون بده.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "سمت چپ، ویدیوی معمولی. سمت راست، همون متن بعد از تمرین. مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه فرقی! همون متنه، ولی سمت راستی جون داره!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "سه تا قانون یادتون باشه: موقع رسیدن آروم کن، موقع رفتن تند شو، و هیچ فریمی رو مرده نذار!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "بعدش از کجا بفهمیم خوب شده؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "ویدیو رو امتحان می‌کنم! چند تا اسکریپت، فریم‌های بی‌حرکت و شلوغی گوشه‌ها رو پیدا می‌کنن. رد بشه، دوباره تمرین!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "هزینه و نصبت چطوریه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Max",
+    "text": "رایگان و متن‌باز، با لایسنس آپاچی دو. نود بیست و دو، پایتون، کروم و اف‌اف‌ام‌پگ لازمه. دستور نصب توی توضیحاته. حالا ده تا شنا برو!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. loud motivating gym coach, funny and intense"
+   },
+   {
+    "speaker": "Claude",
+    "text": "من؟ نه! دوستان، فردا مرور هفته‌ی دومه. استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
  }
 ]
