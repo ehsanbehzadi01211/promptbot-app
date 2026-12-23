@@ -1,2 +1,46 @@
-Wed Dec 23 11:52:07 UTC 2026
+Wed Dec 23 17:13:32 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 3 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 10 fresh
+TechCrunch: 7 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 3 fresh
+Product Hunt: 10 fresh
+Anthropic: 28 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources_games.json
+Xbox Wire: 2 fresh
+PlayStation Blog: 2 fresh
+IGN: 20 fresh
+GameSpot: 1 fresh
+PC Gamer: 24 fresh
+Eurogamer: 14 fresh
+VGC: 7 fresh
+Push Square: 20 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 7
+== sources.json
+translated via clients5
+translated via clients5
+sent card Your Meta Muse AI agent can now make plans with your friends
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo 10 PlayStation PS Plus Classics added in 2026 worth revisiti
