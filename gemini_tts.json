@@ -2558,5 +2558,413 @@
     "style": "Speak in English. Warm, clear science teacher explaining to kids, lively pace, short pause between sentences"
    }
   ]
+ },
+ {
+  "name": "et23_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Rangin is a warm, dreamy, playful young woman artist, bursting with imagination, laughs easily. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Rangin",
+    "voice": "Sulafat"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز بیست و سومه!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز هر چی توی خیالش باشه، از جیبش درمیاره. لطفاً تشویق کنید؛ رنگین!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Rangin",
+    "text": "سلام به همه! وای، چه استودیویی! فقط یه کم رنگ کم داره!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. warm, dreamy, playful young woman artist, bursting with imagination, laughs easily"
+   },
+   {
+    "speaker": "Claude",
+    "text": "لطفاً به دیوارها دست نزن! خودت رو معرفی کن.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Rangin",
+    "text": "من نماینده‌ی مهارت‌های سِناریو هستم؛ یه جعبه‌ابزار بزرگ که به کلاد یاد می‌ده تصویر، ویدیو، صدا و مدل سه‌بعدی بسازه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. warm, dreamy, playful young woman artist, bursting with imagination, laughs easily"
+   },
+   {
+    "speaker": "Claude",
+    "text": "توی این جعبه چند تا ابزار داری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Rangin",
+    "text": "حدود هشتاد تا مهارت برای خود سناریو. تازه، یه سری مهارت جدا هم دارم برای بِلِندِر، یونیتی و آنریل.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. warm, dreamy, playful young woman artist, bursting with imagination, laughs easily"
+   },
+   {
+    "speaker": "Claude",
+    "text": "فرقت با بقیه چیه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Rangin",
+    "text": "یه شخصیت می‌سازی و همون رو همه‌جا می‌بری: توی عکس، توی بازی، توی ویدیو؛ بدون اینکه قیافه‌ش عوض بشه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. warm, dreamy, playful young woman artist, bursting with imagination, laughs easily"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یه گربه‌ی ربات شجاع برام می‌سازی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Rangin",
+    "text": "آخ جون! از یه جمله شروع می‌کنیم و می‌رسیم به یه بازی. مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. warm, dreamy, playful young woman artist, bursting with imagination, laughs easily"
+   },
+   {
+    "speaker": "Claude",
+    "text": "می‌خوام ببرمش خونه! هزینه‌ت چقدره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Rangin",
+    "text": "خود مهارت‌ها رایگان و متن‌بازن، ولی ساختن با سرویس سناریو انجام می‌شه. نسخه‌ی رایگانش روزی پنجاه اعتبار داره.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. warm, dreamy, playful young woman artist, bursting with imagination, laughs easily"
+   },
+   {
+    "speaker": "Claude",
+    "text": "شرطی هم داره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Rangin",
+    "text": "آره، راستش رو بگم: برای فعال شدن همون اعتبار رایگان، باید یه کارت بانکی ثبت کنی.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. warm, dreamy, playful young woman artist, bursting with imagination, laughs easily"
+   },
+   {
+    "speaker": "Claude",
+    "text": "ممنون که گفتی! نصبش هم یه خط دستوره که توی توضیحات ویدیو گذاشتم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی رنگین! دوستان، فردا یه رهبر ارکستر داریم که اول آهنگ می‌سازه، بعد فیلم! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "et24_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Melody is a elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Melody",
+    "voice": "Vindemiatrix"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز بیست و چهارمه!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "امروز یه رهبر ارکستر داریم. لطفاً با ریتم تشویق کنید؛ ملودی!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Melody",
+    "text": "نه، نه، نه! تشویقتون خارج از ریتم بود! ولی خب، سلام!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "ببخشید استاد! خودتون رو معرفی می‌کنید؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Melody",
+    "text": "من نماینده‌ی هواشو موشِنم. از کلاد یه فیلم معرفی محصول می‌خوای، من هم فیلم رو می‌سازم، هم آهنگش رو.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "آهنگ رو هم خودت می‌نویسی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Melody",
+    "text": "نُت به نُت! اول آهنگ، بعد تصویر. برای همین، هر برش دقیقاً روی ضرب می‌شینه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "اگه از یه جای فیلم خوشم نیاد چی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Melody",
+    "text": "روی همون نقطه‌ی تصویر کلیک کن و بنویس چی عوض بشه. من فقط همون رو تغییر می‌دم و به بقیه دست نمی‌زنم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "برای یه چراغ خواب، فیلم می‌سازی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Melody",
+    "text": "ارکستر آماده! سه، دو، یک! مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مو به تنم سیخ شد! هزینه‌ت چقدره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Melody",
+    "text": "رایگان و متن‌باز، با لایسنس اِم‌آی‌تی. همه چیز هم روی کامپیوتر خودت ساخته می‌شه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چیزی هست که قبل از نصب بدونیم؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Melody",
+    "text": "سه تا چیز می‌خوام: نود جی‌اس، کروم و اِف‌اِف‌اِم‌پِگ. فعلاً هم سازنده‌م فقط روی مَک امتحانم کرده.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Melody",
+    "text": "آخر فیلم هم یه امضای کوچیک می‌ذارم. اگه نخوای، بگو برش دارم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. elegant, theatrical orchestra conductor, refined woman, precise, a bit bossy, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی ملودی! دوستان، فردا یه مهمون داریم که از یه ویدیو، صد تا می‌سازه! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "et25_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Dogholu is a mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Dogholu",
+    "voice": "Erinome"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز بیست و پنجمه!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز استاد تکثیره. لطفاً تشویق کنید؛ دوقلو!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Dogholu",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart"
+   },
+   {
+    "speaker": "Claude",
+    "text": "صبر کن ببینم! این جمله‌ی من بود!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Dogholu",
+    "text": "کار من همینه! من نماینده‌ی هایپیتم. یه ویدیو بهم می‌دی، ساختارش رو درمیارم و باهاش ویدیوی خودت رو می‌سازم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart"
+   },
+   {
+    "speaker": "Claude",
+    "text": "ساختار یعنی چی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Dogholu",
+    "text": "یعنی کِی تصویر عوض می‌شه، زیرنویس کجا میاد، افکت روی کدوم کلمه‌ست. همه‌ش می‌شه یه فایل متنی که می‌تونی تغییرش بدی.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart"
+   },
+   {
+    "speaker": "Claude",
+    "text": "خب بعدش؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Dogholu",
+    "text": "بعدش جشن می‌گیریم! مجری رو عوض کن، محصول رو عوض کن، زبان رو عوض کن؛ از یه الگو، ده‌ها نسخه بساز.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart"
+   },
+   {
+    "speaker": "Claude",
+    "text": "با یه ویدیوی بستنی نشونمون بده!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Dogholu",
+    "text": "یکی می‌دم، نُه تا می‌گیرم! مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart"
+   },
+   {
+    "speaker": "Claude",
+    "text": "گشنه‌م شد، نُه بار! هزینه‌ت چقدره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Dogholu",
+    "text": "خودم رایگانم و روی ویدیو هم لوگو نمی‌زنم. ولی اگه بخوای با هوش مصنوعی تصویر یا صدا بسازی، پول اون سرویس‌ها جداست.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart"
+   },
+   {
+    "speaker": "Claude",
+    "text": "برای کار مشتری هم می‌شه ازت استفاده کرد؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Dogholu",
+    "text": "بله، ویدیوها مال خودته. فقط اگه بخوای خود من رو به بقیه بفروشی، باید اجازه‌ی تجاری بگیری.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. mischievous fast-talking prankster girl who loves copying people, giggly, energetic, street-smart"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یه نکته‌ی مهم: از ساختار بقیه الهام بگیرید، ولی تصویر و صدای کسی رو بدون اجازه برندارید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی دوقلو! دوستان، فردا آخرین مهمون میاد؛ کسی که از سؤال پرسیدن خسته نمی‌شه! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "et26_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Semej is a dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Semej",
+    "voice": "Gacrux"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! باورتون می‌شه؟ امروز روز بیست و ششمه؛ آخرین مهمون!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "ایشون تا جواب نگیره، ول نمی‌کنه. لطفاً تشویق کنید؛ سِمِج!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Semej",
+    "text": "سلام. چرا تشویق کردن؟ برای کی؟ دقیقاً چند ثانیه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "وای، شروع شد! اول خودتون رو معرفی کنید.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Semej",
+    "text": "من نماینده‌ی ویدیو اِسپِک بیلدِرم. کار من ساختن ویدیو نیست. کار من اینه که بفهمم تو واقعاً چی می‌خوای.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "خب من یه ویدیوی خفن می‌خوام!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Semej",
+    "text": "خفن یعنی چی؟ برای کی؟ چند ثانیه؟ توی کدوم نما؟ بیننده آخرش چی یادش بمونه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "کمک! یکی منو نجات بده!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Semej",
+    "text": "این قدر می‌پرسم تا فکر مبهم تو بشه یه فیلم‌نامه‌ی دقیق؛ نما به نما، ثانیه به ثانیه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "باشه، باشه! من یه ویدیو برای نونوایی محله می‌خوام.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Semej",
+    "text": "حالا شد! بازجویی شروع می‌شه. مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "بوی نون تازه میاد! بعد از فیلم‌نامه چی می‌شه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Semej",
+    "text": "می‌دمش به یه همکار قدیمی: هایپرفریمز؛ همون فریم، مهمون روز اولتون. اون فیلم‌نامه رو تبدیل به ویدیو می‌کنه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه پایان قشنگی! و هزینه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Semej",
+    "text": "رایگان و متن‌باز. فقط هر دو تامون رو با هم نصب کن. دستورهاش توی توضیحات ویدیو هست.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. dry-witted veteran female detective, suspicious, relentless, slow and deliberate, deadpan comedy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی سِمِج! دوستان، بیست و شش روز، بیست و شش مهمون! ممنون که تا اینجا کنار ما بودید.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "ولی هنوز تموم نشده! فردا هفته‌ی آخر رو با هم مرور می‌کنیم. استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
  }
 ]
