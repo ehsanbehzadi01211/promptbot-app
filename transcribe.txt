@@ -1,1 +1,3 @@
-gtts/fix_numbers.wav
+gtts/et15_dialog.wav
+gtts/et16_dialog.wav
+gtts/et17_dialog.wav
