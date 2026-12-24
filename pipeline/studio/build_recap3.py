@@ -60,6 +60,6 @@ EP=dict(dayLabel='مرور هفته‌ی ۳',base=12,next='هفته‌ی چها�
  tools=[['video-use'],['DaVinci Resolve MCP'],['herk-edit-kit'],['agent-video-toolkit'],['Pireel'],['narrator-ai-cli-skill'],['ElevenLabs MCP']],
  pick=dict(p1='LOTS OF STUMBLES? <b>video-use</b>',p2='USE DAVINCI? <b>DaVinci Resolve MCP</b>',p3='ONE STEADY STYLE? <b>herk-edit-kit</b>',p4='FROM SCRATCH? <b>agent-video-toolkit</b>',p5='NO TERMINAL? <b>Pireel</b>',p6='TELL A STORY? <b>narrator-ai</b>',p7='ANY SOUND? <b>ElevenLabs MCP</b>'),
  lic=[['video-use','MIT · needs ElevenLabs key'],['DaVinci Resolve MCP','MIT · Studio version best'],['herk-edit-kit','MIT'],['agent-video-toolkit','MIT · cloud GPU cost',1],['Pireel','AGPL-3.0 · AI is extra',1],['narrator-ai-cli-skill','MIT · paid points',1],['ElevenLabs MCP','Paid plan for business',1]],
- demos=[['dm15',150,240],['dm16',150,235],['dmt15',55,240],['dmt16',212,220],['dmt17',195,235],['dmt18',96,230],['dmt19',378,144]],
+ demos=[['dm15',150,240],['dm16',150,235],['dmt15',55,240],['dmt16',212,220],['dmt17',195,235],['dmt18n',96,230],['dmt19',378,144]],
  lines=L,secs=secs,t=dict(intro=3.4,enter=[secs[1]['t'],secs[1]['t']+1.6],demo=[-99,-98],outro=out,dur=round(out+4.6,3)))
 json.dump(EP,open(f'ep{n}.json','w'),ensure_ascii=False);print(EP['t'],[(s['k'],s['t'],s['e']) for s in secs])
