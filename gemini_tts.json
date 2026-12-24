@@ -2004,5 +2004,242 @@
     "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
    }
   ]
+ },
+ {
+  "name": "et18_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Naghal is a grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Naghal",
+    "voice": "Enceladus"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز هجدهمه و وقت قصه‌ست!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز هر فیلمی رو مثل یه قصه تعریف می‌کنه. لطفاً تشویق کنید؛ نقال!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Naghal",
+    "text": "یکی بود، یکی نبود! یه روز یه نقال، پا به استودیوی کلاد گذاشت!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه ورودی! خب نقال جان، کارت چیه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Naghal",
+    "text": "من نماینده‌ی نَرِیتور ای‌آی‌ام. اسم فیلم رو می‌گی، من ویدیوی روایتش رو می‌سازم؛ از همون‌هایی که یه گوینده داستان فیلم رو تعریف می‌کنه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یعنی متن رو هم خودت می‌نویسی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Naghal",
+    "text": "بله! متن رو می‌نویسم، صحنه‌ها رو انتخاب می‌کنم، صدا و موسیقی می‌ذارم و ویدیوی آماده تحویل می‌دم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "توی بساطت چی داری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Naghal",
+    "text": "حدود صد تا فیلم آماده، شصت و سه تا صدا، صد و چهل و شش تا آهنگ و بیشتر از نود تا سبک روایت.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یه قصه برامون بگو!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Naghal",
+    "text": "قصه‌ی خرگوش و لاک‌پشت! اول سبک و صدا رو انتخاب می‌کنیم، بعد گوش کنید. مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه صدایی! فارسی هم روایت می‌کنی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Naghal",
+    "text": "راستش هنوز نه. یازده تا زبون بلدم، مثل انگلیسی، عربی و اسپانیایی؛ ولی فارسی توی فهرستم نیست.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "ممنون که راستش رو گفتی! هزینه‌ت چقدره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Naghal",
+    "text": "خود اسکیل رایگان و متن‌بازه، ولی ساخت ویدیو با سرویس سازنده‌ست و امتیاز پولی مصرف می‌کنه. کلیدش رو هم باید با ایمیل بگیری.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. grand dramatic Persian epic storyteller, deep theatrical voice, long expressive vowels, humorous"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یه نکته هم من بگم: فیلم‌ها صاحب دارن. برای کار خودتون، از فیلمی استفاده کنید که اجازه‌ش رو دارید.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی نقال! دوستان، فردا یه مهمون داریم که هر صدایی بخواید می‌سازه! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "et19_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Ava is a bright musical young woman, playful radio DJ and singer, energetic, friendly. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Ava",
+    "voice": "Autonoe"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز نوزدهمه. گوش‌هاتون آماده‌ست؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز از سکوت خوشش نمیاد. لطفاً تشویق کنید؛ آوا!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Ava",
+    "text": "سلام به همه! یک، دو، سه، امتحان می‌کنیم! صدام خوب میاد؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. bright musical young woman, playful radio DJ and singer, energetic, friendly"
+   },
+   {
+    "speaker": "Claude",
+    "text": "عالی میاد! خودت رو معرفی کن.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Ava",
+    "text": "من نماینده‌ی اِلِوِن لَبز اِم‌سی‌پی‌ام؛ یه پل بین کلاد و استودیوی صدای الون لبز. توی چت می‌گی چه صدایی می‌خوای، همون‌جا تحویل می‌گیری.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. bright musical young woman, playful radio DJ and singer, energetic, friendly"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه صداهایی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Ava",
+    "text": "صدای گوینده، افکت صوتی و موسیقی. حرف رو هم تبدیل به متن می‌کنم، و می‌تونم از روی توضیح تو یه صدای کاملاً تازه طراحی کنم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. bright musical young woman, playful radio DJ and singer, energetic, friendly"
+   },
+   {
+    "speaker": "Claude",
+    "text": "فارسی هم بلدی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Ava",
+    "text": "بله! مدل‌های جدیدم فارسی رو پشتیبانی می‌کنن، کنار بیشتر از نود تا زبان دیگه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. bright musical young woman, playful radio DJ and singer, energetic, friendly"
+   },
+   {
+    "speaker": "Claude",
+    "text": "بریم امتحان کنیم!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Ava",
+    "text": "سه تا درخواست داریم: بارون، سلام به سه زبان، و یه آهنگ شاد. مانیتور رو ببینید، صدا رو هم زیاد کنید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. bright musical young woman, playful radio DJ and singer, energetic, friendly"
+   },
+   {
+    "speaker": "Claude",
+    "text": "نزدیک بود چتر باز کنم! هزینه‌ت چقدره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Ava",
+    "text": "نسخه‌ی رایگانم هر ماه ده هزار اعتبار داره. ولی مجوز کار تجاری از نسخه‌ی پولی شروع می‌شه، ماهی شش دلار.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. bright musical young woman, playful radio DJ and singer, energetic, friendly"
+   },
+   {
+    "speaker": "Claude",
+    "text": "نصبت چی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Ava",
+    "text": "نصب نمی‌خوام! آدرسم رو توی بخش کانکتورهای کلاد اضافه کن و وارد حسابت شو. نسخه‌ی قدیمی گیت‌هاب بازنشسته شده، سراغ اون نرو.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. bright musical young woman, playful radio DJ and singer, energetic, friendly"
+   },
+   {
+    "speaker": "Claude",
+    "text": "و یادتون باشه، صدای هیچ‌کس رو بدون اجازه‌ش نسازید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی آوا! دوستان، فردا کل هفته‌ی سوم رو با هم مرور می‌کنیم! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "erec3_dialog",
+  "no_fallback": true,
+  "voice": "Puck",
+  "lines": [
+   {
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! وقت مرور هفته‌ی سومه؛ هفته‌ی تدوین و صدا! این هفته هفت تا مهمون داشتیم؛ از قیچی تا قصه‌گو. بیاین سریع مرورشون کنیم! روز سیزدهم، قیچی. تپق‌ها و سکوت‌ها رو از روی متن پیدا می‌کنه و می‌بره. روز چهاردهم، داوین. با حرف زدن، داخل خود داوینچی ریزالو تدوین می‌کنه. روز پونزدهم، آچار. هر ایرادی بگیری، برای همیشه یادش می‌مونه. روز شونزدهم، اکشن. یه گروه فیلم‌سازی کامل که از یه جمله، ویدیو می‌سازه. روز هفدهم، پری. یه برنامه‌ی تدوین واقعی، با پنجره و تایم‌لاین. روز هجدهم، نقال. داستان فیلم رو با صدای گوینده تعریف می‌کنه. روز نوزدهم، آوا. صدا، افکت و موسیقی، همون‌جا توی چت. خب، کدوم به درد تو می‌خوره؟ اگه زیاد تپق می‌زنی، قیچی. اگه با داوینچی کار می‌کنی، داوین. اگه همیشه یه سبک ثابت می‌خوای، آچار. اگه از صفر ویدیو می‌خوای، اکشن. اگه از ترمینال می‌ترسی، پری. برای روایت داستان، نقال. و برای هر چی که شنیدنیه، آوا! حواستون به هزینه‌ها باشه. بعضی‌هاشون رایگانن، ولی به یه سرویس پولی وصل می‌شن. قبل از کار تجاری، لایسنس هر کدوم رو هم چک کنید. هفته‌ی چهارم، هفته‌ی آخره: ویدیوی تبلیغاتی و کارهای بزرگ! توی کامنت‌ها بنویسید کدوم مهمون این هفته رو بیشتر دوست داشتید. ممنون که با ما بودید. استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent. Energetic friendly TV show host recapping the week, upbeat, clear pauses between sentences"
+   }
+  ]
+ },
+ {
+  "name": "demo18_vo",
+  "no_fallback": true,
+  "voice": "Enceladus",
+  "lines": [
+   {
+    "text": "The hare was the fastest in the forest. The tortoise... was not. Halfway through the race, the hare took a nap. The tortoise did not. And that is why you never sleep before the finish line!",
+    "style": "Speak in English. Epic movie-trailer storyteller, dramatic, deep, humorous, clear pause between sentences"
+   }
+  ]
+ },
+ {
+  "name": "demo19_vo",
+  "no_fallback": true,
+  "voice": "Autonoe",
+  "lines": [
+   {
+    "text": "Hello, my friends! ... سلام دوستای من! ... ¡Hola, mis amigos!",
+    "style": "Bright cheerful young woman greeting friends in English, then Persian, then Spanish, a clear one second pause between the three greetings"
+   }
+  ]
  }
 ]
