@@ -1,3 +1,5 @@
-gtts/et15_dialog.wav
-gtts/et16_dialog.wav
-gtts/et17_dialog.wav
+gtts/et18_dialog.wav
+gtts/et19_dialog.wav
+gtts/erec3_dialog.wav
+gtts/demo18_vo.wav
+gtts/demo19_vo.wav
