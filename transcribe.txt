@@ -1,1 +1,4 @@
-en_demo18.wav
+gtts/et20_dialog.wav
+gtts/et21_dialog.wav
+gtts/et22_dialog.wav
+gtts/en20_vo.wav
