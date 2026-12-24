@@ -1,5 +1,5 @@
 import json,numpy as np,soundfile as sf
-a,sr=sf.read('../../media/gtts/e07_dialog.wav'); a=a.mean(1) if a.ndim>1 else a
+a,sr=sf.read('/home/claude/rm7/media/gtts/e07_dialog.wav'); a=a.mean(1) if a.ndim>1 else a
 G=.45
 # (start,end,sec,en)  sec: None=host/panel, 1..6 tool, 'pN' pick, 'lic','next','out'
 C=[(0,2.80,'hi',"Hello, hello! Welcome to Studio AI!"),
@@ -40,7 +40,9 @@ C=[(0,2.80,'hi',"Hello, hello! Welcome to Studio AI!"),
 t=3.4;prev=None;L=[];secs=[]
 for i,(s,e,k,en) in enumerate(C):
     if prev is not None and k!=prev and not(str(k)[0]=='p' and str(prev)[0]=='p' and k!='pan'): t+=G
-    x=a[int(s*sr):int(e*sr)].copy();f=int(.006*sr);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f)
+    x=a[int(s*sr):int(e*sr)].copy()
+    if i==1: x=sf.read('fix/07_1.wav')[0]; en="We've reached the end of week one. Time for the weekly recap!"
+    f=int(.006*sr);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f)
     fn=f'cl/l{i:02d}.wav';sf.write(fn,x,sr);d=len(x)/sr
     if not secs or secs[-1]['k']!=k: secs.append({'k':k,'t':round(t,3)})
     r=np.array([np.sqrt(np.mean(x[j:j+sr//30]**2)+1e-12) for j in range(0,len(x),sr//30)])
@@ -48,5 +50,5 @@ for i,(s,e,k,en) in enumerate(C):
     secs[-1]['e']=round(t+d,3)
     t+=d;prev=k
 out=round(t+.2,3)
-EP=dict(dayLabel='روز ۷ از ۲۶',next='هفته‌ی دوم: حرکت و انیمیشن',lines=L,secs=secs,t=dict(intro=3.4,enter=[secs[1]['t'],secs[1]['t']+1.6],demo=[-99,-98],outro=out,dur=round(out+4.6,3)))
+EP=dict(dayLabel='مرور هفته‌ی ۱',next='هفته‌ی دوم: حرکت و انیمیشن',lines=L,secs=secs,t=dict(intro=3.4,enter=[secs[1]['t'],secs[1]['t']+1.6],demo=[-99,-98],outro=out,dur=round(out+4.6,3)))
 json.dump(EP,open('ep07.json','w'),ensure_ascii=False);print(EP['t'],[(s['k'],s['t'],s['e']) for s in secs])

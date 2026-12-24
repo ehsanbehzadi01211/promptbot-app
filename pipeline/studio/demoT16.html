@@ -1,0 +1,37 @@
+<!doctype html><meta charset=utf-8><style>html,body{margin:0;overflow:hidden}</style><canvas id=c width=1920 height=1080></canvas><script>
+// Simulation of the toolkit's stages, then an original short explainer drawn with code. Pure function of t.
+const x=document.getElementById('c').getContext('2d'),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sg=(t,a,b)=>cl((t-a)/(b-a)),eo=k=>1-Math.pow(1-k,3),io=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,mix=(a,b,k)=>a+(b-a)*k;
+const F=s=>x.font=s+'px VL',rr=(a,b,w,h,r,c)=>{x.fillStyle=c;x.beginPath();x.roundRect(a,b,w,h,r);x.fill()},T=(s,a,b,z,c,al='center')=>{F(z);x.textAlign=al;x.fillStyle=c;x.fillText(s,a,b)},ci=(a,b,r,c)=>{x.fillStyle=c;x.beginPath();x.arc(a,b,r,0,7);x.fill()};
+const cap=(s,q,y=968,z=84)=>{if(q<=0)return;x.save();x.translate(960,y);const k=.8+.2*eo(q);x.scale(k,k);x.globalAlpha=cl(q*2);F(z);x.textAlign='center';x.lineJoin='round';x.lineWidth=26;x.strokeStyle='#0d1530';x.strokeText(s,0,0);x.fillStyle='#fff';x.fillText(s,0,0);x.restore()};
+const ST=['SCRIPT','VOICE','PICTURES','MUSIC','RENDER'],SC=['#ffd34d','#5ad0a0','#5ab4ff','#c58bff','#ff7a3d'],A0=2,D=.92;window.DUR=14.5;
+const R=(()=>{let s=11;return()=>(s=(s*16807)%2147483647)/2147483647})(),AIR=Array.from({length:46},()=>[560+R()*1000,150+R()*680,R()*6.28]),CLD=[[300,300,1],[1250,220,1.3],[1650,400,.8]];
+function icon(i,a,b,p,t){x.save();x.translate(a,b);const c=SC[i];
+ if(i===0){rr(-95,-120,190,240,16,'#fbf3dd');[0,1,2,3,4,5].forEach(k=>{const w=[130,110,136,90,126,70][k]*cl(p*7-k);if(w>4)rr(-68,-86+k*32,w,14,7,k?'#8a7f6a':'#e8384a')})}
+ if(i===1)for(let k=0;k<13;k++){const h=(24+150*Math.abs(Math.sin(k*1.3+t*7)*Math.cos(k*.5)))*cl(p*8-k*.4);rr(-117+k*18,-h/2,11,Math.max(6,h),5,c)}
+ if(i===2){[[-26,-14,-.12],[22,14,.1]].forEach(([u,v,r],k)=>{const q=eo(cl(p*2.4-k*.7));if(q<=0)return;x.save();x.translate(u,v+60*(1-q));x.rotate(r);x.globalAlpha=q;rr(-92,-74,184,148,12,'#fff');rr(-80,-62,160,110,6,k?'#7cc8ff':'#1c2a5a');if(k){ci(40,-30,18,'#ffe05a');x.fillStyle='#4fae5a';x.beginPath();x.arc(0,96,80,Math.PI*1.22,Math.PI*1.78);x.fill()}else{ci(-36,-26,20,'#fff4c0');ci(30,12,30,'#4a8fe0')}x.restore()})}
+ if(i===3){for(let k=0;k<3;k++){const q=eo(cl(p*3-k*.6)),b=Math.sin(t*6+k*1.6)*16;x.globalAlpha=q;const X=-96+k*76;ci(X,50+b,25,c);rr(X+14,-72+b,11,124,5,c);rr(X+14,-74+b,42,22,8,c)}x.globalAlpha=1}
+ if(i===4){x.lineWidth=24;x.lineCap='round';x.strokeStyle='#343a4b';x.beginPath();x.arc(0,0,92,0,7);x.stroke();x.strokeStyle=c;x.beginPath();x.arc(0,0,92,-1.57,-1.57+6.283*io(p));x.stroke();T(Math.round(100*io(p))+'%',0,19,54,'#fff')}
+ x.restore()}
+function boy(a,b,s,t,up){x.save();x.translate(a,b);x.scale(s,s);rr(-62,-150,124,170,40,'#ff7a3d');rr(-40,10,32,90,14,'#2b3a6b');rr(8,10,32,90,14,'#2b3a6b');x.save();x.translate(0,-158);x.rotate(-.12*up);rr(-74,-128,148,140,58,'#f0b890');rr(-82,-146,164,58,30,'#4a2a18');const bl=(t%2.3)<.1?4:22;[-28,34].forEach(k=>rr(k-9+8*up,-74-12*up-bl/2+11,18,bl,9,'#1d1712'));rr(-14+8*up,-28-6*up,34,18,9,'#8a3028');x.restore();x.save();x.translate(52,-120);x.rotate(-2.4*up+.2);rr(-15,0,30,108,15,'#ff7a3d');ci(0,112,19,'#f0b890');x.restore();x.restore()}
+function sun(a,b,r,t){for(let i=0;i<12;i++){x.save();x.translate(a,b);x.rotate(i*Math.PI/6+t*.25);rr(r+20,-9,38+12*Math.sin(t*3+i),18,9,'#ffd34d');x.restore()}ci(a,b,r,'#ffd34d');ci(a-r*.2,b-r*.2,r*.7,'#ffe58a')}
+function cloud(a,b,s,c){[[0,0,60],[70,14,48],[-70,16,46],[30,-34,46]].forEach(([u,v,r])=>ci(a+u*s,b+v*s,r*s,c))}
+function land(t,sky,q=1){const g=x.createLinearGradient(0,0,0,860);g.addColorStop(0,sky[0]);g.addColorStop(1,sky[1]);x.fillStyle=g;x.fillRect(0,0,1920,1080);x.globalAlpha=q;CLD.forEach(([a,b,s],i)=>cloud(a+t*14*s,b,s,'#fff'));x.globalAlpha=1;x.fillStyle='#5cb85f';x.beginPath();x.ellipse(500,1130,1000,300,0,0,7);x.fill();x.fillStyle='#48a052';x.beginPath();x.ellipse(1500,1150,900,280,0,0,7);x.fill()}
+window.render=t=>{x.globalAlpha=1;
+ if(t<7){x.fillStyle='#12151c';x.fillRect(0,0,1920,1080);
+  const P='Make a short video: why is the sky blue?',n=Math.ceil(P.length*sg(t,.3,1.5));rr(200,130,1520,130,26,'#1f2430');T('>',262,216,64,'#ff7a3d');T(P.slice(0,n)+(t<1.7&&Math.floor(t*4)%2?'_':''),310,214,62,'#fff','left');
+  ST.forEach((s,i)=>{const a=130+i*342,p=sg(t,A0+i*D,A0+i*D+D*.92),on=p>0&&p<1,q=eo(sg(t,1.5+i*.08,1.9+i*.08));x.globalAlpha=q*(p>0?1:.35);x.save();x.translate(a+146,600);const k=on?1.05:1;x.scale(k,k);rr(-146,-230,292,460,26,'#1c212c');if(on){x.strokeStyle=SC[i];x.lineWidth=7;x.beginPath();x.roundRect(-146,-230,292,460,26);x.stroke()}icon(i,0,-46,p,t);T(s,0,160,40,p>0?'#fff':'#8b93a7');if(p>=1)T('✓',0,210,38,'#5ad0a0');x.restore();x.globalAlpha=1;if(i<4){x.globalAlpha=q;T('›',a+317,615,60,p>=1?SC[i]:'#3a4152');x.globalAlpha=1}});
+  rr(130,920,1660,22,11,'#1c212c');const pr=sg(t,A0,A0+5*D);if(pr>.01)rr(130,920,1660*pr,22,11,'#5ad0a0');
+  const z=sg(t,6.75,7);if(z>0){x.fillStyle='#fff';x.globalAlpha=z;x.fillRect(0,0,1920,1080);x.globalAlpha=1}return}
+ const u=t-7;
+ if(u<2.1){land(u,['#dfe6ec','#f2f4f6'],.0);x.globalAlpha=.9;CLD.forEach(([a,b,s])=>cloud(a+u*14*s,b,s,'#fff'));x.globalAlpha=1;boy(520,900,1.75,t,eo(sg(u,.2,.6)));
+  const q=eo(sg(u,.25,.6));x.save();x.translate(1290,440);x.scale(q,q);F(170);x.textAlign='center';x.fillStyle='#1c2a5a';x.fillText('WHY IS THE',0,-60);x.fillText('SKY BLUE?',0,110);x.restore()}
+ else if(u<5){const v=u-2.1;const g=x.createLinearGradient(0,0,1920,0);g.addColorStop(0,'#0d1530');g.addColorStop(.28,'#15224c');g.addColorStop(1,'#234a94');x.fillStyle=g;x.fillRect(0,0,1920,1080);sun(110,490,130,t);
+  AIR.forEach(([a,b,p])=>ci(a+Math.sin(t*2+p)*8,b+Math.cos(t*2+p)*8,9,'rgba(255,255,255,.55)'));
+  const L=eo(sg(v,.05,.6));x.fillStyle='#fff';x.fillRect(280,478,280*L,24);
+  [['#ff4a4a',-60],['#ffb43a',-24],['#5ad06a',12]].forEach(([c,o])=>{const k=sg(v,.55,1.3);if(k<=0)return;x.strokeStyle=c;x.lineWidth=20;x.lineCap='round';x.beginPath();x.moveTo(565,490+o*.15);x.lineTo(565+1500*k,490+o*.15+o*1.5*k);x.stroke()});
+  x.lineWidth=13;AIR.slice(0,34).forEach(([a,b,p],i)=>{const s0=.6+(a-560)/1000*.9;const k=v-s0;if(k<=0)return;const e=(k*1.15+i*.13)%1;for(let j=0;j<2;j++){const an=p+j*2.6+i,r0=20+190*e;x.globalAlpha=(1-e)*.95;x.strokeStyle='#4aa8ff';x.beginPath();x.moveTo(a+Math.cos(an)*r0,b+Math.sin(an)*r0);x.lineTo(a+Math.cos(an)*(r0+46),b+Math.sin(an)*(r0+46));x.stroke()}x.globalAlpha=1});
+  cap('AIR BOUNCES BLUE LIGHT THE MOST',sg(v,.7,1.0))}
+ else{const v=u-5,k=io(sg(v,0,.8));land(u,['#dfe6ec','#f2f4f6'],0);x.save();x.beginPath();x.arc(1560,230,2300*k,0,7);x.clip();land(u,['#1f86ea','#a9dcff']);x.restore();sun(1560,230,105,t);boy(520,900,1.75,t,1);
+  const bn=eo(sg(v,.5,.9));if(bn>0){x.save();x.translate(1290,600);x.scale(bn,bn);F(140);x.textAlign='center';x.lineJoin='round';x.lineWidth=30;x.strokeStyle='#0d3a7a';x.strokeText('BLUE FROM',0,-40);x.strokeText('EVERY SIDE!',0,110);x.fillStyle='#fff';x.fillText('BLUE FROM',0,-40);x.fillText('EVERY SIDE!',0,110);x.restore()}}
+ const w=1-sg(t,7,7.2);if(w>0){x.globalAlpha=w;x.fillStyle='#fff';x.fillRect(0,0,1920,1080);x.globalAlpha=1}};
+(async()=>{document.fonts.add(await new FontFace('VL','url(vazirmatn-latin-900-normal.woff2)').load());render(0);window.READY=true})();</script>

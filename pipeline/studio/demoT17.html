@@ -1,0 +1,40 @@
+<!doctype html><meta charset=utf-8><style>html,body{margin:0;overflow:hidden}</style><canvas id=c width=1920 height=1080></canvas><script>
+// Simulation of a browser editor (own generic UI) on our own footage: captions, picture in picture, transition. Pure function of t.
+const x=document.getElementById('c').getContext('2d'),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sg=(t,a,b)=>cl((t-a)/(b-a)),eo=k=>1-Math.pow(1-k,3),io=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,mix=(a,b,k)=>a+(b-a)*k;
+const F=s=>x.font=s+'px VL',rr=(a,b,w,h,r,c)=>{x.fillStyle=c;x.beginPath();x.roundRect(a,b,w,h,r);x.fill()},T=(s,a,b,z,c,al='left')=>{F(z);x.textAlign=al;x.fillStyle=c;x.fillText(s,a,b)};
+const IM={},SRC={host:240,s13:36,s12:60};window.DUR=14.5;
+const fr=(k,t,fps=30)=>{const n=SRC[k];let i=Math.floor(t*fps)%(n*2-2);if(k==='host')i=i>=n?n*2-2-i:i;else i=Math.floor(t*12)%n;return IM[k][i]};
+const VX=60,VY=130,VW=1180,VH=664,RX=1280,RW=580;
+const W=[['ADD CAPTIONS',.7,2.6,'01'],['SHOW THE COFFEE',4.9,6.6,'02'],['PRETTY TRANSITION',9.0,10.6,'03']];
+const star=(a,b,r,c,ro=0)=>{x.save();x.translate(a,b);x.rotate(ro);x.fillStyle=c;x.beginPath();for(let i=0;i<8;i++){const q=i%2?r*.32:r;x.lineTo(Math.cos(i*.7854)*q,Math.sin(i*.7854)*q)}x.fill();x.restore()};
+function burst(t,s,a,b){const k=sg(t,s,s+.9);if(k<=0||k>=1)return;for(let i=0;i<16;i++){const an=i*.393+s,d=(60+230*((i*37%17)/17+.35))*eo(k);x.globalAlpha=1-k;star(a+Math.cos(an)*d,b+Math.sin(an)*d*.7,26*(1-k*.5),['#ffe85a','#ff9ed8','#c78bff','#ffffff'][i%4],k*3+i)}x.globalAlpha=1}
+const CAP=[['WELCOME TO',0,1.1],['OUR STUDIO',1.1,2.3],['FIRST WE NEED',2.3,3.7],['HOT COFFEE',3.7,6],['THEN WE WALK',6,8.4],['ON OUR STREET',8.4,99]];
+window.render=t=>{x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.fillStyle='#16121f';x.fillRect(0,0,1920,1080);x.setTransform(.93,0,0,.93,67.2,70);
+ ['#ff6a5a','#ffc84a','#5ad07a'].forEach((c,i)=>{x.fillStyle=c;x.beginPath();x.arc(84+i*40,72,12,0,7);x.fill()});rr(220,46,1020,52,26,'#241d33');T('my video',250,82,28,'#9d92b5');rr(1660,42,200,60,18,t>13.2?'#5ad07a':'#c78bff');T(t>13.2?'✓ MP4':'EXPORT',1760,84,32,'#1c1428','center');
+ // preview
+ x.save();x.beginPath();x.roundRect(VX,VY,VW,VH,20);x.clip();
+ const tr=io(sg(t,11.5,12.4)),A=()=>x.drawImage(fr('host',t),VX,VY,VW,VH),B=()=>x.drawImage(fr('s12',t),VX,VY,VW,VH);
+ A();
+ if(tr>0){x.save();x.beginPath();const n=9;for(let i=0;i<n;i++){const k=cl(tr*1.9-i*.1),h=VH/n+1;x.rect(VX+(i%2?VW*(1-k):0),VY+i*VH/n,VW*k,h)}x.clip();B();x.restore();if(tr<1)for(let i=0;i<9;i++){const k=cl(tr*1.9-i*.1);if(k>0&&k<1){x.fillStyle='#ffe85a';x.fillRect(VX+(i%2?VW*(1-k):VW*k)-6,VY+i*VH/9,12,VH/9+1)}}}
+ // picture in picture
+ const p=eo(sg(t,7,7.6))*(1-sg(t,11.2,11.5));if(p>0){const w=430*p,h=242*p,cx=VX+VW-250,cy=VY+165;x.save();x.shadowColor='#000b';x.shadowBlur=30;rr(cx-w/2-9,cy-h/2-9,w+18,h+18,22,'#ffe85a');x.restore();x.save();x.beginPath();x.roundRect(cx-w/2,cy-h/2,w,h,14);x.clip();x.drawImage(fr('s13',t),cx-w/2,cy-h/2,w,h);x.restore()}
+ // captions
+ if(t>3){const u=t-3,c=CAP.find(c=>u>=c[1]&&u<c[2])||CAP[0],k=eo(cl((u-c[1])*7));x.save();x.translate(VX+VW/2,VY+VH-56);x.scale(.75+.25*k,.75+.25*k);F(92);x.textAlign='center';x.lineJoin='round';x.lineWidth=26;x.strokeStyle='#1c1428';x.strokeText(c[0],0,0);x.fillStyle='#ffe85a';x.fillText(c[0],0,0);x.restore()}
+ x.restore();
+ // wishes
+ T('THREE WISHES',RX,176,48,'#ff9ed8');
+ W.forEach(([s,a,d,n],i)=>{const y=214+i*196,on=t>=a,ok=t>=d+.4,act=on&&!ok,q=eo(sg(t,a-.1,a+.25));x.globalAlpha=on?1:.32;rr(RX,y,RW,172,24,'#241d33');if(act){x.strokeStyle='#c78bff';x.lineWidth=6;x.beginPath();x.roundRect(RX,y,RW,172,24);x.stroke()}
+  star(RX+62,y+86,on?40+4*Math.sin(t*6):34,ok?'#ffe85a':'#6b5d88',on?t:0);const m=Math.ceil(s.length*sg(t,a+.1,a+1));T(on?s.slice(0,m):'. . .',RX+124,y+76,42,'#fff');if(on&&t>a+1.1)T(ok?'✓ Granted':'Magic'+'.'.repeat(1+Math.floor(t*5)%3),RX+124,y+132,36,ok?'#5ad07a':'#9d92b5');x.globalAlpha=1});
+ // timeline
+ rr(60,820,1800,220,20,'#241d33');const X0=210,XW=1620,cut=X0+XW*.68,L=['TEXT','PIP','VIDEO'];L.forEach((l,i)=>T(l,84,872+i*62+(i===2?12:0),26,'#9d92b5'));
+ const lay=(im,a,w,y,h,c)=>{x.save();x.beginPath();x.roundRect(a,y,w,h,10);x.clip();x.fillStyle=c;x.fillRect(a,y,w,h);const tw=h*16/9;for(let b=a;b<a+w;b+=tw)x.drawImage(im,b,y,tw,h);x.restore()};
+ lay(IM.host[20],X0,cut-X0-4,958,66,'#444');lay(IM.s12[10],cut+4,X0+XW-cut-4,958,66,'#444');
+ const kc=sg(t,2.7,3.5);for(let i=0;i<12;i++){const k=eo(cl(kc*3-i*.16));if(k>0){x.globalAlpha=k;rr(X0+i*135,842+(1-k)*-30,125,44,10,'#ffe85a');T(['Aa','Bb'][i%2],X0+i*135+62,874,26,'#1c1428','center');x.globalAlpha=1}}
+ const kp=eo(sg(t,6.7,7.2));if(kp>0){x.globalAlpha=kp;lay(IM.s13[8],X0+XW*.34,XW*.28*kp,898,48,'#c78bff');x.globalAlpha=1}
+ const kt=eo(sg(t,10.7,11.1));if(kt>0){x.save();x.translate(cut,991);x.rotate(.785);x.scale(kt,kt);rr(-27,-27,54,54,8,'#ff5fa2');x.restore();T('⇆',cut,1003,34*kt+1,'#fff','center')}
+ const ph=t<11?X0+XW*(.08+.05*(t/11)+(t>7?.3*io(sg(t,7,7.4)):0)):X0+XW*mix(.63,.75,sg(t,11,14.5));x.fillStyle='#fff';x.fillRect(ph-3,832,6,200);
+ burst(t,2.6,VX+VW/2,VY+VH-90);burst(t,6.9,VX+VW-250,VY+165);burst(t,10.7,cut,960);
+ // wand
+ const P=[[0,1150,560],[1.9,1150,560],[2.5,VX+VW/2+60,VY+VH-60],[3.2,1200,620],[6.2,1200,620],[6.8,VX+VW-220,VY+190],[7.5,1200,560],[10,1200,560],[10.6,cut+30,960],[11.3,1230,700],[15,1230,700]];let i=0;while(i<P.length-2&&t>P[i+1][0])i++;const k=io(sg(t,P[i][0],P[i+1][0])),wx=mix(P[i][1],P[i+1][1],k),wy=mix(P[i][2],P[i+1][2],k);x.save();x.translate(wx,wy);x.rotate(-.6+.15*Math.sin(t*5));rr(-8,18,16,150,8,'#fff');x.restore();star(wx,wy,42,'#ffe85a',t*1.5);
+ const f=eo(sg(t,13.2,13.6));if(f>0){x.save();x.translate(VX+VW/2,VY+130);x.scale(f,f);rr(-260,-62,520,120,24,'#5ad07a');T('VIDEO READY!',0,22,68,'#12301c','center');x.restore()}};
+(async()=>{document.fonts.add(await new FontFace('VL','url(vazirmatn-latin-900-normal.woff2)').load());for(const k in SRC)IM[k]=await Promise.all(Array.from({length:SRC[k]},async(_,i)=>{const m=new Image();m.src=`q/${k}/${String(i+1).padStart(3,'0')}.jpg`;await m.decode();return createImageBitmap(m)}));render(0);window.READY=true})();</script>

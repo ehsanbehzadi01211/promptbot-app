@@ -1,0 +1,1 @@
+f=studio_ai_ep$1_16x9.mp4; ffprobe -v error -show_entries stream=codec_name,nb_frames -show_entries format=duration,size -of csv=p=0 $f; grep -h PAGEERR r$1*.log; ffmpeg -hide_banner -i $f -vn -af ebur128=peak=true -f null - 2>&1 | grep -E "I:  |Peak:"|tail -2; ffmpeg -v error -y -i $f -vf "fps=1/4,scale=384:-1,tile=6x6" -frames:v 1 sheet$1.jpg
