@@ -1,4 +1,1 @@
-gtts/et23_dialog.wav
-gtts/et24_dialog.wav
-gtts/et25_dialog.wav
-gtts/et26_dialog.wav
+gtts/erec4_dialog.wav
