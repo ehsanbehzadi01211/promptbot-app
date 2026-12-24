@@ -1,17 +1,5 @@
 [
  {
-  "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-  "summary": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read more",
-  "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-  "source": "Eurogamer",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-23T09:37:00+00:00",
-  "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "id": "f651f787df50abb2"
- },
- {
   "title": "Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027",
   "summary": "Not so hollow. Developer Team Cherry has just announced a second DLC for its popular Metroidvania action game, Hollow Knight: Silksong . It's named Steelslayer, and all we have so far is the below teaser trailer: Read the full article on pushsquare.com",
   "url": "https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027",
@@ -154,5 +142,53 @@
   "time": "2026-12-24T10:00:50+00:00",
   "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
   "id": "72a924601fd70aaf"
+ },
+ {
+  "title": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
+  "summary": "Modern Bore-fare? Last year’s Call of Duty: Black Ops 7 was a bit of a disaster for Activision, but the franchise remains eternally popular, so plenty of hopes were pinned on this year’s Modern Warfare 4 . But despite positive reviews , the publisher has yet to comment about the latest game’s performance. That’s despite it being pulled from Xbox Game Pass after a disastrous experiment from…",
+  "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+  "source": "Push Square",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-24T13:30:00+00:00",
+  "image": "https://images.pushsquare.com/a9625d8f8f3f5/large.jpg",
+  "id": "98cef95824cb5c08"
+ },
+ {
+  "title": "This free Windows gaming launcher brings Xbox-style Quick Resume to PC handhelds, and it's just getting started",
+  "summary": "This free Windows gaming launcher brings Xbox-style Quick Resume to PC handhelds, and it's just getting started Windows Central",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVi1uZUpybGxyRjBrQURZRldBOTdhV0ZQRjhzOWpxREFoaXA0MERRaUljMmhwS3JOWHRNRlF6Y2NCMEMwbG9BRXNPa0h3TjVaTTVRNkstUG40d2NlZUVrYkVaTktPUndDUzc5WDFUc1ZlTTdaMlVwRVRia3ZNX2k0R0ZSN0FRTkpteUtuRnpHMjkyeVM0NGJPdFZOSEFXSHFrLUE1RXRUOFBrTVZ2aG1Na2kteW1NVmwtb3FDMnNvcnR6cXVHTUtmN0JuaHJUQ1gxS19BNHNyX1lvM0M3LUZ0d3hxbC1KM0l2MGpXa0dn?oc=5",
+  "source": "Windows Central",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T14:24:09+00:00",
+  "image": "",
+  "id": "4090cfc46ac0fbcb"
+ },
+ {
+  "title": "Where to find the 1010 Murals in GTA 6 to get a unique Grotti Cheetah and free garage",
+  "summary": "Where to find the 1010 Murals in GTA 6 to get a unique Grotti Cheetah and free garage GamesRadar+",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acFBPYWVFc0lBQ2s3TWY1RjFCT04yaGVWVlc2QzBpRnVUNDV5VnBrOF9wLWxocFJfZUR3VVBRbno2VHd4N0lUVTZiOGYtOGJaS0pkeUdYZXhwdFNkUFgwNXNabU1hZ1hTTFptRU5PV3NTdUhiR0gw?oc=5",
+  "source": "GamesRadar+",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T12:37:14+00:00",
+  "image": "",
+  "id": "a7f39e0c058bfd51"
+ },
+ {
+  "title": "KOTOR Remake won't be on Xbox Game Pass on day one after all",
+  "summary": "KOTOR Remake won't be on Xbox Game Pass on day one after all Windows Central",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW0zQWxMbU9JQWFXbWJKb2ppRTFfVW5QU1I3Qk54Sms1eVNCRFpwWW5MQk9FdWV5QU4teEgwWjI5aHNBdHFNOEtlTUNZajZYaFlWUjNncEk3UUtuOGNXMUZ1RzNnaXlYZUx6ZzUxYUxENjVtNkFGMHFGZDJseVNydUJSWHEzWDlXVlR5UWFURkhlbnJQLUFGVVM4NnROMlZELXc2X1RyVWc4bG5FVlVIeUdn?oc=5",
+  "source": "Windows Central",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T14:00:00+00:00",
+  "image": "",
+  "id": "05543dd2cdf3fae9"
  }
 ]
