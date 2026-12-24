@@ -1,0 +1,10 @@
+[0.00-2.96] The hare was the fastest in the forest.
+   The(0.96) hare(0.99) was(1.00) the(1.00) fastest(1.00) in(1.00) the(1.00) forest.(1.00)
+[3.30-6.02] The tortoise was not.
+   The(1.00) tortoise(1.00) was(1.00) not.(1.00)
+[6.96-10.10] Halfway through the race, the hare took a nap.
+   Halfway(0.99) through(1.00) the(1.00) race,(1.00) the(1.00) hare(1.00) took(1.00) a(1.00) nap.(1.00)
+[11.00-12.66] The tortoise did not.
+   The(1.00) tortoise(1.00) did(1.00) not.(1.00)
+[13.70-18.22] And that is why you never sleep before the finish line.
+   And(1.00) that(1.00) is(1.00) why(1.00) you(1.00) never(1.00) sleep(1.00) before(1.00) the(1.00) finish(1.00) line.(1.00)
