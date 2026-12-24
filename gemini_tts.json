@@ -1683,5 +1683,326 @@
     "style": "Speak in Persian (Farsi), natural Tehrani accent. Energetic, warm TV talk show host, upbeat. Read each paragraph as a separate take, with a clear one-second silent pause between paragraphs"
    }
   ]
+ },
+ {
+  "name": "et15_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Achar is a friendly warm handyman, practical, jokes a lot, down to earth. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Achar",
+    "voice": "Achird"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز پونزدهمه و یه کیف پر از ابزار داریم!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز هر چیزی رو تعمیر می‌کنه، حتی ویدیو. لطفاً تشویق کنید؛ آچار!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "سلام کلاد جان! اون در استودیو صدا می‌داد، سر راه روغن‌کاریش کردم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "دستت درد نکنه! توی کیفت چی داری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "من نماینده‌ی هِرک اِدیت کیت‌ام؛ جعبه‌ابزار تدوین نِیت هِرک، یه یوتیوبر. ویدیوی حرف زدنت رو می‌گیرم و با کلاد کد تدوینش می‌کنم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چند تا ابزار داری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "پونزده تا اسکیل، از بریدن سکوت تا ساختن ریلز. به‌علاوه‌ی چهارصد و شش تا کارت گرافیکی آماده که متنش رو خودت عوض می‌کنی.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "قیچی هم سکوت‌ها رو می‌برید. تو چی اضافه داری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "من یاد می‌گیرم! هر ایرادی که از تدوین بگیری، تبدیل به یه قانون می‌شه. دفعه‌ی بعد، همون اشتباه تکرار نمی‌شه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه شاگرد خوبی! یه نمونه نشون بده.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "سه تا ایراد می‌گیریم. ببین چطور ویدیو درست می‌شه و قانونش توی دفترچه نوشته می‌شه. مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یعنی هر چی بیشتر غر بزنم، بهتر می‌شه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "دقیقاً! بهترین ابزار من، غر زدن توئه!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "هزینه‌ت چقدره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "خود جعبه رایگان و متن‌بازه، با لایسنس اِم‌آی‌تی. برای تبدیل حرف به متن می‌تونی از ویسپر استفاده کنی که رایگانه، یا سرویس پولی بگیری.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "و نصبش؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Achar",
+    "text": "نود بیست و دو، گیت، کروم و اف‌اف‌ام‌پگ لازمه. دستورها توی توضیحات ویدیوئه. یه نمونه‌ی آماده هم داره که بدون هیچ کلیدی اجرا می‌شه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. friendly warm handyman, practical, jokes a lot, down to earth"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی آچار! دوستان، فردا یه مهمون داریم که با یه جمله، یه ویدیوی کامل تحویل می‌ده! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "et16_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Action is a theatrical bossy movie director, dramatic and funny, big energy. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Action",
+    "voice": "Rasalgethi"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز شونزدهمه. دوربین آماده؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز یه گروه فیلم‌سازی کامله، توی یه نفر! لطفاً تشویق کنید؛ اکشن!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "کات! این ورود رو دوباره می‌گیریم! شوخی کردم. سلام به همه!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "ترسوندیم! خودت رو معرفی کن، آقای کارگردان.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "من نماینده‌ی ایجنت ویدیو تولکیت‌ام؛ قبلاً اسمم کلاد کد ویدیو تولکیت بود. تو می‌گی چه ویدیویی می‌خوای، من از متن تا رندر رو انجام می‌دم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "یعنی خودش صدا و تصویر هم می‌سازه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "بله! متن، صدای گوینده، عکس، موسیقی و تدوین. همه‌شون با مدل‌های متن‌بازی که روی حساب ابری خودت اجرا می‌شن.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "به درد چه ویدیوهایی می‌خوره؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "معرفی محصول، آموزش، گزارش کار تیم و ویدیوی توضیحی کوتاه. برای هر کدوم یه قالب آماده دارم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "امتحانت کنیم؟ یه سؤال ساده: چرا آسمون آبیه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "عالیه! پنج مرحله رو ببین، بعد خود فیلم پخش می‌شه. مانیتور رو ببینید! اکشن!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "توی چند ثانیه فهمیدم چرا آبیه! خرجش چقدر می‌شه؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "خودم رایگانم. سازنده‌ش می‌گه یه ویدیوی نود ثانیه‌ای، حدود سی و سه سنت هزینه‌ی ابری داشته. سرویس مودال هم ماهی سی دلار اعتبار رایگان می‌ده.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "کار باهاش سخته؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "دو تا دستور! اول ستاپ، بعد ویدیو. بقیه‌ش رو خودم قدم به قدم می‌پرسم.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چی باید نصب داشته باشیم؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Action",
+    "text": "نود بیست و دو و کلاد کد. لینک و دستورها توی توضیحات ویدیوئه. لایسنسم هم اِم‌آی‌تیه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. theatrical bossy movie director, dramatic and funny, big energy"
+   },
+   {
+    "speaker": "Claude",
+    "text": "کات! عالی بود! دوستان، فردا یه مهمون جادویی با چوب جادوش میاد! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
+ },
+ {
+  "name": "et17_dialog",
+  "no_fallback": true,
+  "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. A lively two-person TV talk show. Claude is an energetic, warm host. Pari is a sweet playful magical fairy, sparkling and kind, light giggle. Short clear pause between turns.",
+  "speakers": [
+   {
+    "speaker": "Claude",
+    "voice": "Puck"
+   },
+   {
+    "speaker": "Pari",
+    "voice": "Despina"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Claude",
+    "text": "سلام، سلام! به استودیو ای‌آی خوش اومدید! امروز روز هفدهمه و یه کم جادو لازم داریم!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون امروز با چوب جادوش تدوین می‌کنه. لطفاً تشویق کنید؛ پری!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "سلام کلاد! سلام دوستای قشنگم! یه آرزوی ویدیویی بکنید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "آرزو می‌کنم خودت رو معرفی کنی!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "برآورده شد! من نماینده‌ی پی‌ریل‌ام؛ یه برنامه‌ی تدوین متن‌باز با هوش مصنوعی، مخصوص ویدیوهایی که یکی جلوی دوربین حرف می‌زنه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مهمون‌های قبلی توی ترمینال کار می‌کردن. تو هم همین‌طوری؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "نه! من یه برنامه‌ی واقعی‌ام با پنجره و دکمه و تایم‌لاین. می‌تونی خودت با دست تدوین کنی، یا به هوش مصنوعی بگی انجام بده.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چه کارهایی بلدی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "زیرنویس، بریدن از روی متن، تصویر در تصویر و بیست و چهار تا افکت جابه‌جایی تازه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چوب جادوت رو تکون بده ببینیم!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "سه تا آرزو! زیرنویس، تصویر در تصویر و یه جابه‌جایی قشنگ. مانیتور رو ببینید!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "وای، چه تمیز! اگه بخوام بقیه‌ش رو توی پریمیر ادامه بدم چی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "می‌شه! خروجی می‌تونه ویدیوی آماده باشه، یا تایم‌لاین برای پریمیر و داوینچی. داوین خوشحال می‌شه!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "رایگانی؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "نسخه‌ی متن‌بازم رایگانه، با لایسنس اِی‌جی‌پی‌اِل. تدوین دستی روی سیستم خودت کار می‌کنه، ولی بخش هوش مصنوعی سرویس جدا می‌خواد. نسخه‌ی آنلاین هم بخش پولی داره.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "چطور نصبت کنیم؟",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   },
+   {
+    "speaker": "Pari",
+    "text": "برای ویندوز و مک برنامه‌ی آماده داره و کلاد کد خودت رو بهش وصل می‌کنی. لینک توی توضیحات ویدیوئه.",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. sweet playful magical fairy, sparkling and kind, light giggle"
+   },
+   {
+    "speaker": "Claude",
+    "text": "مرسی پری! دوستان، فردا نوبت یه قصه‌گوی خوش‌صداست! استودیو ای‌آی رو دنبال کنید. فعلاً خداحافظ!",
+    "style": "Speak in Persian (Farsi), natural Tehrani accent, TV talk show. Energetic, warm TV host"
+   }
+  ]
  }
 ]
