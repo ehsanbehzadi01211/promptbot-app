@@ -1,0 +1,147 @@
+{
+ "rec4": {
+  "guest": null,
+  "L": [
+   [
+    "claude",
+    "سلام، سلام! به استودیو ای‌آی خوش اومدید!",
+    "Hello, hello! Welcome to Studio AI!"
+   ],
+   [
+    "claude",
+    "امروز مرور هفته‌ی چهارمه، و پایان این سفر!",
+    "Today we look back at week four, and the end of this journey!"
+   ],
+   [
+    "claude",
+    "این هفته هفت تا مهمون داشتیم؛ از معلم تا کارآگاه.",
+    "This week we had seven guests, from a teacher to a detective."
+   ],
+   [
+    "claude",
+    "بزن بریم!",
+    "Let's go!"
+   ],
+   [
+    "claude",
+    "فهیم، روز بیستم؛ معلمی که هر موضوعی رو با نقاشی توضیح می‌ده.",
+    "Fahim, day twenty: the teacher who explains any topic with drawings."
+   ],
+   [
+    "claude",
+    "قُپی، روز بیست و یکم؛ با یه دستور کوتاه، پُز پروژه‌ت رو می‌ده.",
+    "Ghopi, day twenty-one: one short command, and he brags about your project."
+   ],
+   [
+    "claude",
+    "نما، روز بیست و دوم؛ از صفحه‌ی سایتت، تیزر سینمایی می‌سازه.",
+    "Nama, day twenty-two: she turns your web page into a cinematic promo."
+   ],
+   [
+    "claude",
+    "رنگین، روز بیست و سوم؛ یه شخصیت رو از نقاشی می‌بره توی بازی و فیلم.",
+    "Rangin, day twenty-three: she takes one character from a drawing into games and films."
+   ],
+   [
+    "claude",
+    "ملودی، روز بیست و چهارم؛ اول آهنگ می‌سازه، بعد فیلم.",
+    "Melody, day twenty-four: first the music, then the film."
+   ],
+   [
+    "claude",
+    "دوقلو، روز بیست و پنجم؛ از یه الگو، ده‌ها نسخه درمیاره.",
+    "Dogholu, day twenty-five: from one template, dozens of versions."
+   ],
+   [
+    "claude",
+    "و سِمِج، روز بیست و ششم؛ این قدر می‌پرسه تا فیلم‌نامه‌ت کامل بشه.",
+    "And Semej, day twenty-six: she keeps asking until your script is complete."
+   ],
+   [
+    "claude",
+    "خب، کدوم به درد تو می‌خوره؟",
+    "So, which one is right for you?"
+   ],
+   [
+    "claude",
+    "برای ویدیوی آموزشی انگلیسی، فهیم.",
+    "For English explainer videos: Fahim."
+   ],
+   [
+    "claude",
+    "برای معرفی سریع پروژه، قُپی.",
+    "For a quick project launch: Ghopi."
+   ],
+   [
+    "claude",
+    "برای تیزر سایت و برنامه، نما.",
+    "For a website or app promo: Nama."
+   ],
+   [
+    "claude",
+    "برای ساختن بازی و شخصیت، رنگین.",
+    "For games and characters: Rangin."
+   ],
+   [
+    "claude",
+    "اگه آهنگ و ریتم برات مهمه، ملودی.",
+    "If music and rhythm matter to you: Melody."
+   ],
+   [
+    "claude",
+    "برای تبلیغ در چند نسخه، دوقلو.",
+    "For ads in many versions: Dogholu."
+   ],
+   [
+    "claude",
+    "و اگه نمی‌دونی از کجا شروع کنی، سِمِج!",
+    "And if you don't know where to start: Semej!"
+   ],
+   [
+    "claude",
+    "مثل همیشه، قبل از کار تجاری، هزینه و لایسنس هر کدوم رو چک کنید.",
+    "As always, check each tool's cost and license before commercial work."
+   ],
+   [
+    "claude",
+    "بیست و شش روز، بیست و شش ابزار، و یه عالمه خنده! همه‌ی قسمت‌ها توی لیست پخش کانال هستن.",
+    "Twenty-six days, twenty-six tools, and a whole lot of laughs! Every episode is in the channel's playlist."
+   ],
+   [
+    "claude",
+    "حالا نوبت شماست! توی کامنت‌ها بنویسید با کدوم ابزار شروع می‌کنید.",
+    "Now it's your turn! Tell us in the comments which tool you'll start with."
+   ],
+   [
+    "claude",
+    "من کلادم، و این استودیو ای‌آی بود. ممنون که کنار ما بودید. خداحافظ!",
+    "I'm Claude, and this was Studio AI. Thank you for being with us. Goodbye!"
+   ]
+  ],
+  "secs": [
+   "hi",
+   "hi",
+   "pan",
+   "pan",
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   "ask",
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "lic",
+   "next",
+   "out",
+   "out"
+  ]
+ }
+}

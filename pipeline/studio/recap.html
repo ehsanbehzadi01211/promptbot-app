@@ -85,6 +85,10 @@ const doorLight = new THREE.PointLight('#ffe6a8', 0, 6); doorLight.position.set(
 const host = makeChar(CAST.claude); host.scale.setScalar(1.1); S.add(host);
 function KEYS_N() { return (EP.keys || [1, 2, 3, 4, 5, 6]).length; }
 const KEYS = EP.keys || ['hyperframes','remotion','htmlvideo','manim','lemo','onetake'], NK = KEYS_N(), PX = i => NK === 7 ? (i - 3) * .98 + .72 : (i - 2.5) * 1.12 + .55; const panel = KEYS.map((k, i) => { const c = makeChar(CAST[k]); c.scale.setScalar(.98); c.position.set(PX(i), 0, -.7); c.rotation.y = -.05 * (i - 2.5); S.add(c); return c; });
+// finale: every guest of the series on two raised rows
+const FAM = (EP.fam || []).map((k, i, A) => { const n1 = Math.ceil(A.length / 2), r = i < n1 ? 0 : 1, m = r ? A.length - n1 : n1, j = r ? i - n1 : i; const c = makeChar(CAST[k]); c.scale.setScalar(.92); c.position.set((j - (m - 1) / 2) * .93, r ? 1.7 : .85, r ? -2.35 : -1.6); c.visible = false; S.add(c); return c; });
+const STEPS = EP.fam ? [[.85, -1.6], [1.7, -2.35]].map(([h, z]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(10, h, .8), new THREE.MeshStandardMaterial({ color: '#3a4468', roughness: .7 })); m.position.set(0, h / 2, z); m.receiveShadow = m.castShadow = true; m.visible = false; S.add(m); return m; }) : [];
+const FL = EP.fam ? new THREE.PointLight('#fff2dc', 0, 16) : null; if (FL) { FL.position.set(0, 5, 4.5); S.add(FL); }
 const TOOLS = EP.tools || [['HyperFrames'],['Remotion'],['html-video'],['Manim Skill'],['Lemo-Opuscar'],['onetake']];
 const PICK = EP.pick || { p1: 'NEW TO THIS? <b>HyperFrames</b>', p2: 'KNOW REACT? <b>Remotion</b>', p4: 'MATH &amp; SCIENCE? <b>Manim</b>', p5: 'CINEMATIC? <b>Lemo</b>', p6: 'PROMO FILM? <b>onetake</b>' };
 host.position.set(-3.55, 0, .7); host.rotation.y = .3;
@@ -98,18 +102,18 @@ const SHOT = VERT ? {
   door: [V(2.8, 1.8, 7.5), V(3.5, 1.3, -1)], mon: [V(0, 2.45, 1.4), V(0, 2.45, -3)] } : {
   wide: [V(0, 2.2, 10.8), V(0, 1.75, 0)], host: [V(-.75, 2.05, 4.6), V(-1.15, 1.8, 0)], guest: [V(.75, 2.05, 4.6), V(GX, 1.8, 0)], two: [V(0, 1.95, 7.4), V(0, 1.6, 0)],
   door: [V(1.6, 1.7, 7), V(3.6, 1.35, -1)], mon: [V(0, 2.45, 1.9), V(0, 2.45, -3)] };
-SHOT.pw = [V(-.55, 2.3, 10.2), V(-.55, 2.05, 0)]; SHOT.hs = [V(-1.7, 2.0, 5.0), V(-3.75, 1.72, .7)]; SHOT.pan = [V(.5, 1.95, 7.4), V(.5, 1.75, -.7)];
+SHOT.pw = [V(-.55, 2.3, 10.2), V(-.55, 2.05, 0)]; SHOT.hs = [V(-1.7, 2.0, 5.0), V(-3.75, 1.72, .7)]; SHOT.fam = [V(-.2, 3.0, 10.6), V(-.2, 2.05, -1)]; SHOT.pan = [V(.5, 1.95, 7.4), V(.5, 1.75, -.7)];
 for (let i = 0; i < NK; i++) SHOT['c' + i] = [V(PX(i) + .35, 1.85, 2.75), V(PX(i), 1.62, -.7)];
 const shots = [{ t: 0, s: 'pw' }]; const CLOSE = 1.75;
-EP.secs.forEach(x => { const k = x.k, t = x.t - .2; if (k === 'hi') { shots.push({ t: x.t - .1, s: 'hs' }); } else if (k === 'pan') shots.push({ t, s: 'pan' }); else if (typeof k === 'number') shots.push({ t, s: 'c' + (k - 1) }); else if (/^p\d/.test(k)) shots.push({ t, s: 'c' + (+k[1] - 1) }); else if (k === 'lic') shots.push({ t, s: 'pw' }); else shots.push({ t, s: k === 'next' ? 'pw' : 'hs' }); });
-shots.push({ t: T.outro - .1, s: 'pw' }); shots.sort((a, b) => a.t - b.t);
+EP.secs.forEach(x => { const k = x.k, t = x.t - .2; if (k === 'hi') { shots.push({ t: x.t - .1, s: 'hs' }); } else if (k === 'pan') shots.push({ t, s: 'pan' }); else if (typeof k === 'number') shots.push({ t, s: 'c' + (k - 1) }); else if (/^p\d/.test(k)) shots.push({ t, s: 'c' + (+k[1] - 1) }); else if (k === 'lic') shots.push({ t, s: 'pw' }); else shots.push({ t, s: k === 'next' ? (EP.fam ? 'fam' : 'pw') : 'hs' }); });
+shots.push({ t: T.outro - .1, s: EP.fam ? 'fam' : 'pw' }); shots.sort((a, b) => a.t - b.t);
 function camAt(t) { let i = 0; for (let k = 0; k < shots.length; k++) if (t >= shots[k].t) i = k; const a = shots[Math.max(0, i - 1)], b = shots[i];
   const k = ease(seg(t, b.t, b.t + .55)), A = SHOT[a.s], B = SHOT[b.s];
   const p = A[0].clone().lerp(B[0], k), q = A[1].clone().lerp(B[1], k); const drift = Math.sin(t * .4) * .06; p.x += drift; p.y += Math.sin(t * .3) * .03; return [p, q]; }
 function envAt(l, t) { const i = Math.floor((t - l.start) * 30); return (i >= 0 && i < l.env.length) ? l.env[i] : 0; }
 // UI elements
 const dayEl = document.getElementById('day'), lower = document.getElementById('lower'), lnm = document.getElementById('lnm'), lrl = document.getElementById('lrl'), sub = document.getElementById('sub'), card = document.getElementById('card'), demo = document.getElementById('demo');
-dayEl.textContent = EP.dayLabel; document.getElementById('dlab').textContent = EP.demoLabel || 'نمایش واقعی · ساخته‌شده با HyperFrames';
+dayEl.textContent = EP.dayLabel; if (EP.demoLabel) document.getElementById('dlab').style.display = 'block'; document.getElementById('dlab').textContent = EP.demoLabel || 'نمایش واقعی · ساخته‌شده با HyperFrames';
 if (VERT) { demo.style.backgroundSize = 'contain'; demo.style.backgroundColor = '#06080f'; sub.style.bottom = '300px'; sub.style.fontSize = '50px'; sub.style.left = '5%'; sub.style.right = '5%'; lower.style.bottom = '520px'; lower.style.left = '50px'; }
 const DM = EP.demos || null, DF = DM ? [0, ...DM.map(d => d[2])] : [0, 140, 118, 262, 216, 216, 216], cache = new Map(); async function dimg(n, i) { const u = `${DM ? DM[n - 1][0] : 'd' + n}/f_${String((DM ? DM[n - 1][1] : 0) + i + 1).padStart(4, '0')}.jpg`; if (cache.has(u)) return cache.get(u); const im = new Image(); im.src = u; await im.decode(); cache.set(u, im); if (cache.size > 8) cache.delete(cache.keys().next().value); return im; }
 const dcv = document.createElement('canvas'); dcv.width = W; dcv.height = H; dcv.style.cssText = 'position:absolute;inset:0;width:100%;height:100%'; demo.prepend(dcv); const dx = dcv.getContext('2d');
@@ -125,6 +129,8 @@ window.render = async (t) => {
     pose(host, t, talkH, { phase: 0, hold: true, wave: (t > .2 && t < 2.2) || bye, look: act ? .7 : (hello ? .5 : 0) });
     panel.forEach((c, i) => { const on = act === i + 1; const hop = on ? Math.abs(Math.sin(Math.PI * 2 * seg(t, sec.t - .1, sec.t + .9))) * .16 : (hello ? Math.abs(Math.sin(Math.PI * seg(t, sec.t + i * .14, sec.t + i * .14 + .45))) * .22 : 0);
       pose(c, t, 0, { phase: i * 1.3, hold: true, y: hop, wave: on || bye || (hello && t > sec.t + i * .14 && t < sec.t + 2.6), look: act && !on ? Math.sign(act - 1 - i) * .55 : 0 }); });
+    if (FAM.length) { const f0 = EP.secs.find(x => x.k === 'next').t - .2, on = t >= f0; STEPS.forEach(m => m.visible = on); FL.intensity = on ? 60 * seg(t, f0, f0 + .5) : 0;
+      FAM.forEach((c, i) => { const a = f0 + .1 + i * .07, u = seg(t, a, a + .3); c.visible = on && u > 0; if (!c.visible) return; const y0 = i < Math.ceil(FAM.length / 2) ? .85 : 1.7; pose(c, t, 0, { phase: i * 1.7, hold: true, y: y0 + Math.sin(u * Math.PI) * .35 + (t > f0 + 2 ? Math.abs(Math.sin(t * 5 + i * .8)) * .07 : 0), wave: (i % 3 === Math.floor(t / 1.2) % 3) || bye }); c.scale.setScalar(.92 * ease(u)); }); }
     idleScreen(t); const [p, q] = camAt(t); C.position.copy(p); C.lookAt(q); R.render(S, C);
   }
   demo.style.opacity = fs; if (fs > 0) dx.drawImage(await dimg(num, Math.min(DF[num] - 1, Math.max(0, Math.floor((t - st) * (num === 3 && !DM ? 36 : 30))))), 0, 0, W, H);
@@ -143,7 +149,7 @@ window.render = async (t) => {
   // intro / outro cards
   let ck = 0; if (t < T.intro) { ck = 1 - seg(t, T.intro - .45, T.intro); card.innerHTML = `<div class="big" style="transform:scale(${.85 + .15 * ease(seg(t, 0, .6))})">STUDIO AI</div><div class="s1">۲۶ روز · ۲۶ ابزار ساخت ویدیو</div><div class="s2">${EP.dayLabel}</div><div class="tiny">برنامه‌ی مستقل <bdi dir=ltr>@ehbehzad</bdi> · وابسته به هیچ شرکتی نیست</div>`; }
   else if (EP.teaser && t > T.outro) { ck = seg(t, T.outro, T.outro + .35); card.innerHTML = `<div class="big" style="font-size:${VERT ? 120 : 160}px">STUDIO AI</div><div class="s1">قسمت کامل در یوتیوب ▶</div><div class="s2">youtube.com/@ehbehzad</div><div class="tiny">برنامه‌ی مستقل · وابسته به هیچ شرکتی نیست</div>`; }
-  else if (!EP.teaser && t > T.outro + 1.8) { ck = seg(t, T.outro + 1.8, T.outro + 2.2); card.innerHTML = `<div class="s2">به‌زودی در STUDIO AI</div><div class="big" style="font:900 92px Vaz;letter-spacing:0;direction:rtl">${EP.next}</div><div class="s1"><bdi dir=ltr>@ehbehzad</bdi> رو دنبال کن 🔔</div><div class="tiny">برنامه‌ی مستقل · وابسته به هیچ شرکتی نیست</div>`; }
+  else if (!EP.teaser && t > T.outro + 1.8) { ck = seg(t, T.outro + 1.8, T.outro + 2.2); card.innerHTML = `<div class="s2">${EP.endTop || 'به‌زودی در STUDIO AI'}</div><div class="big" style="font:900 92px Vaz;letter-spacing:0;direction:rtl">${EP.next}</div><div class="s1"><bdi dir=ltr>@ehbehzad</bdi> رو دنبال کن 🔔</div><div class="tiny">برنامه‌ی مستقل · وابسته به هیچ شرکتی نیست</div>`; }
   card.style.opacity = ck;
 };
 if (NK === 7) { licEl.style.marginTop = '-440px'; licEl.querySelectorAll('div').forEach(d => { d.style.padding = '14px 8px'; d.style.fontSize = '35px'; }); licEl.querySelector('h2').style.fontSize = '50px'; }
