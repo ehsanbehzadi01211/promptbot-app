@@ -1,46 +1,45 @@
-Thu Dec 24 03:12:45 UTC 2026
+Thu Dec 24 11:25:01 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
-OpenAI: 3 fresh
+OpenAI: 2 fresh
 Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 8 fresh
-TechCrunch: 7 fresh
+The Verge: 7 fresh
+TechCrunch: 4 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 2 fresh
-Product Hunt: 6 fresh
+MIT Technology Review: 3 fresh
+Product Hunt: 8 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 28 fresh
-new items: 4
+Google News: 30 fresh
+new items: 0
 == sources_games.json
-Xbox Wire: 2 fresh
-PlayStation Blog: 2 fresh
-IGN: 20 fresh
+Xbox Wire: 0 fresh
+PlayStation Blog: 1 fresh
+IGN: 18 fresh
 GameSpot: 0 fresh
-PC Gamer: 25 fresh
-Eurogamer: 9 fresh
+PC Gamer: 18 fresh
+Eurogamer: 12 fresh
 VGC: 2 fresh
-Push Square: 16 fresh
+Push Square: 13 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 27 fresh
+Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 new items: 1
 == sources.json
 translated via clients5
-translated via clients5
-sent photo The new ChatGPT for Financial Services gets smarter with GPT
+sent photo Announcements
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX
+sent photo Inside Echoes of Spencer with Resident Evil Requiem’s produc
