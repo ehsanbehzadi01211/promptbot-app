@@ -1,0 +1,8 @@
+[0.00-3.22] Sunlight looks white, but it hides every color.
+   Sunlight(0.98) looks(1.00) white,(1.00) but(1.00) it(1.00) hides(1.00) every(1.00) color.(0.99)
+[4.04-7.72] When it hits the air, blue light bounces around much more than red.
+   When(1.00) it(1.00) hits(1.00) the(1.00) air,(1.00) blue(1.00) light(1.00) bounces(1.00) around(1.00) much(1.00) more(1.00) than(1.00) red.(1.00)
+[7.82-10.48] So blue reaches your eyes from everywhere.
+   So(1.00) blue(0.92) reaches(1.00) your(1.00) eyes(1.00) from(1.00) everywhere.(1.00)
+[10.84-13.10] And that is why the sky looks blue.
+   And(1.00) that(1.00) is(0.99) why(1.00) the(1.00) sky(1.00) looks(1.00) blue.(1.00)
