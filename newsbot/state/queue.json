@@ -1,29 +1,5 @@
 [
  {
-  "title": "An update on OpenAI’s approach to safety cases",
-  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-  "url": "https://openai.com/index/openai-safety-cases-update",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-22T12:00:00+00:00",
-  "image": "",
-  "id": "c0efd3bb69fc754a"
- },
- {
-  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-  "url": "https://openai.com/index/chatgpt-financial-services-updates",
-  "source": "OpenAI",
-  "official": true,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-22T19:00:00+00:00",
-  "image": "",
-  "id": "aeb6ccc70b9b6bc6"
- },
- {
   "title": "AI agents are asking questions about their consciousness",
   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -271,5 +247,53 @@
   "time": "2026-12-23T20:11:55+00:00",
   "image": "",
   "id": "785717f034a6d0e6"
+ },
+ {
+  "title": "A Sonnet for Another Machine",
+  "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "source": "OpenAI",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-23T00:00:00+00:00",
+  "image": "",
+  "id": "11af01232ac10b2f"
+ },
+ {
+  "title": "OpenAI resumes internal experiment after agent incident",
+  "summary": "OpenAI resumes internal experiment after agent incident Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+  "source": "Reuters",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T02:27:41+00:00",
+  "image": "",
+  "id": "2a834fae2c2d845e"
+ },
+ {
+  "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
+  "summary": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
+  "source": "CNBC",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T00:17:32+00:00",
+  "image": "",
+  "id": "e60a81bf21049621"
+ },
+ {
+  "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
+  "summary": "AI safety report reveals new details about Anthropic’s internal agent swarms SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5",
+  "source": "SiliconANGLE",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-23T23:43:00+00:00",
+  "image": "",
+  "id": "83b0232c46fdabae"
  }
 ]
