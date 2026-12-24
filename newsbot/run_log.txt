@@ -1,4 +1,4 @@
-Thu Dec 24 18:41:34 UTC 2026
+Thu Dec 24 23:27:06 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,8 +6,8 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 10 fresh
-TechCrunch: 6 fresh
+The Verge: 9 fresh
+TechCrunch: 7 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 3 fresh
 Product Hunt: 5 fresh
@@ -18,15 +18,15 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 4
+new items: 3
 == sources_games.json
-Xbox Wire: 0 fresh
+Xbox Wire: 1 fresh
 PlayStation Blog: 0 fresh
 IGN: 18 fresh
 GameSpot: 0 fresh
-PC Gamer: 21 fresh
-Eurogamer: 14 fresh
-VGC: 4 fresh
+PC Gamer: 20 fresh
+Eurogamer: 11 fresh
+VGC: 2 fresh
 Push Square: 18 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,12 +35,11 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 4
+new items: 1
 == sources.json
 translated via clients5
-translated via clients5
-sent card A Google DeepMind Leader Explains His Beef With Personal AI 
+sent photo Features
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Star Wars KOTOR Remake won't be a day one Game Pass game - S
+sent photo Hollow Knight: Silksong - Steelslayer Announced, New Free DL

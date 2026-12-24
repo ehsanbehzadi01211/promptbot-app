@@ -1,29 +1,5 @@
 [
  {
-  "title": "Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027",
-  "summary": "Not so hollow. Developer Team Cherry has just announced a second DLC for its popular Metroidvania action game, Hollow Knight: Silksong . It's named Steelslayer, and all we have so far is the below teaser trailer: Read the full article on pushsquare.com",
-  "url": "https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027",
-  "source": "Push Square",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-23T13:00:00+00:00",
-  "image": "https://images.pushsquare.com/4891a6788f1a9/large.jpg",
-  "id": "25cfa313f77ff3a1"
- },
- {
-  "title": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
-  "summary": "Hollow Knight: Silksong is getting another free DLC in 2027. Steelslayer pits you against a trio of shadowy assassins.",
-  "url": "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer",
-  "source": "IGN",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-23T10:18:14+00:00",
-  "image": "https://assets-prd.ignimgs.com/2026/12/23/sharpe-silksong-1798019065313.png",
-  "id": "e04f7a0dce1b7974"
- },
- {
   "title": "KOTOR Remake Boss Not 'Thrilled' About Xbox Game Pass Leak, Shuts Down 'Day One' Rumours",
   "summary": "KOTOR Remake Boss Not 'Thrilled' About Xbox Game Pass Leak, Shuts Down 'Day One' Rumours Pure Xbox",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVU4aTZ2YmVDYXQ3c1NOZVlvMklUNUFWTlBDWW41Z2lEMzNSTVVneEZFenNkUVpTOGRuc3JseHF2cEJKUHRnZDlvaG9FWVVWN19DWGZNMG9iVjFRNVI5VlhRNXpiRzFRdW9qTWQ1eVVXNHNpUFowQzB2d1hPNkFobUZqcE9uTmlfMUxXSlNYUmJHcXlrX0l3VXdwTzdkaDZiVVZWd0lVODk4Ullzdl9rbWtJU0VESGtiQTh1NDNn?oc=5",
@@ -190,5 +166,17 @@
   "time": "2026-12-24T14:00:00+00:00",
   "image": "",
   "id": "05543dd2cdf3fae9"
+ },
+ {
+  "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
+  "summary": "What sparks will fly when mages from another world arrive in Starward? Find out when the Starward × Magical Girl Lyrical Nanoha Exceeds collaboration begins now! Four collaboration characters will be joining the battle: Shiina Kuze, Towa Yorumi, Nanoha Takamachi, and Fate Testarossa Harlaown. Participate in the event to redeem Nanoha Takamachi for free, and […] The post Mysterious Mages Join…",
+  "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
+  "source": "Xbox Wire",
+  "official": true,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-24T21:00:00+00:00",
+  "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/02-4ffaf222dbaf81a95cdf.jpg",
+  "id": "11ad9806732795d8"
  }
 ]

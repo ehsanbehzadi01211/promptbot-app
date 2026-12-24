@@ -1,16 +1,5 @@
 [
  {
-  "title": "Features",
-  "summary": "",
-  "url": "https://www.anthropic.com/news/features",
-  "source": "Anthropic",
-  "official": true,
-  "tools": false,
-  "time": "2026-12-23T17:13:32.858611+00:00",
-  "page": true,
-  "id": "94cadd3b5f06d67b"
- },
- {
   "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
   "summary": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way CNBC",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFdmcTQ1Sy1Dc1FKVDZSdzh3NUVSZ2RRRDBVcGZDejhsMFBkTnF4U0FBNlpfdWx2TGk2a011VFU3Q1R3WXZDSXZ3bU45N3pNVnhpY1lFeFFTSklXcXdoMWpNbXRHVkRJRGZZN19YLW9JcDlkRnlUZGZwVVpIS2RoMWJpbUxpT1VNMFJSdjZxbEpxd09DSWZvcNIBngFBVV95cUxOQWJ5UVRXR2tESGJjbWZIaGNZSEthNXE4NVhWMzlBWkhORDVCNmF3UGIwZm9PMWhTcVpvVnMydGx4NHRTaktJUXJVcW95SHpIckExU1MxZnJoNEJidmZqMy16VmJqQXVjdjUxdkdjWHY5VG56VFpyLTRRUEFGSWdqOUFTYUZLQkZnajB1akFLMWZucUVCdHA2VDNIN3ozQQ?oc=5",
@@ -213,5 +202,41 @@
   "time": "2026-12-24T11:00:00+00:00",
   "image": "",
   "id": "b87d79849eebfd61"
+ },
+ {
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "source": "TechCrunch",
+  "official": false,
+  "tools": false,
+  "gnews": false,
+  "time": "2026-12-24T22:32:42+00:00",
+  "image": "",
+  "id": "c556a47a1de8ae24"
+ },
+ {
+  "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+  "summary": "OpenAI resumes use of experimental model that organized AI agent wedding SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclhBX244RXZDMXFrSWltVGhudnVKWFBFOWlYbl9wb3VvdHNYWU9OZU9TZmlRb2lrOXIzSXU2MDFSTUVuQzFYN2RZV0hVSW83YURJdXNOdGtVeEo1ZHVkNGUxc2h5bmhfMjFNM0ZHY21pVm10c1VVUUhJd0F6dl9JQl90Vy13ZHRCSVlrODIyZkM1QU5TNUh6cVRjNTk0eGZMd2RGQmtKR3c5U1BvV1E?oc=5",
+  "source": "SiliconANGLE",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T21:09:00+00:00",
+  "image": "",
+  "id": "89f6a8d7df9cbb16"
+ },
+ {
+  "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
+  "summary": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference CNBC",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2N6bkFBUE9ScjZjZURBRFBmX25NSU03OG9Fb2YwcDUybHFtNkNYMjJsaFBlelpVcHF2cFVzM2pRTWx3MVBKandERnVHTnQwTDB6NVhVYnNHYVZyUWxKVnZZaE5lMmtnWnhobF80YjBIeVRhTks1M1hGQkV4ZG1ObjR0Z2Jxb2pQaEZQNWpmekhsMGhaZXVkUjJjdDdBa092V2J3WW5YcmtRN0NYTnpJLV9ia0ZodTd5ZHlPWVluM2d0TWxZSkpWWHZKcmFJRFI2ekFna0E3eGJnTTJXRGc?oc=5",
+  "source": "CNBC",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T19:45:08+00:00",
+  "image": "",
+  "id": "2d4d05cbbcdbd933"
  }
 ]
