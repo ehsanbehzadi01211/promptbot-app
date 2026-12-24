@@ -25,7 +25,7 @@ vo = np.zeros(N); duck = np.zeros(N)
 for l in ep['lines']:
     a, sr = sf.read(l['file']); a = a.mean(1) if a.ndim > 1 else a
     if sr != SR: a = soxr.resample(a, sr, SR)
-    a = a / (np.max(np.abs(a)) + 1e-9) * .9; add(vo, a, l['start']); duck[int(l['start'] * SR):int((l['start'] + l['dur']) * SR)] = 1
+    a = a / (l.get('pk') or np.max(np.abs(a)) + 1e-9) * .9; add(vo, a, l['start']); duck[int(l['start'] * SR):int((l['start'] + l['dur']) * SR)] = 1
 k = int(.25 * SR); duck = np.convolve(duck, np.ones(k) / k, 'same'); g = 1 - .72 * duck
 sfx = np.zeros(N)
 # intro sting: rising arpeggio + hit

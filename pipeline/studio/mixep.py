@@ -39,6 +39,10 @@ env = np.minimum(1, np.arange(n) / (.3 * SR)) * np.minimum(1, (n - np.arange(n))
 # whoosh into monitor + outro sting
 w = rng.standard_normal(int(.7 * SR)); w = np.convolve(w, np.ones(30) / 30, 'same') * np.sin(np.linspace(0, np.pi, len(w))) * .5; add(sfx, w, T['demo'][0] - .75); add(sfx, w[::-1] * .7, T['demo'][1] - .3)
 for i, m in enumerate([79, 76, 72, 67, 72]): add(sfx, tone(mid(m), .6, .08, .005, .3), T['outro'] + 1.8 + i * .1)
+if ep.get('demoAudio'):
+    a, sr = sf.read(ep['demoAudio']); a = a.mean(1) if a.ndim > 1 else a
+    if sr != SR: a = soxr.resample(a, sr, SR)
+    add(vo, a, T['demo'][0]); q = np.zeros(N); q[int((T['demo'][0] - .2) * SR):int((T['demo'][1] + .1) * SR)] = 1; q = np.convolve(q, np.ones(k) / k, 'same'); g = g * (1 - q * ep.get('demoDuck', 1))
 mix = bed * g * .9 + vo + sfx
 fade = np.ones(N); fl = int(1.5 * SR); fade[-fl:] = np.linspace(1, 0, fl); mix = mix[:int(D * SR)] * fade[:int(D * SR)]
 mix = mix / (np.max(np.abs(mix)) + 1e-9) * .92
