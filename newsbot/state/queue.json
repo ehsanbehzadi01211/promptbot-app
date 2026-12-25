@@ -1,89 +1,5 @@
 [
  {
-  "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
-  "summary": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way CNBC",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFdmcTQ1Sy1Dc1FKVDZSdzh3NUVSZ2RRRDBVcGZDejhsMFBkTnF4U0FBNlpfdWx2TGk2a011VFU3Q1R3WXZDSXZ3bU45N3pNVnhpY1lFeFFTSklXcXdoMWpNbXRHVkRJRGZZN19YLW9JcDlkRnlUZGZwVVpIS2RoMWJpbUxpT1VNMFJSdjZxbEpxd09DSWZvcNIBngFBVV95cUxOQWJ5UVRXR2tESGJjbWZIaGNZSEthNXE4NVhWMzlBWkhORDVCNmF3UGIwZm9PMWhTcVpvVnMydGx4NHRTaktJUXJVcW95SHpIckExU1MxZnJoNEJidmZqMy16VmJqQXVjdjUxdkdjWHY5VG56VFpyLTRRUEFGSWdqOUFTYUZLQkZnajB1akFLMWZucUVCdHA2VDNIN3ozQQ?oc=5",
-  "source": "CNBC",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T14:34:02+00:00",
-  "image": "",
-  "id": "af9ebb33ac04cb01"
- },
- {
-  "title": "OpenAI’s Skydive already has a free, open-source alternative – and I tried it",
-  "summary": "OpenAI’s Skydive already has a free, open-source alternative – and I tried it ZDNET",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdXU4YWNDemtLTWlkVGVYak5PWWM4YWlJemJaSmgzdlRETzVOM3FMNGJTM0lXTlcxck9DeFBJM2tBUFY4VnhHRE1YNHZzbDJJVmI1dkh3Q0xDbWRLSThDUnBUemJGcEQtMGVBZ3ZHcXlKTTBIRWRqYmJMLWhjOXBXWG54aw?oc=5",
-  "source": "ZDNET",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T13:15:05+00:00",
-  "image": "",
-  "id": "7d1a7cd85fcb395f"
- },
- {
-  "title": "You, Too, Can Make Your Own AI Agent",
-  "summary": "You, Too, Can Make Your Own AI Agent Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUR1cGx6eG5SUEFRZi1wQk51Q1ljUDdnRURTWm9CX0szRVNfUWZjNExmS0NFUDdjNEUzTk03MWs3dTg4NU5XQ0RjRkYwZEFNMFZhblpnbzJtM0VTeU5hMnFzMjhQMG1zekdyV1pjdnRQa1RzNUxJaXp4cFU2VWg1ODlkejJXUmVGVlVleUpqUGxjbEZGWGNka0lLX0pabXRsOHNNYQ?oc=5",
-  "source": "Bloomberg.com",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T16:45:01+00:00",
-  "image": "",
-  "id": "930d53ce27bf2ea0"
- },
- {
-  "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
-  "summary": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents WSJ",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
-  "source": "WSJ",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T13:13:00+00:00",
-  "image": "",
-  "id": "95e92115a4a5eef3"
- },
- {
-  "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-  "summary": "Anthropic's internal AI agents could cheat safety controls, report says BBC",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
-  "source": "BBC",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T12:36:17+00:00",
-  "image": "",
-  "id": "5e2358d22f904ca5"
- },
- {
-  "title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude",
-  "summary": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude Fortune",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekQzMXRqakFMNjZyUjZ1NXNRUXZUYVlkekZSR1ZkMDZSQlNfYkVhZUdCREJfVVNDb0Z5SWYxYUdvcFpPSHlLV0RUeEpuZWtXVWFyRzliME9mSkhEakJwakVSc2lra1JZeDRHNXNZUHdGRzRMUnJfMWxIUUZMQkwyZlhxSmxJUXZhN3hTcnJVUHBLMFNfOElsdmloMGV6UmMwZ2xSd0Z5TQ?oc=5",
-  "source": "Fortune",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T13:55:00+00:00",
-  "image": "",
-  "id": "58610e4e10e2d2c2"
- },
- {
-  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-  "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-  "source": "TechCrunch",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-23T18:51:10+00:00",
-  "image": "",
-  "id": "cd2da7871ea33dac"
- },
- {
   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
   "summary": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get The Decoder",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjRxM1JJejAtYnBRRTlHdmYwSV9EWWpjYUFvU1pfVEcwOXk4QWRIMWxwQUxzVklKSkhXZWxVUVhmTUMyTm9YUU5RTWFxeGpEdDdwNVJPSHdrZlRqZzBoNU9CZzlVbFVKaFZLMm1Oa1U5VXppSTM2RGhvWGg4djMtRE9oRHdRcXhwZjV0U3dQT29YZFlIZ2FwNVNTOGxPak9UUFRmSE96dHVCeENnNnBiR2dSUQ?oc=5",
@@ -238,5 +154,29 @@
   "time": "2026-12-24T19:45:08+00:00",
   "image": "",
   "id": "2d4d05cbbcdbd933"
+ },
+ {
+  "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+  "summary": "OpenAI to resume internal use of AI model whose agents planned wedding CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODZnXzRuYi1SbXJxSjQ3dnpLVWQxSllHU19fc2QzNVA2WkYzWlp3ZVNPYUlnamhJMlJ0X2U5N05ZY0Q0eHNTQjBnaDlpNUJDWjV3dVk2ZXdZVmJzbmhGSGQyWGlpTUNid2NWYlpWd01BUWJKTmNoUXBmclE2UWI1Y0tDUlRuOVZZa3JLSHVxcjFfVlZTTjRpeTRkN1FCNWY5a3lWcXk2azBNTm_SAbABQVVfeXFMTWFOTXhja1dyWXA5NVc1eFRPU3NCN05RRVZkNzVnZng2U2pWZ1p1LWVYVHFGNTY2QlhpbC1od0stTzlQOFJ1QzExaG9hNXhPZEZKaC02elZGdWctVTVxTmRBRE1hbk91Y2ljVkk4dExETTVwT0lia1J1X19RRWNjSEEtalRuVm8yM1JvSEpuMGF3WTBJMWZfUEh5Q0lMMWN6Tkc2cmlLa3FWSUNjUXpVT08?oc=5",
+  "source": "CNBC",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T13:10:13+00:00",
+  "image": "",
+  "id": "9eaf49bb1b6f3300"
+ },
+ {
+  "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+  "summary": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5",
+  "source": "WSJ",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T22:12:00+00:00",
+  "image": "",
+  "id": "e6cb76011bf54e11"
  }
 ]
