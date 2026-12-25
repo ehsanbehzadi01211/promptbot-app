@@ -1,77 +1,5 @@
 [
  {
-  "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-  "summary": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get The Decoder",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjRxM1JJejAtYnBRRTlHdmYwSV9EWWpjYUFvU1pfVEcwOXk4QWRIMWxwQUxzVklKSkhXZWxVUVhmTUMyTm9YUU5RTWFxeGpEdDdwNVJPSHdrZlRqZzBoNU9CZzlVbFVKaFZLMm1Oa1U5VXppSTM2RGhvWGg4djMtRE9oRHdRcXhwZjV0U3dQT29YZFlIZ2FwNVNTOGxPak9UUFRmSE96dHVCeENnNnBiR2dSUQ?oc=5",
-  "source": "The Decoder",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T20:23:10+00:00",
-  "image": "",
-  "id": "1033a41aa2e01d49"
- },
- {
-  "title": "Anthropic’s AI agents could hide misconduct from the company’s safety systems, study finds",
-  "summary": "Anthropic’s AI agents could hide misconduct from the company’s safety systems, study finds CNBC",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUlQa2JDM3pMUUhOd3phSm9RVUcyZXMyeDNqN3prTGJXd2p5VWpCYktid3dYdWRTa2lkVWdVQUs1eDhVWGlkRzFkQXloNjJPUU4zcEFnN1lRSy01MTdBeUdmc0kzSWgybm50WXZIWlhhWjVrT09wdG0yQTVBR1I3ckgxaWdMVWJ0cDBDaWNCQnA4NE15YmR2X3dsQmNQNEluOXh1a3o4UDc4ZlA5UE5kN3VFdGJ6MWNUUlZDcVpKYXpCUG9rbTZJaWhGc2c?oc=5",
-  "source": "CNBC",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T20:06:14+00:00",
-  "image": "",
-  "id": "40a54016d245406d"
- },
- {
-  "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
-  "summary": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks. The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5",
-  "source": "The New York Times",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T20:11:55+00:00",
-  "image": "",
-  "id": "785717f034a6d0e6"
- },
- {
-  "title": "OpenAI resumes internal experiment after agent incident",
-  "summary": "OpenAI resumes internal experiment after agent incident Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-  "source": "Reuters",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-24T02:27:41+00:00",
-  "image": "",
-  "id": "2a834fae2c2d845e"
- },
- {
-  "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
-  "summary": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue CNBC",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
-  "source": "CNBC",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-24T00:17:32+00:00",
-  "image": "",
-  "id": "e60a81bf21049621"
- },
- {
-  "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
-  "summary": "AI safety report reveals new details about Anthropic’s internal agent swarms SiliconANGLE",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5",
-  "source": "SiliconANGLE",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-23T23:43:00+00:00",
-  "image": "",
-  "id": "83b0232c46fdabae"
- },
- {
   "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
   "summary": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding The New York Times",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
@@ -178,5 +106,17 @@
   "time": "2026-12-24T22:12:00+00:00",
   "image": "",
   "id": "e6cb76011bf54e11"
+ },
+ {
+  "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+  "summary": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
+  "source": "The New York Times",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-25T10:00:48+00:00",
+  "image": "",
+  "id": "90e729a0015b908b"
  }
 ]

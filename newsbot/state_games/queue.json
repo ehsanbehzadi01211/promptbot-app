@@ -1,41 +1,5 @@
 [
  {
-  "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
-  "summary": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
-  "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-  "source": "IGN",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-23T20:45:25+00:00",
-  "image": "https://assets-prd.ignimgs.com/2026/12/23/echoes-of-spencer-dlc-canine-poster-1798057906706.jpg",
-  "id": "4772a2367af6d309"
- },
- {
-  "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-  "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
-  "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-  "source": "PC Gamer",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-23T23:59:30+00:00",
-  "image": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg",
-  "id": "7893a870262a8f28"
- },
- {
-  "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-  "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
-  "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-  "source": "Eurogamer",
-  "official": false,
-  "tools": false,
-  "gnews": false,
-  "time": "2026-12-24T10:00:50+00:00",
-  "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "id": "72a924601fd70aaf"
- },
- {
   "title": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
   "summary": "Modern Bore-fare? Last year’s Call of Duty: Black Ops 7 was a bit of a disaster for Activision, but the franchise remains eternally popular, so plenty of hopes were pinned on this year’s Modern Warfare 4 . But despite positive reviews , the publisher has yet to comment about the latest game’s performance. That’s despite it being pulled from Xbox Game Pass after a disastrous experiment from…",
   "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
@@ -94,5 +58,17 @@
   "time": "2026-12-24T21:00:00+00:00",
   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/02-4ffaf222dbaf81a95cdf.jpg",
   "id": "11ad9806732795d8"
+ },
+ {
+  "title": "Analyst calls BS on the Xbox Game Pass \"cannibalization\" myth",
+  "summary": "Analyst calls BS on the Xbox Game Pass \"cannibalization\" myth Windows Central",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51YTFDUnpSQ3M5RXozWXRlWUhuVFVRTmxuNHR5SjExellFTGRJcHdhd0stSUFGTnlsaksxTkczZEpPZ2pXdTd0ekYyd2h1ZEhDcnBwa3BUeVNEWGQ0Ujl2OExrb3FGY1lrTTB3Y0ZOdGNlNXBWVE04VWx4dw?oc=5",
+  "source": "Windows Central",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-24T21:46:19+00:00",
+  "image": "",
+  "id": "786e2b9628168ff8"
  }
 ]
