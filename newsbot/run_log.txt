@@ -1,4 +1,4 @@
-Fri Dec 25 13:36:30 UTC 2026
+Fri Dec 25 19:46:34 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 1
+new items: 0
 == sources_games.json
 Xbox Wire: 1 fresh
 PlayStation Blog: 0 fresh
 IGN: 2 fresh
 GameSpot: 0 fresh
-PC Gamer: 13 fresh
+PC Gamer: 19 fresh
 Eurogamer: 6 fresh
-VGC: 2 fresh
-Push Square: 9 fresh
+VGC: 3 fresh
+Push Square: 10 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -39,8 +39,8 @@ new items: 1
 == sources.json
 translated via clients5
 translated via clients5
-sent card OpenAI resumes internal experiment after agent incident
+sent card OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Crimson Desert is coming to Switch 2, and studio Pearl Abyss
+sent photo Is Call of Duty Declining? Activision Coy on Modern Warfare 
