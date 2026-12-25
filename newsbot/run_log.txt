@@ -1,4 +1,4 @@
-Fri Dec 25 19:46:34 UTC 2026
+Fri Dec 25 23:54:57 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,11 +6,11 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 5 fresh
-TechCrunch: 3 fresh
+The Verge: 4 fresh
+TechCrunch: 4 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
-MIT Technology Review: 1 fresh
-Product Hunt: 5 fresh
+MIT Technology Review: 0 fresh
+Product Hunt: 4 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,14 +18,14 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 0
+new items: 1
 == sources_games.json
 Xbox Wire: 1 fresh
 PlayStation Blog: 0 fresh
 IGN: 2 fresh
 GameSpot: 0 fresh
 PC Gamer: 19 fresh
-Eurogamer: 6 fresh
+Eurogamer: 3 fresh
 VGC: 3 fresh
 Push Square: 10 fresh
 Google News: 30 fresh
@@ -35,12 +35,13 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 1
+new items: 0
 == sources.json
 translated via clients5
 translated via clients5
-sent card OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual
+card fail <urlopen error [Errno 104] Connection reset by peer>
+sent text OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrang
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Is Call of Duty Declining? Activision Coy on Modern Warfare 
+sent card This free Windows gaming launcher brings Xbox-style Quick Re
