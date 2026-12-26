@@ -1,4 +1,4 @@
-Sat Dec 26 18:02:06 UTC 2026
+Sat Dec 26 21:43:17 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -7,7 +7,7 @@ Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
 The Verge: 1 fresh
-TechCrunch: 1 fresh
+TechCrunch: 3 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
 Product Hunt: 1 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 4
+new items: 0
 == sources_games.json
 Xbox Wire: 0 fresh
 PlayStation Blog: 0 fresh
-IGN: 0 fresh
+IGN: 1 fresh
 GameSpot: 0 fresh
-PC Gamer: 19 fresh
-Eurogamer: 3 fresh
+PC Gamer: 21 fresh
+Eurogamer: 2 fresh
 VGC: 3 fresh
-Push Square: 7 fresh
+Push Square: 8 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -39,8 +39,8 @@ new items: 1
 == sources.json
 translated via clients5
 translated via clients5
-sent card OpenAI releases AI agent wedding photos and investigation fi
+sent card Google Gemini AI Gems Are Becoming Skills—and They’re Free f
 == sources_games.json
 translated via clients5
 translated via clients5
-sent card Xbox Game Pass: All Games Coming Soon In January 2027
+sent card The Reason Why Your PlayStation 5 Has So Many Firmware Updat
