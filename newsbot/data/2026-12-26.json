@@ -10,5 +10,50 @@
   "time": "2026-12-26T10:30:00+00:00",
   "image": "",
   "id": "b18e767ec26da910"
+ },
+ {
+  "title": "Policy",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/policy",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-26T18:02:06.676066+00:00",
+  "page": true,
+  "id": "4c8b021c7ca6519e"
+ },
+ {
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-26T18:02:06.676066+00:00",
+  "page": true,
+  "id": "12a1b36de72cf296"
+ },
+ {
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "summary": "",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "source": "Anthropic",
+  "official": true,
+  "tools": false,
+  "time": "2026-12-26T18:02:06.676066+00:00",
+  "page": true,
+  "id": "497001d711c5f3d4"
+ },
+ {
+  "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
+  "summary": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says The Information",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGFHVDd1TlR5NlhJNUJ0OGpWOGNEZUpjM0lsWGpGZ3EzZUVrZlloQnRZdlRPcDA5ZmJWTUp0N1QxUUIydTJXVGFjZkNjdU5SeHF6Vk9vRmd0bTB6VnZ3RmRUcFJMS2NQLUJrRzJjQnBzT1pDVHdoX1J4NkJfMk84WkRXbExRUFliZGVpMjJ0YlBiTmJk?oc=5",
+  "source": "The Information",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-26T14:04:00+00:00",
+  "image": "",
+  "id": "25b711dd2ce7f2a7"
  }
 ]
