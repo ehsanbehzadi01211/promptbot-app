@@ -1,4 +1,4 @@
-Fri Dec 25 23:54:57 UTC 2026
+Sat Dec 26 05:43:47 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,28 +6,28 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 4 fresh
-TechCrunch: 4 fresh
+The Verge: 2 fresh
+TechCrunch: 2 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 4 fresh
+Product Hunt: 2 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
+Google News: 28 fresh
 Google News: 30 fresh
-Google News: 30 fresh
-new items: 1
+new items: 0
 == sources_games.json
 Xbox Wire: 1 fresh
 PlayStation Blog: 0 fresh
-IGN: 2 fresh
+IGN: 1 fresh
 GameSpot: 0 fresh
-PC Gamer: 19 fresh
-Eurogamer: 3 fresh
-VGC: 3 fresh
-Push Square: 10 fresh
+PC Gamer: 15 fresh
+Eurogamer: 1 fresh
+VGC: 1 fresh
+Push Square: 5 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -39,9 +39,8 @@ new items: 0
 == sources.json
 translated via clients5
 translated via clients5
-card fail <urlopen error [Errno 104] Connection reset by peer>
-sent text OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrang
+sent photo In defense of OpenAI’s anti-capitalist poet AI agents
 == sources_games.json
 translated via clients5
 translated via clients5
-sent card This free Windows gaming launcher brings Xbox-style Quick Re
+sent photo Mysterious Mages Join Starward and Nanoha EXGV Collaboration
