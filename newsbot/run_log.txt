@@ -1,2 +1,46 @@
-Sat Dec 26 11:18:26 UTC 2026
+Sat Dec 26 12:53:16 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 1 fresh
+TechCrunch: 1 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 2 fresh
+Anthropic: 28 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 27 fresh
+Google News: 30 fresh
+new items: 1
+== sources_games.json
+Xbox Wire: 0 fresh
+PlayStation Blog: 0 fresh
+IGN: 0 fresh
+GameSpot: 0 fresh
+PC Gamer: 11 fresh
+Eurogamer: 2 fresh
+VGC: 1 fresh
+Push Square: 5 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 0
+== sources.json
+translated via clients5
+translated via clients5
+sent card An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Chr
+== sources_games.json
+translated via clients5
+translated via clients5
+sent card All Games Added To XBOX Game Pass In 2026

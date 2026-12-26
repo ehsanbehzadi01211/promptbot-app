@@ -1,53 +1,5 @@
 [
  {
-  "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
-  "summary": "OpenAI resumes use of experimental model that organized AI agent wedding SiliconANGLE",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclhBX244RXZDMXFrSWltVGhudnVKWFBFOWlYbl9wb3VvdHNYWU9OZU9TZmlRb2lrOXIzSXU2MDFSTUVuQzFYN2RZV0hVSW83YURJdXNOdGtVeEo1ZHVkNGUxc2h5bmhfMjFNM0ZHY21pVm10c1VVUUhJd0F6dl9JQl90Vy13ZHRCSVlrODIyZkM1QU5TNUh6cVRjNTk0eGZMd2RGQmtKR3c5U1BvV1E?oc=5",
-  "source": "SiliconANGLE",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-24T21:09:00+00:00",
-  "image": "",
-  "id": "89f6a8d7df9cbb16"
- },
- {
-  "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
-  "summary": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference CNBC",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2N6bkFBUE9ScjZjZURBRFBmX25NSU03OG9Fb2YwcDUybHFtNkNYMjJsaFBlelpVcHF2cFVzM2pRTWx3MVBKandERnVHTnQwTDB6NVhVYnNHYVZyUWxKVnZZaE5lMmtnWnhobF80YjBIeVRhTks1M1hGQkV4ZG1ObjR0Z2Jxb2pQaEZQNWpmekhsMGhaZXVkUjJjdDdBa092V2J3WW5YcmtRN0NYTnpJLV9ia0ZodTd5ZHlPWVluM2d0TWxZSkpWWHZKcmFJRFI2ekFna0E3eGJnTTJXRGc?oc=5",
-  "source": "CNBC",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-24T19:45:08+00:00",
-  "image": "",
-  "id": "2d4d05cbbcdbd933"
- },
- {
-  "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
-  "summary": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work WSJ",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5",
-  "source": "WSJ",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-24T22:12:00+00:00",
-  "image": "",
-  "id": "e6cb76011bf54e11"
- },
- {
-  "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
-  "summary": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
-  "source": "The New York Times",
-  "official": false,
-  "tools": false,
-  "gnews": true,
-  "time": "2026-12-25T10:00:48+00:00",
-  "image": "",
-  "id": "90e729a0015b908b"
- },
- {
   "title": "OpenAI releases AI agent wedding photos and investigation findings",
   "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
@@ -58,5 +10,17 @@
   "time": "2026-12-25T16:54:36+00:00",
   "image": "",
   "id": "f540f0c568a18768"
+ },
+ {
+  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+  "summary": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use WIRED",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
+  "source": "WIRED",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-26T10:30:00+00:00",
+  "image": "",
+  "id": "b18e767ec26da910"
  }
 ]
