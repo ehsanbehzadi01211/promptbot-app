@@ -1,2 +1,45 @@
-Sun Dec 27 11:28:53 UTC 2026
+Sun Dec 27 16:04:10 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 0 fresh
+TechCrunch: 2 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 6 fresh
+Anthropic: 28 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 26 fresh
+Google News: 30 fresh
+new items: 0
+== sources_games.json
+Xbox Wire: 0 fresh
+PlayStation Blog: 0 fresh
+IGN: 2 fresh
+GameSpot: 0 fresh
+PC Gamer: 18 fresh
+Eurogamer: 3 fresh
+VGC: 4 fresh
+Push Square: 7 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 4
+== sources.json
+translated via clients5
+sent photo Policy principles for embedding independent evaluators in fr
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowe
