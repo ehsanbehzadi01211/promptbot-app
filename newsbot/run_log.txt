@@ -1,4 +1,4 @@
-Sat Dec 26 21:43:17 UTC 2026
+Sun Dec 27 01:27:07 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,11 +6,11 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 1 fresh
+The Verge: 0 fresh
 TechCrunch: 3 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 1 fresh
+Product Hunt: 0 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -22,12 +22,12 @@ new items: 0
 == sources_games.json
 Xbox Wire: 0 fresh
 PlayStation Blog: 0 fresh
-IGN: 1 fresh
+IGN: 2 fresh
 GameSpot: 0 fresh
-PC Gamer: 21 fresh
+PC Gamer: 20 fresh
 Eurogamer: 2 fresh
 VGC: 3 fresh
-Push Square: 8 fresh
+Push Square: 7 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,12 +35,8 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 1
+new items: 0
 == sources.json
 translated via clients5
-translated via clients5
-sent card Google Gemini AI Gems Are Becoming Skills—and They’re Free f
+sent photo Policy
 == sources_games.json
-translated via clients5
-translated via clients5
-sent card The Reason Why Your PlayStation 5 Has So Many Firmware Updat
