@@ -1,2 +1,46 @@
-Mon Dec 28 13:44:12 UTC 2026
+Mon Dec 28 18:57:07 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 1 fresh
+Google DeepMind: 1 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 4 fresh
+TechCrunch: 3 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 2 fresh
+Anthropic: 28 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 1
+== sources_games.json
+Xbox Wire: 1 fresh
+PlayStation Blog: 1 fresh
+IGN: 5 fresh
+GameSpot: 0 fresh
+PC Gamer: 18 fresh
+Eurogamer: 5 fresh
+VGC: 4 fresh
+Push Square: 8 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 8
+== sources.json
+translated via clients5
+translated via clients5
+sent photo 6 ways to stick to your 2027 resolutions with Search
+== sources_games.json
+translated via clients5
+translated via clients5
+sent photo VRChat hits a new all-time concurrent player count peak on S
