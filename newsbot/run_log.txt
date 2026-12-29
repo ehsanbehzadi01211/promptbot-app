@@ -1,16 +1,16 @@
-Tue Dec 29 02:21:27 UTC 2026
+Tue Dec 29 10:48:41 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
 Google: 1 fresh
-Google DeepMind: 1 fresh
+Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
 The Verge: 4 fresh
-TechCrunch: 6 fresh
+TechCrunch: 3 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 2 fresh
+Product Hunt: 9 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 0
+new items: 1
 == sources_games.json
 Xbox Wire: 1 fresh
 PlayStation Blog: 1 fresh
-IGN: 8 fresh
+IGN: 6 fresh
 GameSpot: 0 fresh
-PC Gamer: 16 fresh
-Eurogamer: 4 fresh
-VGC: 3 fresh
-Push Square: 7 fresh
+PC Gamer: 9 fresh
+Eurogamer: 5 fresh
+VGC: 2 fresh
+Push Square: 6 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -37,7 +37,12 @@ Google News: 30 fresh
 Google News: 30 fresh
 new items: 1
 == sources.json
+translate empty clients5
+translate fail gtx HTTP Error 429: Too Many Requests
+translate empty mymemory
+translated via clients5
+no translation; will retry next run
 == sources_games.json
 translated via clients5
 translated via clients5
-sent card Dark fairy-tale adventure game Ever Fables announced for PS5
+sent card GTA 6: Heavy Lifting | Gameplay Walkthrough (4K)
