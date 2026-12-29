@@ -3,7 +3,7 @@ name: Story voice-over (Gemini TTS)
 on:
   push:
     branches: [hookast-voice]
-    paths: ["vo/*.py"]
+    paths: ["vo/**"]
 
 permissions:
   contents: write
