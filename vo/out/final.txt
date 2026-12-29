@@ -1,2 +1,6 @@
-fail FINAL gemini-3.6-flash 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '
-## FINAL gemini-3.6-flash Here are the answers to your questions based on the audio analysis:  0) **Speech Detection:** Speech is present in Persian.  1) **Transcription (Latin Phonetics with Timestamps):** * **00:00 – 00:02:** *In ham emotion* * **00:02 – 00:04:** *Tuning kardim* * **00:04 – 00:08:** *In bar, nobate khodemune* * **00:10 – 00:13:** *Site-e jadide Hookast Studio*  2) **Speech Masking:**  No words are drowned out or masked by the music or sound effects. The vocals remain clearly audible above the background risers and bass elements.  3) **Mood Assessment:**  Yes, the mood is consistent with a **dark true-crime / dramatic suspense teaser** (deep pitch-shifted voice over dark cinematic low-end impacts and risers).  4) **Technical Audio Assessment:**  * **Distortion/Effects:** The heavy bass pitch-shifting and saturation on the voice are intentional stylistic choices.  * **Issues:** There are no accidental digital clipping clicks, unwanted reverb tail overlaps, or audio dropouts. The master mix is clean and well-balanced for a trailer teaser.
+fail WHOLE gemini-3.6-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This mo
+fail WHOLE gemini-3.6-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This mo
+fail WHOLE gemini-3.6-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This mo
+## WHOLE gemini-3.8-flash این همه ماشین تیونینگ کردیم این بار نوبت خودمونه سایت جدید هوکاست، به‌زودی
+fail END gemini-3.6-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'D
+## END gemini-3.6-flash سایت جدید هوکاست اس وی دی
