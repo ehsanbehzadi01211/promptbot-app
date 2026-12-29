@@ -1,0 +1,19 @@
+ok vo/cut/Lp1.wav 155120
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  heard **Phonetic Transcription (Syllable-by-Syllables):**  * **Hūc-cāst** / **Hūc ast** : `[huːk - kaːst]` * **Be-zū-dī** : `[bɛ - zuː - diː]`  ---  **Clarity Rating:** * **Hūc-cāst:** 9/10 (Very clear) * **Bezudī:** 9/10 (Very clear)
+ok vo/cut/Lp2.wav 158000
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 503 UNAVAILABLE. {'error': {'code': 503, 'message'
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 503 UNAVAILABLE. {'error': {'code': 503, 'message'
+fail p {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Pleas
+ok vo/cut/Lp3.wav 161840
+  heard **Transcription (syllable-by-syllable):**  * **Ho-lo-caust** * **Be-soo-di**  ---  **Clarity:** * **Ho-lo-caust**: 9/10 * **Be-soo-di**: 8/10
+ok vo/cut/Lq1.wav 473360
+  heard **Syllable-by-Syllable Transcription:**  1. **in** 2. **ha-me** 3. **ma-shin** 4. **tu-ning** 5. **kar-dim** 6. **im-bar** 7. **no-ba-te** 8. **kho-de-mu-ne** 9. **hu-kas** 10. **be-zu-di**  ---  **Word Clarity Ratings (1–10):**  * **in**: 10/10 * **hame**: 10/10 * **mashin**: 10/10 * **tuning**: 10/10 * **kardim**: 10/10 * **imbar**: 10/10 * **nobate**: 10/10 * **khodemune**: 10/10 * **hukas**: 10/10 * **bezudi**: 10/10
+ok vo/cut/Lq2.wav 486320
+  heard Here is the exact phonetic transcription breakdown by syllable, along with clarity ratings for each word:  ### **Phonetic Transcription (Syllable-by-Syllable)**  **00:00 – 00:02** * **In** (In)  * **ha-me** (ha-me)  * **ma-shin,** (ma-shin)  * **ti-u-ning** (ti-u-ning)  * **kar-di.** (kar-di)  **00:02 – 00:06** * **In** (In)  * **bar,** (bar)  * **no-ba-te** (no-ba-te)  * **kho-de-mu-ne.** (kho-de-mu-ne)  **00:06 – 00:09** * **Hu-kast** (Hu-kast)  * **be-zo-di.** (be-zo-di)  ---  ### **Word Clarity Ratings (1–10)**  * **In:** 10/10 (Very clear) * **hame:** 10/10 (Very clear) * **mashin:** 10/10 (Very clear) * **tuning:** 10/10 (Very clear) * **kardi:** 10/10 (Very clear) * **In:** 10/10 (Very clear) * **bar:** 10/10 (Very clear) * **nobate:** 10/10 (Very clear) * **khodemune:** 10/10 (Very clear) * **Hukast:** 9/10 (Clear, stylized delivery) * **bezodi:** 10/10 (Very clear)
+ok vo/cut/Lq3.wav 496400
+  busy 503 UNAVAILABLE. {'error': {'code': 503, 'message'
+  heard Here is the exact syllable-by-syllable transcription in Latin phonetics, along with the clarity ratings for each word:  **Phonetic Transcription:** in hæ-me ma-ʃin ti-ju-ninɡ kær-dim in bar no-bæ-te xo-de-mu-ne hu-gas be zu-di  ---  **Word Clarity Ratings:** * **in** — 10/10 * **hæ-me** — 10/10 * **ma-ʃin** — 10/10 * **ti-ju-ninɡ** — 9/10 * **kær-dim** — 10/10 * **in** — 10/10 * **bar** — 10/10 * **no-bæ-te** — 10/10 * **xo-de-mu-ne** — 9/10 * **hu-gas** — 10/10 * **be** — 10/10 * **zu-di** — 10/10
