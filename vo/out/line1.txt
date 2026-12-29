@@ -1,0 +1,22 @@
+ok vo/cut/La1.wav 177680
+  heard in ham ma shin tyu ning kar dim
+ok vo/cut/La2.wav 115280
+  busy 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'me
+  heard in ha-me ma-šin ti-u-ning kar-dim
+ok vo/cut/Lb1.wav 181040
+  heard in-ham-ma-shin-tyu-ning-kar-dim
+ok vo/cut/Lb2.wav 174800
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'me
+  heard in hæ me mɒ ʃin ti ju ninɡ kʲær dim
+ok vo/cut/Ld1.wav 550640
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  heard in hæ me mɒ ʃin tju niŋ kær dim in bɒr now bæ te xo de mu ne sɒj te dʒæ di de ho kɒst be zu di
+ok vo/cut/Ld2.wav 555920
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm
+  busy 503 UNAVAILABLE. {'error': {'code': 503, 'message'
+  heard in hæ me mɒ ʃin tju niŋ kær dim in bɒr now bæ te xo de mu ne sɒj te dʒæ di de hu kɒst be zu di
