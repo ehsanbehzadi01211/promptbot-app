@@ -1,0 +1,41 @@
+keys 3
+ok Algenib gemini-3.8-flash-tts 2872400
+ok Charon gemini-3.8-flash-tts 2694320
+ok Enceladus gemini-3.8-flash-tts 2826800
+ok Fenrir gemini-3.8-flash-tts 1813040
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.8-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.6-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
+judge fail gemini-3.5-flash Cannot send a request, as the client has been closed.
