@@ -1,2 +1,1 @@
-pip install -q requests
-python vo/last.py
+python vo/fin.py
