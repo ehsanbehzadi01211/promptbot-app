@@ -1,6 +1,5 @@
+fail WHOLE gemini-3.6-flash 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '
 fail WHOLE gemini-3.6-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This mo
-fail WHOLE gemini-3.6-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This mo
-fail WHOLE gemini-3.6-flash 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This mo
-## WHOLE gemini-3.8-flash این همه ماشین تیونینگ کردیم این بار نوبت خودمونه سایت جدید هوکاست، به‌زودی
+## WHOLE gemini-3.6-flash این همه ماشینو تیونینگ کردیم. این بار نوبت خودمونه.  هوکاست به زودی
 fail END gemini-3.6-flash 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'D
-## END gemini-3.6-flash سایت جدید هوکاست اس وی دی
+## END gemini-3.6-flash هوکاست به زودی
