@@ -1,4 +1,4 @@
-Tue Dec 29 18:47:28 UTC 2026
+Wed Dec 30 00:30:28 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,11 +6,11 @@ Google: 3 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 8 fresh
-TechCrunch: 5 fresh
+The Verge: 7 fresh
+TechCrunch: 8 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 9 fresh
+Product Hunt: 6 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -22,10 +22,10 @@ new items: 2
 == sources_games.json
 Xbox Wire: 3 fresh
 PlayStation Blog: 1 fresh
-IGN: 13 fresh
+IGN: 16 fresh
 GameSpot: 0 fresh
-PC Gamer: 16 fresh
-Eurogamer: 8 fresh
+PC Gamer: 18 fresh
+Eurogamer: 5 fresh
 VGC: 4 fresh
 Push Square: 11 fresh
 Google News: 30 fresh
@@ -35,20 +35,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 5
+new items: 3
 == sources.json
-translate fail clients5 HTTP Error 429: Too Many Requests
-translate fail gtx HTTP Error 429: Too Many Requests
-translate fail mymemory HTTP Error 429: Too Many Requests
-translate fail clients5 HTTP Error 429: Too Many Requests
-translate fail gtx HTTP Error 429: Too Many Requests
-translate fail mymemory HTTP Error 429: Too Many Requests
+translate empty clients5
+translate empty gtx
+translate empty mymemory
+translated via clients5
 no translation; will retry next run
 == sources_games.json
-translate fail clients5 HTTP Error 429: Too Many Requests
-translate fail gtx HTTP Error 429: Too Many Requests
-translate fail mymemory HTTP Error 429: Too Many Requests
-translate fail clients5 HTTP Error 429: Too Many Requests
-translate fail gtx HTTP Error 429: Too Many Requests
-translate fail mymemory HTTP Error 429: Too Many Requests
-no translation; will retry next run
+translate empty clients5
+translate empty gtx
+translated via mymemory
+translated via clients5
+sent photo The Elder Scrolls: A Legacy of Innovation

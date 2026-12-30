@@ -11,7 +11,7 @@
   "image": "",
   "id": "c3121311bd95f532",
   "title_fa": "",
-  "summary_fa": ""
+  "summary_fa": "عامل AI منبع باز برای اتوماسیون رایانه ایمن بحث | پیوند"
  },
  {
   "title": "60 of our biggest announcements in 2026",
@@ -36,5 +36,29 @@
   "time": "2026-12-29T18:00:00+00:00",
   "image": "",
   "id": "9de52056a0dab54b"
+ },
+ {
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "summary": "Hackers exploit critical RCE flaw in ByteDance AI agent BleepingComputer",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVdmajBpRTdFbVk3MkxJZjlDU2kwMWdNeG9RSDZ6QzRmRXp0RDl2ZUtwaFM0Q2NKQ09IX2lsd2NfYXVDNHpQRnpOSFhhX05EM3UzeURpWWk1SlVVSEZ2RjRoNUNZV2d5M3FaZVZsbmViaTBfWS1tS2JUMWt6U21SU3dsSGl5a0VHSFp4Qm03Qy10VDUwUnNjSWV6bXJleWtTeG9rNG1B?oc=5",
+  "source": "BleepingComputer",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-29T19:17:32+00:00",
+  "image": "",
+  "id": "5fb417e01583657e"
+ },
+ {
+  "title": "Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents",
+  "summary": "Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZrODdTNk9BaVd5M0Q3WFYxRk1VSGM1QXlDZFNsLV9fTUJVeUxnT2xud3lSZEtJaDNsdXpWZFZFSmVZQkctXzJXRVdHa3NzWWVwX1MzUU1qQlNXUUE4bjlPZXd1M2pzTjhyTjB0X2JUSDFPOGhIdS1aUXRHblQzYlkyQkVvUTNxX0x4ZWwxemJ4dTJUd2RjWElGTkNWNU9NM1Y4VXNUM0VBUDEwRFo4UEpzZ2ptMVNFbFIyUjVBSTZNVHR5aTdockpCTkdjQUphMUxKbkpiVWlYTVo1dmVmSmlWaDRGZw?oc=5",
+  "source": "Business Insider",
+  "official": false,
+  "tools": false,
+  "gnews": true,
+  "time": "2026-12-29T14:20:00+00:00",
+  "image": "",
+  "id": "7cfe5a4df93b9752"
  }
 ]
