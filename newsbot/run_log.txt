@@ -1,4 +1,4 @@
-Wed Dec 30 16:00:32 UTC 2026
+Wed Dec 30 22:01:13 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -10,39 +10,37 @@ The Verge: 9 fresh
 TechCrunch: 6 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 11 fresh
+Product Hunt: 5 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 30 fresh
-Google News: 30 fresh
-Google News: 30 fresh
-new items: 1
+feed fail Google News HTTP Error 429: Too Many Requests
+Google News: 20 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
+new items: 0
 == sources_games.json
-Xbox Wire: 2 fresh
-PlayStation Blog: 0 fresh
-IGN: 15 fresh
-GameSpot: 0 fresh
-PC Gamer: 14 fresh
-Eurogamer: 6 fresh
+Xbox Wire: 3 fresh
+PlayStation Blog: 1 fresh
+IGN: 19 fresh
+GameSpot: 1 fresh
+PC Gamer: 17 fresh
+Eurogamer: 7 fresh
 VGC: 4 fresh
-Push Square: 9 fresh
+Push Square: 12 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
+feed fail Google News HTTP Error 429: Too Many Requests
 Google News: 30 fresh
-Google News: 30 fresh
-Google News: 30 fresh
-new items: 3
+feed fail Google News HTTP Error 429: Too Many Requests
+new items: 4
 == sources.json
-translate empty clients5
-translate empty gtx
-translate empty mymemory
 translated via clients5
-no translation; will retry next run
+translated via clients5
+sent photo 60 of our biggest announcements in 2026
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Behind Closed Doors: The Unique Personalities of XBOX Studio
+sent photo Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complain
