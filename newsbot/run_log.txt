@@ -1,33 +1,33 @@
-Wed Dec 30 00:30:28 UTC 2026
+Wed Dec 30 07:52:00 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
-Google: 3 fresh
+Google: 2 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 7 fresh
+The Verge: 5 fresh
 TechCrunch: 8 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 6 fresh
+Product Hunt: 4 fresh
 Anthropic: 28 links
+feed fail Google News HTTP Error 429: Too Many Requests
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 30 fresh
-new items: 2
+new items: 0
 == sources_games.json
-Xbox Wire: 3 fresh
-PlayStation Blog: 1 fresh
-IGN: 16 fresh
+Xbox Wire: 2 fresh
+PlayStation Blog: 0 fresh
+IGN: 13 fresh
 GameSpot: 0 fresh
-PC Gamer: 18 fresh
-Eurogamer: 5 fresh
-VGC: 4 fresh
-Push Square: 11 fresh
+PC Gamer: 11 fresh
+Eurogamer: 4 fresh
+VGC: 2 fresh
+Push Square: 8 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,16 +35,14 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 3
+new items: 0
 == sources.json
 translate empty clients5
-translate empty gtx
+translate fail gtx HTTP Error 429: Too Many Requests
 translate empty mymemory
 translated via clients5
 no translation; will retry next run
 == sources_games.json
-translate empty clients5
-translate empty gtx
-translated via mymemory
 translated via clients5
-sent photo The Elder Scrolls: A Legacy of Innovation
+translated via clients5
+sent photo Introducing the Lunar New Year Special Edition Controller
