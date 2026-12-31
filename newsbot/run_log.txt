@@ -1,2 +1,43 @@
-Thu Dec 31 12:45:29 UTC 2026
+Thu Dec 31 18:39:46 UTC 2026
 {'channel': 'set', 'owner': 'set'}
+== sources.json
+OpenAI: 0 fresh
+Google: 0 fresh
+Google DeepMind: 0 fresh
+NVIDIA: 0 fresh
+Hugging Face: 0 fresh
+The Verge: 5 fresh
+TechCrunch: 2 fresh
+feed fail VentureBeat HTTP Error 429: Too Many Requests
+MIT Technology Review: 0 fresh
+Product Hunt: 3 fresh
+Anthropic: 28 links
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 0
+== sources_games.json
+Xbox Wire: 1 fresh
+PlayStation Blog: 1 fresh
+IGN: 14 fresh
+GameSpot: 1 fresh
+PC Gamer: 12 fresh
+Eurogamer: 11 fresh
+VGC: 4 fresh
+Push Square: 9 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 3
+== sources.json
+== sources_games.json
+translated via clients5
+translated via clients5
+sent card Warhounds' latest Xbox update frees up over 80 GB of storage
