@@ -1,4 +1,4 @@
-Wed Dec 30 22:01:13 UTC 2026
+Thu Dec 31 02:34:53 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,7 +6,7 @@ Google: 2 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 9 fresh
+The Verge: 5 fresh
 TechCrunch: 6 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
@@ -15,32 +15,32 @@ Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
-Google News: 20 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
+Google News: 30 fresh
+Google News: 24 fresh
+Google News: 30 fresh
 new items: 0
 == sources_games.json
 Xbox Wire: 3 fresh
-PlayStation Blog: 1 fresh
-IGN: 19 fresh
+feed fail PlayStation Blog The read operation timed out
+IGN: 15 fresh
 GameSpot: 1 fresh
-PC Gamer: 17 fresh
-Eurogamer: 7 fresh
-VGC: 4 fresh
-Push Square: 12 fresh
+PC Gamer: 14 fresh
+Eurogamer: 6 fresh
+VGC: 3 fresh
+Push Square: 9 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
 Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
-new items: 4
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 2
 == sources.json
 translated via clients5
 translated via clients5
-sent photo 60 of our biggest announcements in 2026
+sent card AI was supposed to give us more free time, not tell us how t
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complain
+sent card 99 Day One Games Have Launched On Xbox Game Pass In 2026
