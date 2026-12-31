@@ -1,33 +1,33 @@
-Thu Dec 31 02:34:53 UTC 2026
+Thu Dec 31 10:40:27 UTC 2026
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
-Google: 2 fresh
+Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
 The Verge: 5 fresh
-TechCrunch: 6 fresh
+TechCrunch: 3 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 5 fresh
+Product Hunt: 4 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-Google News: 24 fresh
+Google News: 23 fresh
 Google News: 30 fresh
 new items: 0
 == sources_games.json
-Xbox Wire: 3 fresh
-feed fail PlayStation Blog The read operation timed out
-IGN: 15 fresh
+Xbox Wire: 1 fresh
+PlayStation Blog: 1 fresh
+IGN: 9 fresh
 GameSpot: 1 fresh
-PC Gamer: 14 fresh
-Eurogamer: 6 fresh
-VGC: 3 fresh
-Push Square: 9 fresh
+PC Gamer: 10 fresh
+Eurogamer: 5 fresh
+VGC: 2 fresh
+Push Square: 6 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -35,12 +35,12 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 2
+new items: 1
 == sources.json
 translated via clients5
 translated via clients5
-sent card AI was supposed to give us more free time, not tell us how t
+sent card Google pulls yet another Pixel AI feature that it hyped at l
 == sources_games.json
 translated via clients5
 translated via clients5
-sent card 99 Day One Games Have Launched On Xbox Game Pass In 2026
+sent photo GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suin
