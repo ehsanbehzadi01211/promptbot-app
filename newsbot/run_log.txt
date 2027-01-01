@@ -1,4 +1,4 @@
-Fri Jan  1 00:24:20 UTC 2027
+Fri Jan  1 08:09:18 UTC 2027
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,11 +6,11 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 3 fresh
-TechCrunch: 3 fresh
+The Verge: 1 fresh
+TechCrunch: 2 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 2 fresh
+Product Hunt: 14 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -18,16 +18,16 @@ Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 1
+new items: 2
 == sources_games.json
-Xbox Wire: 1 fresh
-PlayStation Blog: 1 fresh
-IGN: 11 fresh
+Xbox Wire: 0 fresh
+PlayStation Blog: 0 fresh
+IGN: 6 fresh
 GameSpot: 0 fresh
-PC Gamer: 13 fresh
-Eurogamer: 10 fresh
-VGC: 4 fresh
-Push Square: 9 fresh
+PC Gamer: 7 fresh
+Eurogamer: 7 fresh
+VGC: 2 fresh
+Push Square: 5 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
@@ -38,9 +38,8 @@ Google News: 30 fresh
 new items: 1
 == sources.json
 translated via clients5
-translated via clients5
-sent card Grok 5 beta launches with faster replies in Grok Bot
+sent photo Updating claudes constitution
 == sources_games.json
 translated via clients5
 translated via clients5
-sent photo Does This Man Have the Strangest Job at an XBOX Studio?
+sent photo Ghost of Yotei Legends Getting Standalone PS5 Release for PS
