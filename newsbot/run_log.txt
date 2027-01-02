@@ -1,4 +1,4 @@
-Fri Jan  1 23:31:23 UTC 2027
+Sat Jan  2 05:57:42 UTC 2027
 {'channel': 'set', 'owner': 'set'}
 == sources.json
 OpenAI: 0 fresh
@@ -6,11 +6,11 @@ Google: 0 fresh
 Google DeepMind: 0 fresh
 NVIDIA: 0 fresh
 Hugging Face: 0 fresh
-The Verge: 4 fresh
+The Verge: 3 fresh
 TechCrunch: 3 fresh
 feed fail VentureBeat HTTP Error 429: Too Many Requests
 MIT Technology Review: 0 fresh
-Product Hunt: 11 fresh
+Product Hunt: 5 fresh
 Anthropic: 28 links
 Google News: 30 fresh
 Google News: 30 fresh
@@ -22,25 +22,26 @@ new items: 0
 == sources_games.json
 Xbox Wire: 0 fresh
 PlayStation Blog: 1 fresh
-IGN: 5 fresh
+IGN: 1 fresh
 GameSpot: 1 fresh
-PC Gamer: 11 fresh
-Eurogamer: 7 fresh
-VGC: 4 fresh
-Push Square: 8 fresh
-Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
-Google News: 30 fresh
-feed fail Google News HTTP Error 429: Too Many Requests
+PC Gamer: 8 fresh
+Eurogamer: 1 fresh
+VGC: 2 fresh
+Push Square: 7 fresh
 Google News: 30 fresh
 Google News: 30 fresh
 Google News: 30 fresh
-new items: 1
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+Google News: 30 fresh
+new items: 0
 == sources.json
-translated via clients5
-translated via clients5
-sent card SpaceXSI launches Grok 5 in beta narrowing the gap with Open
 == sources_games.json
-translated via clients5
-translated via clients5
-sent photo Russia declares Metro developer 4A Games "undesirable" weeks
+translate fail clients5 HTTP Error 429: Too Many Requests
+translate fail gtx HTTP Error 429: Too Many Requests
+translate fail mymemory HTTP Error 429: Too Many Requests
+translate fail clients5 HTTP Error 429: Too Many Requests
+translate fail gtx HTTP Error 429: Too Many Requests
+translate fail mymemory HTTP Error 429: Too Many Requests
+no translation; will retry next run
